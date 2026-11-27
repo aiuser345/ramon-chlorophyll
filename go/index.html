@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Don Ramón</title>
+<style>
+  :root { --bg:#f4efe4; --fg:#2f3a2c; --muted:#7b8173; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1d211b; --fg:#ecebe3; --muted:#a3a89a; } }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:16px/1.4 system-ui,-apple-system,sans-serif; }
+  main { min-height:100%; display:grid; place-items:center; text-align:center; padding:0 16px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:#6f8f4e; margin:0 auto 14px; animation:p 1s ease-in-out infinite alternate; }
+  @keyframes p { from { opacity:.3 } to { opacity:1 } }
+  p { margin:0; color:var(--muted); }
+</style>
+</head>
+<body>
+<main><div><div class="dot"></div><p>Un momento…</p></div></main>
+<script>
+/* Гео-роутер: /go/?f=gut&s=<ролик>[&geo=CO для теста][&debug=1] */
+(async function () {
+  const q = new URLSearchParams(location.search);
+  const funnel = (q.get('f') || 'gut').toLowerCase();
+  const sub = q.get('s') || q.get('subid') || '';
+  const debug = q.has('debug');
+
+  const withTimeout = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error('timeout')), ms))]);
+  async function detectGeo() {
+    const forced = (q.get('geo') || '').toUpperCase();
+    if (/^[A-Z]{2}$/.test(forced)) return { cc: forced, src: 'param' };
+    const sources = [
+      ['geojs', () => fetch('https://get.geojs.io/v1/ip/country.json').then(r => r.json()).then(j => j.country)],
+      ['country.is', () => fetch('https://api.country.is/').then(r => r.json()).then(j => j.country)],
+    ];
+    for (const [name, fn] of sources) {
+      try { const cc = await withTimeout(fn(), 1800); if (/^[A-Z]{2}$/.test(cc || '')) return { cc, src: name }; } catch (e) {}
+    }
+    const m = (navigator.language || '').match(/-([A-Z]{2})$/i); // es-CO → CO
+    return { cc: m ? m[1].toUpperCase() : '', src: 'language' };
+  }
+
+  let cfg;
+  try { cfg = await (await fetch('routes.json', { cache: 'no-store' })).json(); }
+  catch (e) { location.replace('../'); return; }
+  const geo = await detectGeo();
+
+  function pick(fid, seen) {
+    const f = cfg.funnels[fid];
+    if (!f || seen.has(fid)) return null;
+    seen.add(fid);
+    for (const opt of (f.geo[geo.cc] || [])) {
+      const page = opt.page && cfg.pages[opt.page];
+      if (page && page.ready) return { funnel: fid, page: opt.page, url: page.url, offer: page.offer };
+    }
+    for (const next of (f.fallback || [])) { const r = pick(next, seen); if (r) return r; }
+    return null;
+  }
+  const hit = pick(funnel, new Set());
+  const target = new URL(hit ? hit.url : cfg.default.url, location.href);
+  if (hit) {
+    if (sub) target.searchParams.set('s', sub);
+    target.searchParams.set('geo', geo.cc || 'XX');
+    target.searchParams.set('f', hit.funnel);
+  }
+  if (debug) {
+    document.querySelector('main').innerHTML = '<pre style="text-align:left;white-space:pre-wrap">' +
+      JSON.stringify({ funnel, geo, hit, target: target.href }, null, 2) + '</pre>';
+    return;
+  }
+  location.replace(target.href);
+})();
+</script>
+</body>
+</html>

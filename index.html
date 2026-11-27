@@ -34,7 +34,7 @@
       <h1>La barriga pide <em>lo&nbsp;verde.</em></h1>
       <p class="lead">Cuando paso días sin verduras, lo noto enseguida: la barriga pesada, todo va lento. Lo verde trae fibra, y la fibra ayuda a la digestión. Te cuento mis remedios de casa y, si quieres algo más sencillo, lo que yo tomo.</p>
       <div class="hero-actions">
-        <a class="btn" href="#pedir">Ver Papaya Cleanse</a>
+        <a class="btn" href="#pedir">Ver&nbsp;<span data-k="name">Papaya Cleanse</span></a>
         <a class="link" href="#recetas">Mis remedios de casa</a>
       </div>
     </div>
@@ -102,7 +102,7 @@
     </div>
     <div class="how-grid">
       <div>
-        <p class="product-lead">Hay días en que no hay tiempo para hervir nada. Para esos días tomo <strong>Papaya Cleanse</strong>: cápsulas con extractos de plantas, como apoyo a la digestión.</p>
+        <p class="product-lead">Hay días en que no hay tiempo para hervir nada. Para esos días tomo <strong data-k="name">Papaya Cleanse</strong>: <span data-k="desc">cápsulas con extractos de plantas</span>, como apoyo a la digestión.</p>
         <ol class="steps">
           <li><span class="num">1</span><div><h3>Sin cocinar</h3><p>Las cápsulas se toman con agua, como dice la etiqueta. Ni más ni menos.</p></div></li>
           <li><span class="num">2</span><div><h3>Junto con lo verde</h3><p>No reemplazan la comida. Las verduras siguen en el plato.</p></div></li>
@@ -110,7 +110,7 @@
         </ol>
       </div>
       <figure class="product-photo">
-        <img src="img/papaya-cleanse.png" alt="Frasco de Papaya Cleanse, 20 cápsulas" width="300" height="300" loading="lazy">
+        <img data-img src="img/papaya-cleanse.png" alt="Papaya Cleanse" width="300" height="300" loading="lazy">
       </figure>
     </div>
   </section>
@@ -121,18 +121,18 @@
       <div class="order-head">
         <img class="order-avatar" src="img/ramon-portrait.jpg" alt="Don Ramón" width="96" height="96" loading="lazy">
         <div>
-          <p class="eyebrow">Pedir · Colombia</p>
-          <h2>Papaya Cleanse</h2>
+          <p class="eyebrow">Pedir · <span data-k="country">Colombia</span></p>
+          <h2 data-k="name">Papaya Cleanse</h2>
         </div>
       </div>
 
       <!-- Оффер M1 5550 «Papaya Cleanse — капсулы для ЖКТ», гео CO, цена из кабинета M1 (27.11) -->
       <div class="offer">
-        <img class="offer-img" src="img/papaya-cleanse.png" alt="" width="300" height="300" loading="lazy">
+        <img class="offer-img" data-img src="img/papaya-cleanse.png" alt="" width="300" height="300" loading="lazy">
         <div>
-          <p class="offer-name">Papaya Cleanse · 20 cápsulas</p>
-          <p class="offer-price">$159.000 <small>COP</small></p>
-          <p class="offer-note">Pagas al recibir. Envío a toda Colombia. Te llamamos para confirmar.</p>
+          <p class="offer-name"><span data-k="name">Papaya Cleanse</span> · <span data-k="pack">20 cápsulas</span></p>
+          <p class="offer-price"><span data-k="price">$159.000</span> <small data-k="cur">COP</small></p>
+          <p class="offer-note">Pagas al recibir. <span data-k="ship">Envío a toda Colombia.</span> Te llamamos para confirmar.</p>
         </div>
       </div>
 
@@ -149,9 +149,9 @@
           <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Ej.: María">
         </label>
         <label>
-          <span>Tu celular</span>
+          <span data-k="phone_label">Tu celular</span>
           <span class="phone">
-            <span class="phone-code">+57</span>
+            <span class="phone-code" data-k="phone_code">+57</span>
             <input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" required placeholder="300 123 4567">
           </span>
         </label>
@@ -168,18 +168,20 @@
     <img src="img/avatar.jpg" alt="" width="28" height="28">
     <span>Don Ramón</span>
   </div>
-  <p>Remedios caseros y opinión personal, no es consejo médico. Papaya Cleanse no sustituye una alimentación variada ni el tratamiento que te indique tu médico. Si la molestia es fuerte o no se pasa, si estás embarazada o tomas medicamentos, consulta a tu médico.</p>
+  <p>Remedios caseros y opinión personal, no es consejo médico. <span data-k="name">Papaya Cleanse</span> no sustituye una alimentación variada ni el tratamiento que te indique tu médico. Si la molestia es fuerte o no se pasa, si estás embarazada o tomas medicamentos, consulta a tu médico.</p>
   <!-- TODO: offer — юридические данные продавца / политика конфиденциальности (запросить у менеджера M1) -->
   <p class="foot-small">© Don Ramón</p>
 </footer>
 
-<a class="sticky-cta" href="#pedir">Pedir Papaya Cleanse</a>
+<a class="sticky-cta" href="#pedir">Pedir&nbsp;<span data-k="name">Papaya Cleanse</span></a>
 
 <script>
   (function () {
     // TODO: offer — адрес своего серверного обработчика. Пока пусто: заказ не отправляется.
     var ORDER_ENDPOINT = '';
 
+    // Оффер страницы: CO свёрстан в HTML; другие страны — из offers.json по ?p=<id> или ?geo=CC
+    var OFFER = { cc_digits: '57', phone_re: '^3\\d{9}$', phone_code: '+57', phone_err: 'Revisa tu celular: 10 dígitos, empieza por 3.' };
     var form = document.getElementById('order-form');
     var status = document.getElementById('form-status');
     // subid ролика из ссылки: ?s=... (или ?subid=...)
@@ -189,10 +191,11 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = form.name.value.trim();
-      var digits = form.phone.value.replace(/\D/g, '').replace(/^57(?=\d{10}$)/, '');
+      var digits = form.phone.value.replace(/\D/g, '');
+      if (digits.indexOf(OFFER.cc_digits) === 0 && !new RegExp(OFFER.phone_re).test(digits)) digits = digits.slice(OFFER.cc_digits.length);
       if (name.length < 2) { status.textContent = 'Escribe tu nombre, por favor.'; status.className = 'form-status err'; form.name.focus(); return; }
-      if (!/^3\d{9}$/.test(digits)) { status.textContent = 'Revisa tu celular: 10 dígitos, empieza por 3.'; status.className = 'form-status err'; form.phone.focus(); return; }
-      var order = { name: name, phone: '+57' + digits, product_id: form.product_id.value, ref: form.ref.value, s: form.s.value };
+      if (!new RegExp(OFFER.phone_re).test(digits)) { status.textContent = OFFER.phone_err; status.className = 'form-status err'; form.phone.focus(); return; }
+      var order = { name: name, phone: OFFER.phone_code + digits, geo: OFFER.geo || 'CO', product_id: form.product_id.value, ref: form.ref.value, s: form.s.value };
       if (!ORDER_ENDPOINT) {
         status.textContent = 'Versión de prueba: el pedido todavía no se envía.';
         status.className = 'form-status ok';
@@ -202,6 +205,21 @@
         .then(function (r) { if (!r.ok) throw new Error(r.status); status.textContent = '¡Listo! Te llamamos pronto para confirmar.'; status.className = 'form-status ok'; form.reset(); })
         .catch(function () { status.textContent = 'No se pudo enviar. Inténtalo otra vez.'; status.className = 'form-status err'; });
     });
+
+    var pid = q.get('p'), geo = (q.get('geo') || '').toUpperCase();
+    if (pid || (geo && geo !== 'CO')) {
+      fetch('offers.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (all) {
+        var o = (pid && all[pid]) || null;
+        if (!o && geo) for (var k in all) if (all[k].geo === geo) { o = all[k]; break; }
+        if (!o) return;
+        OFFER = o;
+        document.querySelectorAll('[data-k]').forEach(function (el) { var v = o[el.getAttribute('data-k')]; if (v !== undefined) el.textContent = v; });
+        document.querySelectorAll('[data-img]').forEach(function (el) { el.src = o.img; el.alt = o.name; });
+        form.product_id.value = o.product_id;
+        form.phone.placeholder = o.phone_ph;
+        document.documentElement.setAttribute('data-geo', o.geo);
+      }).catch(function () {});
+    }
 
     // Плавающая кнопка: после первого экрана, прячется, когда форма на экране
     var sticky = document.querySelector('.sticky-cta');

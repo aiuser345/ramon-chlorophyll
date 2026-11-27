@@ -1,0 +1,51 @@
+{
+  "_about": "Офферы лендинга Дона Рамона. Страница выбирается по ?p=<id> (так ведёт роутер go/), иначе по ?geo=CC, иначе остаётся CO-версия, свёрстанная в index.html. Данные — карточки M1, 27.11.2026. Ключ API сюда не класть.",
+  "gut-papaya-co": {
+    "geo": "CO", "country": "Colombia", "offer": 5550, "product_id": 15750,
+    "name": "Papaya Cleanse", "pack": "20 cápsulas", "desc": "cápsulas con extractos de plantas",
+    "img": "img/offers/papaya-cleanse.png",
+    "price": "$159.000", "cur": "COP", "ship": "Envío a toda Colombia.",
+    "phone_label": "Tu celular", "phone_code": "+57", "cc_digits": "57", "phone_re": "^3\\d{9}$",
+    "phone_ph": "300 123 4567", "phone_err": "Revisa tu celular: 10 dígitos, empieza por 3."
+  },
+  "gut-wortex-mx": {
+    "geo": "MX", "country": "México", "offer": 5261, "product_id": 15052,
+    "name": "Wortex", "pack": "cápsulas", "desc": "cápsulas con extractos naturales",
+    "img": "img/offers/wortex.png",
+    "price": "$590", "cur": "MXN", "ship": "Envío a todo México.",
+    "phone_label": "Tu celular", "phone_code": "+52", "cc_digits": "52", "phone_re": "^\\d{10}$",
+    "phone_ph": "55 1234 5678", "phone_err": "Revisa tu celular: 10 dígitos."
+  },
+  "gut-papaya-cl": {
+    "geo": "CL", "country": "Chile", "offer": 4082, "product_id": 15123,
+    "name": "Papaya Cleanse", "pack": "20 cápsulas", "desc": "cápsulas con extractos de plantas",
+    "img": "img/offers/papaya-parasitos.png",
+    "price": "$34.500", "cur": "CLP", "ship": "Envío a todo Chile.",
+    "phone_label": "Tu celular", "phone_code": "+56", "cc_digits": "56", "phone_re": "^9\\d{8}$",
+    "phone_ph": "9 1234 5678", "phone_err": "Revisa tu celular: 9 dígitos, empieza por 9."
+  },
+  "gut-papaya-pe": {
+    "geo": "PE", "country": "Perú", "offer": 4082, "product_id": 15123,
+    "name": "Papaya Cleanse", "pack": "20 cápsulas", "desc": "cápsulas con extractos de plantas",
+    "img": "img/offers/papaya-parasitos.png",
+    "price": "S/ 149", "cur": "PEN", "ship": "Envío a domicilio en Perú.",
+    "phone_label": "Tu celular", "phone_code": "+51", "cc_digits": "51", "phone_re": "^9\\d{8}$",
+    "phone_ph": "912 345 678", "phone_err": "Revisa tu celular: 9 dígitos, empieza por 9."
+  },
+  "gut-parazax-es": {
+    "geo": "ES", "country": "España", "offer": 3771, "product_id": 12579,
+    "name": "Parazax Complex", "pack": "30 cápsulas", "desc": "cápsulas con ingredientes naturales",
+    "img": "img/offers/parazax.png",
+    "price": "39 €", "cur": "", "ship": "Envío a domicilio en España.",
+    "phone_label": "Tu móvil", "phone_code": "+34", "cc_digits": "34", "phone_re": "^[67]\\d{8}$",
+    "phone_ph": "612 345 678", "phone_err": "Revisa tu móvil: 9 dígitos, empieza por 6 o 7."
+  },
+  "gut-diafast-cr": {
+    "geo": "CR", "country": "Costa Rica", "offer": 7483, "product_id": 20098,
+    "name": "DIAFAST", "pack": "cápsulas", "desc": "cápsulas con extractos de plantas",
+    "img": "img/offers/diafast.png",
+    "price": "₡24.990", "cur": "CRC", "ship": "Envío a domicilio en Costa Rica.",
+    "phone_label": "Tu celular", "phone_code": "+506", "cc_digits": "506", "phone_re": "^[5-8]\\d{7}$",
+    "phone_ph": "8123 4567", "phone_err": "Revisa tu celular: 8 dígitos."
+  }
+}

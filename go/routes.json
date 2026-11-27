@@ -1,0 +1,615 @@
+{
+  "_about": "Гео-роутер Дона Рамона. Ссылка: /go/?f=<воронка>&s=<ролик>. Роутер определяет страну, ищет оффер воронки для неё; если нет или страница не готова (ready=false) — идёт по fallback-цепочке воронок; если ничего — default. Данные офферов: кабинет M1, 27.11.2026 (ставка $ за подтверждённый заказ, апрув M1).",
+  "default": {
+    "url": "https://t.me/+r3ChAXDuEDUzMTE6",
+    "note": "Нет оффера в стране — ведём в канал Дона Рамона, аудитория не теряется"
+  },
+  "pages": {
+    "gut-papaya-co": {
+      "url": "../?p=gut-papaya-co",
+      "ready": true,
+      "offer": 5550,
+      "product_id": 15750,
+      "product": "Papaya Cleanse (digestión)",
+      "price": "159.000 COP",
+      "geo": "CO"
+    },
+    "gut-wortex-mx": {
+      "url": "../?p=gut-wortex-mx",
+      "ready": true,
+      "geo": "MX",
+      "offer": 5261,
+      "product_id": 15052,
+      "product": "Wortex",
+      "price": "590 MXN",
+      "pay": 22
+    },
+    "gut-papaya-cl": {
+      "url": "../?p=gut-papaya-cl",
+      "ready": true,
+      "geo": "CL",
+      "offer": 4082,
+      "product_id": 15123,
+      "product": "Papaya Cleanse (parásitos)",
+      "price": "34.500 CLP",
+      "pay": 19
+    },
+    "gut-papaya-pe": {
+      "url": "../?p=gut-papaya-pe",
+      "ready": true,
+      "geo": "PE",
+      "offer": 4082,
+      "product_id": 15123,
+      "product": "Papaya Cleanse (parásitos)",
+      "price": "149 PEN",
+      "pay": 17
+    },
+    "gut-parazax-es": {
+      "url": "../?p=gut-parazax-es",
+      "ready": true,
+      "geo": "ES",
+      "offer": 3771,
+      "product_id": 12579,
+      "product": "Parazax Complex",
+      "price": "39 €",
+      "pay": 35,
+      "warn": "В карточке M1: «Трафик с TikTok запрещен!», ЦА 35+"
+    },
+    "gut-diafast-cr": {
+      "url": "../?p=gut-diafast-cr",
+      "ready": false,
+      "geo": "CR",
+      "offer": 7483,
+      "product_id": 20098,
+      "product": "DIAFAST",
+      "price": "24.990 CRC",
+      "pay": 20,
+      "warn": "Запуск строго по согласованию с менеджером M1; на упаковке «Mantiene los niveles de glucosa» — не про пищеварение. ready=false до согласования"
+    }
+  },
+  "funnels": {
+    "gut": {
+      "title": "Кишечник / пищеварение / детокс",
+      "videos": [
+        "backed-up-gut",
+        "healer-detox-drink",
+        "garlic-vinegar-tonic",
+        "clove-lime-tea",
+        "liver-fruits",
+        "alcohol-truth",
+        "market-veg-pick",
+        "kiwi-skin",
+        "pomegranate-peel",
+        "broccoli-chips"
+      ],
+      "fallback": [
+        "slim",
+        "sugar",
+        "joints"
+      ],
+      "geo": {
+        "CO": [
+          {
+            "page": "gut-papaya-co"
+          },
+          {
+            "offer": 5875,
+            "product": "ParaHerb",
+            "pay": 16
+          },
+          {
+            "offer": 7453,
+            "product": "AVITAL",
+            "pay": 18
+          }
+        ],
+        "MX": [
+          {
+            "page": "gut-wortex-mx"
+          },
+          {
+            "offer": 5261,
+            "product": "Wortex",
+            "pay": 22,
+            "apr": "20.6%"
+          },
+          {
+            "offer": 7454,
+            "product": "ULTRAVIX (low price)",
+            "pay": 22
+          }
+        ],
+        "CL": [
+          {
+            "page": "gut-papaya-cl"
+          },
+          {
+            "offer": 4082,
+            "product": "Papaya Cleanse (parásitos)",
+            "pay": 19
+          },
+          {
+            "offer": 5261,
+            "product": "Wortex",
+            "pay": 20,
+            "apr": "20.6%"
+          }
+        ],
+        "PE": [
+          {
+            "page": "gut-papaya-pe"
+          },
+          {
+            "offer": 4082,
+            "product": "Papaya Cleanse (parásitos)",
+            "pay": 17
+          }
+        ],
+        "CR": [
+          {
+            "page": "gut-diafast-cr"
+          },
+          {
+            "offer": 7483,
+            "product": "DIAFAST",
+            "pay": 20
+          },
+          {
+            "offer": 7482,
+            "product": "ULTRAVIX",
+            "pay": 20
+          }
+        ],
+        "SV": [
+          {
+            "offer": 6321,
+            "product": "ULTRAVIX",
+            "pay": 16
+          }
+        ],
+        "GT": [
+          {
+            "offer": 6926,
+            "product": "IMMUVIX",
+            "pay": 21,
+            "apr": "13.2%"
+          }
+        ],
+        "AR": [
+          {
+            "offer": 4506,
+            "product": "DetoxSi",
+            "pay": 12
+          }
+        ],
+        "ES": [
+          {
+            "page": "gut-parazax-es"
+          },
+          {
+            "offer": 3771,
+            "product": "Parazax",
+            "pay": 35,
+            "apr": "79.7%"
+          },
+          {
+            "offer": 6786,
+            "product": "Slimoxil (ЖКТ)",
+            "pay": 38
+          }
+        ]
+      }
+    },
+    "sugar": {
+      "title": "Сахар",
+      "videos": [
+        "sugar-damage",
+        "diet-soda-dose",
+        "protein-brownie",
+        "aquafaba-mousse",
+        "apple-marshmallow"
+      ],
+      "fallback": [
+        "slim",
+        "pressure",
+        "joints"
+      ],
+      "geo": {
+        "CO": [
+          {
+            "offer": 5741,
+            "product": "Dialux",
+            "pay": 14,
+            "apr": "56.7%"
+          }
+        ],
+        "GT": [
+          {
+            "offer": 5741,
+            "product": "Dialux",
+            "pay": 15,
+            "apr": "56.7%"
+          }
+        ],
+        "CR": [
+          {
+            "offer": 5741,
+            "product": "Dialux",
+            "pay": 18,
+            "apr": "56.7%"
+          }
+        ],
+        "HN": [
+          {
+            "offer": 5741,
+            "product": "Dialux",
+            "pay": 12,
+            "apr": "56.7%"
+          }
+        ],
+        "SV": [
+          {
+            "offer": 5741,
+            "product": "Dialux",
+            "pay": 10,
+            "apr": "56.7%"
+          },
+          {
+            "offer": 6478,
+            "product": "Dialux (Google)",
+            "pay": 22,
+            "apr": "47.9%"
+          }
+        ],
+        "MX": [
+          {
+            "offer": 7480,
+            "product": "Glucovital PLUS",
+            "pay": 29,
+            "apr": "47.6%"
+          }
+        ],
+        "CL": [
+          {
+            "offer": 3949,
+            "product": "Glyconorm",
+            "pay": 19
+          }
+        ],
+        "PE": [
+          {
+            "offer": 3949,
+            "product": "Glyconorm",
+            "pay": 17
+          }
+        ],
+        "PA": [
+          {
+            "offer": 7596,
+            "product": "Azuprox",
+            "pay": 25
+          }
+        ],
+        "ES": [
+          {
+            "offer": 6218,
+            "product": "GlucoZen",
+            "pay": 40,
+            "apr": "38.6%"
+          }
+        ]
+      }
+    },
+    "pressure": {
+      "title": "Давление / сердце (магний, сон, дыхание)",
+      "videos": [
+        "magnesium-seed-powder",
+        "magnesium-yes-no",
+        "supplement-timing",
+        "breathing-478",
+        "sleep-socks",
+        "leg-bounce"
+      ],
+      "fallback": [
+        "joints",
+        "sugar"
+      ],
+      "geo": {
+        "CO": [
+          {
+            "offer": 5981,
+            "product": "Tensinorm",
+            "pay": 19,
+            "apr": "60.7%"
+          },
+          {
+            "offer": 3514,
+            "product": "Cardiotens",
+            "pay": 19,
+            "apr": "58%"
+          }
+        ],
+        "CR": [
+          {
+            "offer": 5981,
+            "product": "Tensinorm",
+            "pay": 13,
+            "apr": "60.7%"
+          }
+        ],
+        "GT": [
+          {
+            "offer": 3514,
+            "product": "Cardiotens",
+            "pay": 26,
+            "apr": "58%"
+          }
+        ],
+        "SV": [
+          {
+            "offer": 3514,
+            "product": "Cardiotens",
+            "pay": 20,
+            "apr": "58%"
+          }
+        ],
+        "CL": [
+          {
+            "offer": 4029,
+            "product": "Cardiox",
+            "pay": 19,
+            "apr": "50%"
+          }
+        ],
+        "PE": [
+          {
+            "offer": 4029,
+            "product": "Cardiox",
+            "pay": 17,
+            "apr": "50%"
+          }
+        ],
+        "HN": [
+          {
+            "offer": 5169,
+            "product": "Cardiotens Plus",
+            "pay": 14,
+            "apr": "40.9%"
+          }
+        ],
+        "MX": [
+          {
+            "offer": 6680,
+            "product": "Cordinox",
+            "pay": 18,
+            "apr": "22.1%"
+          }
+        ]
+      }
+    },
+    "joints": {
+      "title": "Суставы",
+      "videos": [
+        "leg-bounce",
+        "magnesium-seed-powder",
+        "turmeric-lung-drink",
+        "garlic-vinegar-tonic"
+      ],
+      "fallback": [
+        "pressure",
+        "sugar"
+      ],
+      "geo": {
+        "MX": [
+          {
+            "offer": 5614,
+            "product": "Flexosamine",
+            "pay": 25,
+            "apr": "50.2%"
+          }
+        ],
+        "GT": [
+          {
+            "offer": 5614,
+            "product": "Flexosamine",
+            "pay": 17,
+            "apr": "50.2%"
+          }
+        ],
+        "CR": [
+          {
+            "offer": 5614,
+            "product": "Flexosamine",
+            "pay": 17,
+            "apr": "50.2%"
+          }
+        ],
+        "HN": [
+          {
+            "offer": 5614,
+            "product": "Flexosamine",
+            "pay": 14,
+            "apr": "50.2%"
+          }
+        ],
+        "SV": [
+          {
+            "offer": 5614,
+            "product": "Flexosamine",
+            "pay": 13,
+            "apr": "50.2%"
+          }
+        ],
+        "CO": [
+          {
+            "offer": 5496,
+            "product": "ArtiZynt",
+            "pay": 15,
+            "apr": "51.8%"
+          },
+          {
+            "offer": 5403,
+            "product": "Flexosamine",
+            "pay": 15,
+            "apr": "48.9%"
+          }
+        ],
+        "CL": [
+          {
+            "offer": 7337,
+            "product": "HONDROTEX",
+            "pay": 20,
+            "apr": "25%"
+          }
+        ],
+        "PE": [
+          {
+            "offer": 3932,
+            "product": "Flexacil",
+            "pay": 17
+          }
+        ],
+        "AR": [
+          {
+            "offer": 3070,
+            "product": "Enerflex",
+            "pay": 14
+          }
+        ],
+        "DO": [
+          {
+            "offer": 7565,
+            "product": "Proflex",
+            "pay": 11
+          }
+        ],
+        "PA": [
+          {
+            "offer": 7595,
+            "product": "Flexana",
+            "pay": 25
+          }
+        ],
+        "PR": [
+          {
+            "offer": 6948,
+            "product": "Omnilar",
+            "pay": 19,
+            "apr": "25.2%"
+          }
+        ],
+        "US": [
+          {
+            "offer": 6948,
+            "product": "Omnilar",
+            "pay": 19,
+            "apr": "25.2%"
+          }
+        ],
+        "ES": [
+          {
+            "offer": 4333,
+            "product": "Artroflex Active",
+            "pay": 40,
+            "apr": "59.2%"
+          }
+        ]
+      }
+    },
+    "slim": {
+      "title": "Похудение / отёки",
+      "videos": [
+        "healer-detox-drink",
+        "backed-up-gut",
+        "broccoli-chips",
+        "protein-brownie",
+        "diet-soda-dose"
+      ],
+      "fallback": [
+        "gut",
+        "sugar"
+      ],
+      "geo": {
+        "GT": [
+          {
+            "offer": 5980,
+            "product": "FitForma",
+            "pay": 22,
+            "apr": "53.5%"
+          }
+        ],
+        "CR": [
+          {
+            "offer": 6160,
+            "product": "FitForma",
+            "pay": 15,
+            "apr": "47.6%"
+          }
+        ],
+        "SV": [
+          {
+            "offer": 6383,
+            "product": "VivaSlim",
+            "pay": 20,
+            "apr": "47.3%"
+          }
+        ],
+        "CO": [
+          {
+            "offer": 5157,
+            "product": "Glow drink",
+            "pay": 15
+          },
+          {
+            "offer": 6459,
+            "product": "Vitofina",
+            "pay": 18
+          }
+        ],
+        "MX": [
+          {
+            "offer": 6525,
+            "product": "Esbelita",
+            "pay": 21
+          }
+        ],
+        "CL": [
+          {
+            "offer": 5041,
+            "product": "Turboslim",
+            "pay": 17
+          }
+        ],
+        "PE": [
+          {
+            "offer": 5041,
+            "product": "Turboslim",
+            "pay": 15
+          }
+        ],
+        "AR": [
+          {
+            "offer": 6937,
+            "product": "Slimboost",
+            "pay": 13
+          }
+        ],
+        "DO": [
+          {
+            "offer": 7566,
+            "product": "Lipogenetic",
+            "pay": 11
+          }
+        ],
+        "ES": [
+          {
+            "offer": 5976,
+            "product": "Curcuma Complex",
+            "pay": 30,
+            "apr": "34.7%"
+          }
+        ]
+      }
+    }
+  }
+}
