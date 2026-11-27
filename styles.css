@@ -130,7 +130,17 @@ em { font-style: italic; color: var(--leaf-2); }
 .what-card p { color: rgba(244, 247, 236, .88); }
 .what-card strong { color: #fff; font-weight: 600; }
 
+.recipes { list-style: none; margin: 6px 0 18px; padding: 0; display: grid; gap: 14px; }
+.recipes li { padding: 16px 18px; border-radius: 18px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); }
+.recipes h3 { color: #fff; margin-bottom: 4px; }
+.recipes p { margin: 0; font-size: 16px; }
+.what-card .what-note { font-size: 14px; color: #cfe3b6; margin: 0; }
+
 .how-grid { display: grid; gap: 28px; }
+.product-lead { font-size: 18px; margin-bottom: 20px; }
+.product-photo { margin: 0; border-radius: var(--radius); aspect-ratio: 1 / 1; display: grid; place-items: center;
+  background: radial-gradient(60% 55% at 50% 45%, #fffdf3 0%, rgba(255,253,243,0) 70%), linear-gradient(150deg, var(--ochre-soft) 0%, var(--sage) 100%); }
+.product-photo img { width: 72%; filter: drop-shadow(0 22px 24px rgba(29,58,32,.28)); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .steps li {
   display: flex; gap: 16px; align-items: flex-start;
@@ -166,19 +176,10 @@ em { font-style: italic; color: var(--leaf-2); }
   padding: 14px; margin-bottom: 22px; border-radius: 18px;
   background: linear-gradient(120deg, var(--sage) 0%, var(--ochre-soft) 100%);
 }
-.offer-thumb {
-  flex: none; width: 74px; height: 92px; border-radius: 14px; display: grid; place-items: center;
-  background: rgba(255,255,255,.55);
-}
-.offer-thumb span { /* заглушка флакона без бренда — TODO: offer */
-  width: 26px; height: 58px; border-radius: 8px 8px 6px 6px;
-  background: linear-gradient(180deg, #1e3a22, #2f6a33);
-  box-shadow: inset 0 0 0 2px rgba(255,255,255,.12);
-  position: relative;
-}
-.offer-thumb span::before { content: ""; position: absolute; left: 7px; top: -12px; width: 12px; height: 14px; border-radius: 4px 4px 2px 2px; background: #1a1a1a; }
+.offer-img { flex: none; width: 92px; height: 92px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(29,58,32,.25)); }
 .offer-name { margin: 0; font-weight: 600; font-size: 18px; }
-.offer-price { margin: 0; font-family: var(--serif); font-size: 26px; color: var(--leaf-ink); line-height: 1.2; }
+.offer-price { margin: 0; font-family: var(--serif); font-size: 30px; color: var(--leaf-ink); line-height: 1.15; }
+.offer-price small { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: .04em; }
 .offer-note { margin: 4px 0 0; font-size: 14px; color: var(--muted); line-height: 1.4; }
 
 .order-form { display: grid; gap: 14px; }
@@ -190,6 +191,9 @@ em { font-style: italic; color: var(--leaf-2); }
   background: #fff; border: 1.5px solid rgba(36,41,31,.18); border-radius: 16px;
   outline: none; transition: border-color .15s, box-shadow .15s;
 }
+.order-form .phone { display: flex; align-items: stretch; font-size: inherit; font-weight: inherit; color: inherit; }
+.order-form .phone-code { display: grid; place-items: center; padding: 0 14px; font: 600 18px var(--sans); color: var(--ink); background: var(--sage); border: 1.5px solid rgba(36,41,31,.18); border-right: 0; border-radius: 16px 0 0 16px; }
+.order-form .phone input { border-radius: 0 16px 16px 0; }
 .order-form input:focus { border-color: var(--leaf-2); box-shadow: 0 0 0 4px rgba(63, 122, 60, .15); }
 .order-form .btn { margin-top: 6px; font-size: 19px; }
 .form-status { min-height: 1.4em; margin: 0; font-size: 15px; text-align: center; }
@@ -237,8 +241,10 @@ em { font-style: italic; color: var(--leaf-2); }
   .hero-actions .btn { width: auto; }
   .why-grid { grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
   .why-list { gap: 32px; }
-  .what-card { padding: 64px 72px 48px; max-width: 860px; margin: 0 auto; }
+  .what-card { padding: 64px 64px 44px; max-width: 980px; margin: 0 auto; }
   .what-card p { font-size: 19px; }
+  .recipes { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .recipes p { font-size: 17px; }
   .how-grid { grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
   .order-card { max-width: 560px; margin: 0 auto; padding: 40px 40px 32px; }
   .foot { max-width: 1120px; margin: 0 auto; padding: 40px 40px 56px; border-top: 1px solid var(--line); }
