@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nos falta lo verde — Don Ramón</title>
+<meta name="description" content="Don Ramón cuenta por qué cada mañana toma clorofila en un vaso de agua.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f1e4">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#">
+    <img src="img/avatar.jpg" alt="" width="36" height="36">
+    <span>Don Ramón</span>
+  </a>
+  <a class="top-cta" href="#pedir">Pedir</a>
+</header>
+
+<main>
+  <!-- 1. Первый экран -->
+  <section class="hero">
+    <div class="hero-photo">
+      <picture>
+        <source media="(min-width: 820px)" srcset="img/hero-wide.jpg" width="1344" height="756">
+        <img src="img/hero-glass.jpg" alt="Don Ramón con un vaso de agua con clorofila" width="768" height="1376" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">De la cocina de Don Ramón</p>
+      <h1>Nos falta <em>lo&nbsp;verde.</em></h1>
+      <p class="lead">Ya sabes escoger las verduras en el mercado. Pero dime la verdad: ¿cuándo comiste verduras por última vez? Yo tampoco me acuerdo. Por eso cada mañana tomo clorofila en un vaso de agua.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#pedir">Pedir la clorofila que uso</a>
+        <a class="link" href="#que-es">¿Qué es la clorofila?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Почему не хватает зелени -->
+  <section class="block why">
+    <div class="block-head">
+      <p class="eyebrow">Por qué</p>
+      <h2>¿Por qué nos falta lo verde?</h2>
+    </div>
+    <div class="why-grid">
+      <figure class="why-photo">
+        <img src="img/greens-table.jpg" alt="Espinacas, perejil, cilantro, nopal y limón sobre la mesa" width="864" height="1152" loading="lazy">
+      </figure>
+      <ol class="why-list">
+        <li>
+          <h3>Comemos con prisa</h3>
+          <p>Desayuno rápido, comida en la calle. Lo verde es lo primero que se queda fuera del plato.</p>
+        </li>
+        <li>
+          <h3>Compramos y se echa a perder</h3>
+          <p>Las espinacas y el cilantro duran poco. Muchas veces terminan en la basura antes de llegar a la olla.</p>
+        </li>
+        <li>
+          <h3>Nos acordamos tarde</h3>
+          <p>Uno piensa «mañana como ensalada». Y mañana pasa igual. A mí me pasaba todos los días.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3. Что такое хлорофилл -->
+  <section class="block what" id="que-es">
+    <div class="what-card">
+      <p class="eyebrow">Qué es</p>
+      <h2>La clorofila es lo que hace verdes a las plantas</h2>
+      <p>Está en las espinacas, el perejil, el cilantro, el nopal: en todo lo que es verde. Los suplementos de clorofila líquida suelen traer <strong>clorofilina</strong>, una forma de la clorofila que se disuelve en el agua.</p>
+      <p>Para mí es una costumbre sencilla de la mañana: un vaso de agua verde antes del desayuno. No reemplaza las verduras: me recuerda comerlas.</p>
+    </div>
+  </section>
+
+  <!-- 4. Как принимать -->
+  <section class="block how">
+    <div class="block-head">
+      <p class="eyebrow">Cómo la tomo</p>
+      <h2>Mi vaso verde de cada mañana</h2>
+    </div>
+    <div class="how-grid">
+      <ol class="steps">
+        <li><span class="num">1</span><div><h3>Un vaso de agua</h3><p>Agua natural, a temperatura ambiente.</p></div></li>
+        <li><span class="num">2</span><div><h3>Unas gotas de clorofila</h3><p>La cantidad que dice la etiqueta del producto. Ni más ni menos.</p></div></li>
+        <li><span class="num">3</span><div><h3>Por la mañana</h3><p>Lo tomo antes del desayuno, despacio. Y luego sí: algo verde en el plato.</p></div></li>
+      </ol>
+      <figure class="how-photo">
+        <img src="img/glass-drops.jpg" alt="Gotas de clorofila en un vaso de agua" width="864" height="1152" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. Заказ -->
+  <section class="block order" id="pedir">
+    <div class="order-card">
+      <div class="order-head">
+        <img class="order-avatar" src="img/ramon-portrait.jpg" alt="Don Ramón" width="96" height="96" loading="lazy">
+        <div>
+          <p class="eyebrow">Pedir</p>
+          <h2>La clorofila que yo uso</h2>
+        </div>
+      </div>
+
+      <!-- TODO: offer — название, фото упаковки и цена оффера M1 (в местной валюте, не в долларах) -->
+      <div class="offer">
+        <div class="offer-thumb" aria-hidden="true"><span></span></div>
+        <div>
+          <p class="offer-name" data-todo="offer-name">Clorofila líquida</p>
+          <p class="offer-price" data-todo="offer-price">Precio especial: pronto</p>
+          <p class="offer-note">Pagas al recibir. Te llamamos para confirmar el pedido.</p>
+        </div>
+      </div>
+
+      <!-- TODO: offer — форма пока никуда не отправляет.
+           Потом: POST на свой серверный обработчик, который передаёт лид в M1 (m1.top, API send_order).
+           Ключ API и ID вебмастера держать только на сервере, в эту страницу НЕ класть. -->
+      <form class="order-form" id="order-form" novalidate>
+        <label>
+          <span>Tu nombre</span>
+          <input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Ej.: María">
+        </label>
+        <label>
+          <span>Tu teléfono</span>
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="Ej.: 55 1234 5678">
+        </label>
+        <button class="btn btn-full" type="submit">Pedir</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="form-fine">Solo usamos tu teléfono para confirmar el pedido.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <img src="img/avatar.jpg" alt="" width="28" height="28">
+    <span>Don Ramón</span>
+  </div>
+  <p>Remedio casero, no es consejo médico. La clorofila es un suplemento alimenticio, no un medicamento, y no sustituye una alimentación variada. Si estás embarazada, tomas medicamentos o tienes alguna condición de salud, consulta a tu médico antes de tomarla.</p>
+  <!-- TODO: offer — юридические данные продавца / ссылка на политику конфиденциальности оффера -->
+  <p class="foot-small">© Don Ramón</p>
+</footer>
+
+<a class="sticky-cta" href="#pedir">Pedir</a>
+
+<script>
+  // TODO: offer — заменить заглушку отправкой на серверный обработчик (M1 send_order).
+  (function () {
+    var form = document.getElementById('order-form');
+    var status = document.getElementById('form-status');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.name.value.trim();
+      var digits = form.phone.value.replace(/\D/g, '');
+      if (name.length < 2) { status.textContent = 'Escribe tu nombre, por favor.'; status.className = 'form-status err'; form.name.focus(); return; }
+      if (digits.length < 8) { status.textContent = 'Revisa tu número de teléfono.'; status.className = 'form-status err'; form.phone.focus(); return; }
+      status.textContent = 'Versión de prueba: el pedido todavía no se envía.';
+      status.className = 'form-status ok';
+    });
+    // Плавающая кнопка прячется, когда форма на экране
+    var sticky = document.querySelector('.sticky-cta');
+    var hero = document.querySelector('.hero-actions');
+    var order = document.getElementById('pedir');
+    var update = function () {
+      var pastHero = hero.getBoundingClientRect().bottom < 0;
+      var r = order.getBoundingClientRect();
+      var orderOnScreen = r.top < window.innerHeight && r.bottom > 0;
+      sticky.classList.toggle('show', pastHero && !orderOnScreen);
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
+</body>
+</html>
