@@ -1,70 +1,325 @@
 {
-  "_about": "Гео-роутер Дона Рамона. Ссылка: /go/?f=<воронка>&s=<ролик>. Роутер определяет страну, ищет оффер воронки для неё; если нет или страница не готова (ready=false) — идёт по fallback-цепочке воронок; если ничего — default. Данные офферов: кабинет M1, 27.11.2026 (ставка $ за подтверждённый заказ, апрув M1).",
+  "_about": "Гео-роутер Дона Рамона. Ссылка: /go/?f=<воронка>&s=<ролик>. Роутер определяет страну, ищет оффер воронки для неё; если нет или страница не готова (ready=false) — идёт по fallback-цепочке воронок; если ничего — default. Данные офферов: кабинет M1, 27.11.2026 (ставка $ за подтверждённый заказ, апрув M1). Страницы — ../receta/?p=<id> (шаблон), тексты тем — ../topics.json, офферы — ../offers.json. manager_approval=true — в M1 «запуск по согласованию с менеджером».",
   "default": {
     "url": "https://t.me/+r3ChAXDuEDUzMTE6",
     "note": "Нет оффера в стране — ведём в канал Дона Рамона, аудитория не теряется"
   },
   "pages": {
     "gut-papaya-co": {
-      "url": "../?p=gut-papaya-co",
+      "url": "../receta/?p=gut-papaya-co",
       "ready": true,
+      "topic": "gut",
+      "geo": "CO",
       "offer": 5550,
       "product_id": 15750,
-      "product": "Papaya Cleanse (digestión)",
-      "price": "159.000 COP",
-      "geo": "CO"
+      "product": "Papaya Cleanse",
+      "price": "$159.000 COP",
+      "pay": 16,
+      "manager_approval": false
     },
     "gut-wortex-mx": {
-      "url": "../?p=gut-wortex-mx",
+      "url": "../receta/?p=gut-wortex-mx",
       "ready": true,
+      "topic": "gut",
       "geo": "MX",
       "offer": 5261,
       "product_id": 15052,
       "product": "Wortex",
-      "price": "590 MXN",
-      "pay": 22
+      "price": "$590 MXN",
+      "pay": 22,
+      "manager_approval": false
     },
     "gut-papaya-cl": {
-      "url": "../?p=gut-papaya-cl",
+      "url": "../receta/?p=gut-papaya-cl",
       "ready": true,
+      "topic": "gut",
       "geo": "CL",
       "offer": 4082,
       "product_id": 15123,
-      "product": "Papaya Cleanse (parásitos)",
-      "price": "34.500 CLP",
-      "pay": 19
+      "product": "Papaya Cleanse",
+      "price": "$34.500 CLP",
+      "pay": 19,
+      "manager_approval": false
     },
     "gut-papaya-pe": {
-      "url": "../?p=gut-papaya-pe",
+      "url": "../receta/?p=gut-papaya-pe",
       "ready": true,
+      "topic": "gut",
       "geo": "PE",
       "offer": 4082,
       "product_id": 15123,
-      "product": "Papaya Cleanse (parásitos)",
-      "price": "149 PEN",
-      "pay": 17
+      "product": "Papaya Cleanse",
+      "price": "S/ 149 PEN",
+      "pay": 17,
+      "manager_approval": false
     },
     "gut-parazax-es": {
-      "url": "../?p=gut-parazax-es",
+      "url": "../receta/?p=gut-parazax-es",
       "ready": true,
+      "topic": "gut",
       "geo": "ES",
       "offer": 3771,
       "product_id": 12579,
       "product": "Parazax Complex",
       "price": "39 €",
       "pay": 35,
+      "manager_approval": true,
       "warn": "В карточке M1: «Трафик с TikTok запрещен!», ЦА 35+"
     },
+    "gut-detoxsi-ar": {
+      "url": "../receta/?p=gut-detoxsi-ar",
+      "ready": true,
+      "topic": "gut",
+      "geo": "AR",
+      "offer": 4506,
+      "product_id": 13647,
+      "product": "DetoxSi",
+      "price": "$35.990 ARS",
+      "pay": 12,
+      "manager_approval": true
+    },
     "gut-diafast-cr": {
-      "url": "../?p=gut-diafast-cr",
+      "url": "../receta/?p=gut-diafast-cr",
       "ready": false,
+      "topic": "gut",
       "geo": "CR",
       "offer": 7483,
       "product_id": 20098,
       "product": "DIAFAST",
-      "price": "24.990 CRC",
+      "price": "₡24.990 CRC",
       "pay": 20,
-      "warn": "Запуск строго по согласованию с менеджером M1; на упаковке «Mantiene los niveles de glucosa» — не про пищеварение. ready=false до согласования"
+      "manager_approval": true,
+      "warn": "Запуск строго по согласованию; на упаковке «Mantiene los niveles de glucosa» — не про пищеварение"
+    },
+    "sugar-dialux-co": {
+      "url": "../receta/?p=sugar-dialux-co",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "CO",
+      "offer": 5741,
+      "product_id": 16202,
+      "product": "Dialux",
+      "price": "$139.900 COP",
+      "pay": 14,
+      "manager_approval": true
+    },
+    "sugar-glyconorm-cl": {
+      "url": "../receta/?p=sugar-glyconorm-cl",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "CL",
+      "offer": 3949,
+      "product_id": 15740,
+      "product": "Glyconorm",
+      "price": "$34.500 CLP",
+      "pay": 19,
+      "manager_approval": false
+    },
+    "sugar-glyconorm-pe": {
+      "url": "../receta/?p=sugar-glyconorm-pe",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "PE",
+      "offer": 3949,
+      "product_id": 15740,
+      "product": "Glyconorm",
+      "price": "S/ 149 PEN",
+      "pay": 17,
+      "manager_approval": false
+    },
+    "sugar-glucozen-es": {
+      "url": "../receta/?p=sugar-glucozen-es",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "ES",
+      "offer": 6218,
+      "product_id": 17196,
+      "product": "GlucoZen",
+      "price": "39 €",
+      "pay": 40,
+      "manager_approval": true
+    },
+    "pressure-cardiotens-co": {
+      "url": "../receta/?p=pressure-cardiotens-co",
+      "ready": true,
+      "topic": "pressure",
+      "geo": "CO",
+      "offer": 3514,
+      "product_id": 11332,
+      "product": "Cardiotens",
+      "price": "$139.900 COP",
+      "pay": 22,
+      "manager_approval": true
+    },
+    "pressure-cardiox-cl": {
+      "url": "../receta/?p=pressure-cardiox-cl",
+      "ready": true,
+      "topic": "pressure",
+      "geo": "CL",
+      "offer": 4029,
+      "product_id": 12627,
+      "product": "Cardiox",
+      "price": "$34.500 CLP",
+      "pay": 19,
+      "manager_approval": false
+    },
+    "pressure-cardiox-pe": {
+      "url": "../receta/?p=pressure-cardiox-pe",
+      "ready": true,
+      "topic": "pressure",
+      "geo": "PE",
+      "offer": 4029,
+      "product_id": 12627,
+      "product": "Cardiox",
+      "price": "S/ 149 PEN",
+      "pay": 17,
+      "manager_approval": false
+    },
+    "pressure-cordinox-mx": {
+      "url": "../receta/?p=pressure-cordinox-mx",
+      "ready": true,
+      "topic": "pressure",
+      "geo": "MX",
+      "offer": 6680,
+      "product_id": 18083,
+      "product": "Cordinox",
+      "price": "$790 MXN",
+      "pay": 18,
+      "manager_approval": true
+    },
+    "joints-artizynt-co": {
+      "url": "../receta/?p=joints-artizynt-co",
+      "ready": true,
+      "topic": "joints",
+      "geo": "CO",
+      "offer": 5496,
+      "product_id": 15464,
+      "product": "ArtiZynt",
+      "price": "$139.900 COP",
+      "pay": 15,
+      "manager_approval": true
+    },
+    "joints-flexosamine-mx": {
+      "url": "../receta/?p=joints-flexosamine-mx",
+      "ready": true,
+      "topic": "joints",
+      "geo": "MX",
+      "offer": 5614,
+      "product_id": 18408,
+      "product": "Flexosamine",
+      "price": "$649 MXN",
+      "pay": 27,
+      "manager_approval": true
+    },
+    "joints-hondrotex-cl": {
+      "url": "../receta/?p=joints-hondrotex-cl",
+      "ready": true,
+      "topic": "joints",
+      "geo": "CL",
+      "offer": 7337,
+      "product_id": 19612,
+      "product": "Hondrotex",
+      "price": "$34.900 CLP",
+      "pay": 20,
+      "manager_approval": true,
+      "warn": "Строго по согласованию, ЦА 35+, апрув 24 %"
+    },
+    "joints-enerflex-ar": {
+      "url": "../receta/?p=joints-enerflex-ar",
+      "ready": true,
+      "topic": "joints",
+      "geo": "AR",
+      "offer": 3070,
+      "product_id": 10111,
+      "product": "Enerflex",
+      "price": "$35.990 ARS",
+      "pay": 14,
+      "manager_approval": true
+    },
+    "joints-artroflex-es": {
+      "url": "../receta/?p=joints-artroflex-es",
+      "ready": true,
+      "topic": "joints",
+      "geo": "ES",
+      "offer": 4333,
+      "product_id": 19116,
+      "product": "Artroflex Active",
+      "price": "39 €",
+      "pay": 40,
+      "manager_approval": true
+    },
+    "slim-glowdrink-co": {
+      "url": "../receta/?p=slim-glowdrink-co",
+      "ready": true,
+      "topic": "slim",
+      "geo": "CO",
+      "offer": 5157,
+      "product_id": 14897,
+      "product": "Glow Drink",
+      "price": "$139.000 COP",
+      "pay": 15,
+      "manager_approval": false
+    },
+    "slim-esbelita-mx": {
+      "url": "../receta/?p=slim-esbelita-mx",
+      "ready": true,
+      "topic": "slim",
+      "geo": "MX",
+      "offer": 6525,
+      "product_id": 17770,
+      "product": "Esbelita",
+      "price": "$690 MXN",
+      "pay": 21,
+      "manager_approval": false,
+      "warn": "TikTok — только по согласованию; без несогласованных акций"
+    },
+    "slim-turboslim-cl": {
+      "url": "../receta/?p=slim-turboslim-cl",
+      "ready": true,
+      "topic": "slim",
+      "geo": "CL",
+      "offer": 5041,
+      "product_id": 14669,
+      "product": "Turboslim",
+      "price": "$34.500 CLP",
+      "pay": 17,
+      "manager_approval": false
+    },
+    "slim-turboslim-pe": {
+      "url": "../receta/?p=slim-turboslim-pe",
+      "ready": true,
+      "topic": "slim",
+      "geo": "PE",
+      "offer": 5041,
+      "product_id": 14669,
+      "product": "Turboslim",
+      "price": "S/ 149 PEN",
+      "pay": 15,
+      "manager_approval": false
+    },
+    "slim-slimboost-ar": {
+      "url": "../receta/?p=slim-slimboost-ar",
+      "ready": true,
+      "topic": "slim",
+      "geo": "AR",
+      "offer": 6937,
+      "product_id": 18783,
+      "product": "Slimboost",
+      "price": "$35.990 ARS",
+      "pay": 13,
+      "manager_approval": true
+    },
+    "slim-curcuma-es": {
+      "url": "../receta/?p=slim-curcuma-es",
+      "ready": true,
+      "topic": "slim",
+      "geo": "ES",
+      "offer": 5976,
+      "product_id": 19115,
+      "product": "Curcumin Complex",
+      "price": "39 €",
+      "pay": 30,
+      "manager_approval": true
     }
   },
   "funnels": {
@@ -177,6 +432,9 @@
         ],
         "AR": [
           {
+            "page": "gut-detoxsi-ar"
+          },
+          {
             "offer": 4506,
             "product": "DetoxSi",
             "pay": 12
@@ -216,6 +474,9 @@
       ],
       "geo": {
         "CO": [
+          {
+            "page": "sugar-dialux-co"
+          },
           {
             "offer": 5741,
             "product": "Dialux",
@@ -271,12 +532,18 @@
         ],
         "CL": [
           {
+            "page": "sugar-glyconorm-cl"
+          },
+          {
             "offer": 3949,
             "product": "Glyconorm",
             "pay": 19
           }
         ],
         "PE": [
+          {
+            "page": "sugar-glyconorm-pe"
+          },
           {
             "offer": 3949,
             "product": "Glyconorm",
@@ -291,6 +558,9 @@
           }
         ],
         "ES": [
+          {
+            "page": "sugar-glucozen-es"
+          },
           {
             "offer": 6218,
             "product": "GlucoZen",
@@ -316,6 +586,9 @@
       ],
       "geo": {
         "CO": [
+          {
+            "page": "pressure-cardiotens-co"
+          },
           {
             "offer": 5981,
             "product": "Tensinorm",
@@ -355,6 +628,9 @@
         ],
         "CL": [
           {
+            "page": "pressure-cardiox-cl"
+          },
+          {
             "offer": 4029,
             "product": "Cardiox",
             "pay": 19,
@@ -362,6 +638,9 @@
           }
         ],
         "PE": [
+          {
+            "page": "pressure-cardiox-pe"
+          },
           {
             "offer": 4029,
             "product": "Cardiox",
@@ -378,6 +657,9 @@
           }
         ],
         "MX": [
+          {
+            "page": "pressure-cordinox-mx"
+          },
           {
             "offer": 6680,
             "product": "Cordinox",
@@ -401,6 +683,9 @@
       ],
       "geo": {
         "MX": [
+          {
+            "page": "joints-flexosamine-mx"
+          },
           {
             "offer": 5614,
             "product": "Flexosamine",
@@ -442,6 +727,9 @@
         ],
         "CO": [
           {
+            "page": "joints-artizynt-co"
+          },
+          {
             "offer": 5496,
             "product": "ArtiZynt",
             "pay": 15,
@@ -455,6 +743,9 @@
           }
         ],
         "CL": [
+          {
+            "page": "joints-hondrotex-cl"
+          },
           {
             "offer": 7337,
             "product": "HONDROTEX",
@@ -470,6 +761,9 @@
           }
         ],
         "AR": [
+          {
+            "page": "joints-enerflex-ar"
+          },
           {
             "offer": 3070,
             "product": "Enerflex",
@@ -507,6 +801,9 @@
           }
         ],
         "ES": [
+          {
+            "page": "joints-artroflex-es"
+          },
           {
             "offer": 4333,
             "product": "Artroflex Active",
@@ -556,6 +853,9 @@
         ],
         "CO": [
           {
+            "page": "slim-glowdrink-co"
+          },
+          {
             "offer": 5157,
             "product": "Glow drink",
             "pay": 15
@@ -568,12 +868,18 @@
         ],
         "MX": [
           {
+            "page": "slim-esbelita-mx"
+          },
+          {
             "offer": 6525,
             "product": "Esbelita",
             "pay": 21
           }
         ],
         "CL": [
+          {
+            "page": "slim-turboslim-cl"
+          },
           {
             "offer": 5041,
             "product": "Turboslim",
@@ -582,12 +888,18 @@
         ],
         "PE": [
           {
+            "page": "slim-turboslim-pe"
+          },
+          {
             "offer": 5041,
             "product": "Turboslim",
             "pay": 15
           }
         ],
         "AR": [
+          {
+            "page": "slim-slimboost-ar"
+          },
           {
             "offer": 6937,
             "product": "Slimboost",
@@ -603,10 +915,33 @@
         ],
         "ES": [
           {
+            "page": "slim-curcuma-es"
+          },
+          {
             "offer": 5976,
             "product": "Curcuma Complex",
             "pay": 30,
             "apr": "34.7%"
+          }
+        ]
+      }
+    },
+    "immune": {
+      "title": "Иммунитет / витамины",
+      "videos": [
+        "soda-gargle",
+        "onion-phlegm",
+        "turmeric-lung-drink"
+      ],
+      "fallback": [
+        "gut",
+        "slim"
+      ],
+      "geo": {
+        "ES": [
+          {
+            "offer": "Lions Mane Vitality",
+            "note": "внешний оффер M1, ID товара для API ждём от Ильи; 29/39 €"
           }
         ]
       }
