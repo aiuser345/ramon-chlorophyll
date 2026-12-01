@@ -1,0 +1,93 @@
+{
+  "slug": "magnesium-seed-powder",
+  "videos": [
+    "magnesium-seed-powder-es"
+  ],
+  "codewords": [
+    "MAGNESIO"
+  ],
+  "keywords": [
+    "magnesio",
+    "almendras",
+    "semillas de calabaza",
+    "ajonjolí",
+    "cacao crudo",
+    "polvo"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Mi polvo de magnesio de la alacena: cuatro cosas y una licuadora",
+  "dek": "Almendras, semillas de calabaza, ajonjolí y cacao crudo. Una cucharada al día en lo que comas.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Durante años vi frascos y frascos de pastillas en la mesa de la cocina. Un día abrí mi alacena y me di cuenta de que el magnesio ya estaba ahí, en la comida de siempre. Desde entonces preparo un polvo sencillo y lo guardo en un frasco."
+    },
+    {
+      "type": "p",
+      "text": "Las almendras, las semillas de calabaza, el ajonjolí y el cacao son de los alimentos que más magnesio traen. Juntos, molidos finitos, se mezclan con casi todo y no se notan."
+    },
+    {
+      "type": "recipe",
+      "title": "Polvo de magnesio de Don Ramón",
+      "ingredients": [
+        "Almendras",
+        "Semillas de calabaza",
+        "Semillas de ajonjolí",
+        "Cacao crudo"
+      ],
+      "steps": [
+        "Pon las almendras y las semillas de calabaza en la licuadora.",
+        "Agrega el ajonjolí y el cacao crudo.",
+        "Licúa todo hasta que quede un polvo fino.",
+        "Guárdalo en un frasco bien cerrado.",
+        "Pon una cucharada en lo que comas, todos los días."
+      ],
+      "note": "Lo echo en la avena, en el yogur o en un licuado. Si el polvo se pone aceitoso, licúa en tandas cortas."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué lo hago así"
+    },
+    {
+      "type": "p",
+      "text": "El magnesio participa en cómo se relajan los músculos y los nervios. Por eso mucha gente lo relaciona con los calambres de la noche, con el descanso y con esa energía que no se cae a media tarde. Yo, con mi cucharada diaria, duermo más tranquilo y me siento mejor."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Nervios de punta y noches cortas? Lo que hago antes de dormir te lo cuento aquí"
+    },
+    {
+      "type": "p",
+      "text": "Es comida, no magia. Si comes poco variado, con prisas y con mucho café, una cucharada no lo arregla todo, pero suma cada día."
+    },
+    {
+      "type": "h2",
+      "text": "¿Y si aun así te falta?"
+    },
+    {
+      "type": "p",
+      "text": "A veces no es lo que comes, sino lo que tu cuerpo alcanza a aprovechar. Eso se llama absorción, y depende de la edad, del estómago y de lo que acompaña la comida. En el video lo digo: comenta MAGNESIO y te cuento qué compro en la farmacia."
+    },
+    {
+      "type": "tip",
+      "text": "No soy médico: si tienes problemas de riñón o tomas algo para la presión, pregunta antes de sumar magnesio, venga de donde venga."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "magnesium-yes-no",
+      "hook": "¿Todos los magnesios son iguales? Mi respuesta corta, pregunta por pregunta"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "magnesium-yes-no",
+    "sleep-socks"
+  ]
+}

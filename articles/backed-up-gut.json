@@ -1,0 +1,100 @@
+{
+  "slug": "backed-up-gut",
+  "videos": [
+    "backed-up-gut-es"
+  ],
+  "codewords": [
+    "INTESTINO"
+  ],
+  "keywords": [
+    "intestino",
+    "calcetines",
+    "jeans",
+    "papada",
+    "chía",
+    "cúrcuma",
+    "limón"
+  ],
+  "topic": "gut",
+  "stage": 2,
+  "fit": "high",
+  "title": "Calcetines que marcan, jeans que aprietan: lo que reviso por dentro",
+  "dek": "Las señales que me hacen pensar en mi intestino y la bebida tibia de limón, chía y cúrcuma que preparo en casa.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Hay cosas que uno ve todos los días y no les hace caso. Las marcas de los calcetines en el tobillo. Los jeans que a media tarde ya se clavan. La papada que se ve más llena que antes. Yo, cuando las veo, pienso en cómo ando por dentro."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Los calcetines te dejan marcas al quitártelos.",
+        "Los jeans se te clavan en la cintura al final del día.",
+        "La papada se ve más caída y más llena."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "No digo que siempre sea el intestino. Pero cuando todo el cuerpo se siente pesado e hinchado, lo primero que reviso es lo básico: si voy bien al baño, si tomo suficiente agua, si como fibra o pura harina."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué lo de siempre a veces no se siente"
+    },
+    {
+      "type": "p",
+      "text": "Agua con limón, vinagre de manzana, fibra en polvo. Mucha gente lo intenta y no siente nada. No digo que estén mal, pero solos, sin cambiar lo demás, a muchos no les mueven nada. En mi casa hacemos otra cosa, tibia y con varias cosas juntas."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿Qué como cuando el estómago anda pesado? Lo tengo todo en una guía"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que hago yo en casa"
+    },
+    {
+      "type": "recipe",
+      "title": "Bebida tibia de limón, chía y cúrcuma",
+      "ingredients": [
+        "Una olla con agua",
+        "El jugo de un limón fresco",
+        "1 cucharadita de chía",
+        "1 cucharadita de cúrcuma",
+        "Una pizca de pimienta negra"
+      ],
+      "steps": [
+        "Pon la olla con agua al fuego.",
+        "Exprime el jugo de un limón fresco.",
+        "Agrega una cucharadita de chía y una de cúrcuma.",
+        "Termina con una pizca de pimienta negra.",
+        "Déjalo hervir diez minutos.",
+        "Cuélalo y tómalo tibio."
+      ],
+      "note": "En mi cocina la cúrcuma siempre va con su pizca de pimienta negra: juntas se aprovechan mejor."
+    },
+    {
+      "type": "p",
+      "text": "¿Por qué así? La chía es fibra, y la fibra con agua es lo que ayuda al intestino a moverse. Lo tibio a mí me asienta el estómago mejor que lo frío. Y la cúrcuma con limón es una costumbre de mi casa de toda la vida: me siento más ligero y más contento."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "teaser",
+      "article": "clove-lime-tea",
+      "hook": "¿Clavo y limón juntos? Este té dorado también es costumbre de mi casa"
+    }
+  ],
+  "next": [
+    "guia-gut",
+    "clove-lime-tea",
+    "liver-fruits"
+  ]
+}

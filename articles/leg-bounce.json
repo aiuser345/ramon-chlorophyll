@@ -1,0 +1,85 @@
+{
+  "slug": "leg-bounce",
+  "videos": [
+    "leg-bounce-es"
+  ],
+  "codewords": [
+    "PIERNA"
+  ],
+  "keywords": [
+    "pierna",
+    "rebotar",
+    "sentado",
+    "circulación",
+    "arterias",
+    "nervios"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Esa pierna que rebota cuando estás sentado no es una mala costumbre",
+  "dek": "Parece nervios, pero puede que te esté cuidando. Lo que pasa con la sangre cuando pasas horas quieto.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Seguro conoces a alguien que no puede tener la pierna quieta. En la mesa, en el autobús, en el trabajo: la pierna rebota sola. Toda la vida nos dijeron que eso es de nervios y que hay que dejarla quieta."
+    },
+    {
+      "type": "p",
+      "text": "Pues fíjate que no es tan sencillo. Esa pierna inquieta, en realidad, te puede estar cuidando."
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa cuando estás quieto mucho rato"
+    },
+    {
+      "type": "p",
+      "text": "Cuando pasas horas sentado, la sangre de las piernas corre cada vez más lento. Leí de una prueba donde la gente estuvo sentada varias horas: en la pierna que no movían, las arterias funcionaron peor; en la que se movía un poco de vez en cuando, no."
+    },
+    {
+      "type": "p",
+      "text": "¿Y quién la mueve? Tu cerebro, cuando se aburre. Es su forma de mantenerse despierto. Por eso, cuando algo de verdad te atrapa, la pierna se detiene sola."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Qué más hago para cuidar la circulación y la presión? Te lo cuento aquí"
+    },
+    {
+      "type": "recipe",
+      "title": "Mi costumbre cuando paso mucho rato sentado",
+      "ingredients": [
+        "Una silla",
+        "Un poco de atención"
+      ],
+      "steps": [
+        "Si la pierna empieza a rebotar, no la frenes.",
+        "Si no rebota sola, mueve los tobillos y los pies un rato de vez en cuando.",
+        "Cada tanto, levántate y camina unos pasos."
+      ],
+      "note": "Si una pierna se te hincha, duele o se pone roja, eso no es aburrimiento: ve al médico."
+    },
+    {
+      "type": "tip",
+      "text": "Así que no es un tic. La próxima vez que te digan que la dejes quieta, ya sabes qué contestar."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "garlic-vinegar-tonic",
+      "hook": "El frasco que mi familia tomaba para tener los pies calientitos…"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "garlic-vinegar-tonic",
+    "breathing-478"
+  ]
+}

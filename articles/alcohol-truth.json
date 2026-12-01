@@ -1,0 +1,90 @@
+{
+  "slug": "alcohol-truth",
+  "videos": [
+    "alcohol-truth-es"
+  ],
+  "codewords": [
+    "SANO"
+  ],
+  "keywords": [
+    "alcohol",
+    "copa",
+    "cortisol",
+    "sueño",
+    "cerebro",
+    "tóxica"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Lo que una copa «para relajarte» le cobra a tu cuerpo",
+  "dek": "No hace falta emborracharse: lo que muchos toman en una semana ya pesa en el sueño, el peso y la cabeza.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mucha gente me dice: «Don Ramón, yo no tomo mucho, nomás unas copas el fin de semana». Yo antes pensaba igual. Pero cuando sumas todo lo de la semana, la cuenta sale más alta de lo que uno cree. No vengo a regañarte; vengo a que sepas lo que pagas con cada copa."
+    },
+    {
+      "type": "h2",
+      "text": "Cinco cosas que el alcohol le hace a tu cuerpo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Está ligado a varios tipos de cáncer. No es un rumor: se sabe desde hace años.",
+        "No te deja bajar de peso. Son calorías que no llenan y que, encima, abren el apetito.",
+        "Le pasa factura al cerebro. Tomado de más y por años, lo va encogiendo.",
+        "Te roba el sueño profundo. Te duermes rápido, pero descansas peor.",
+        "Te sube el cortisol, la hormona del estrés, y amaneces más tenso."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "¿Por qué pasa esto? El cuerpo trata el alcohol como algo que hay que sacar cuanto antes. Mientras está ocupado en eso, deja lo demás para después: descansar de verdad, reparar, quemar lo que comiste. Por eso al día siguiente uno no solo anda cansado, anda pesado."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Duermes mal y amaneces tenso? Lo que yo hago por las noches te lo cuento aquí"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que hago yo, sin volverme monje"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Si voy a tomar, lo decido antes: una copa y con comida.",
+        "Entre copa y copa, un vaso de agua.",
+        "Por la noche cambio la copa por un té tibio o agua con limón.",
+        "Dejo varios días de la semana sin nada de alcohol."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Yo no digo que nunca más. Digo que lo cuentes: anota cuántas copas tomas en una semana. Casi siempre son más de las que uno creía."
+    },
+    {
+      "type": "p",
+      "text": "Y como te prometí en el video, comer bien hace mucho. Cuando el plato está en orden, la copa deja de ser «para relajarse» y se vuelve algo de vez en cuando. Para mí el descanso empieza en la cocina."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "teaser",
+      "article": "sugar-damage",
+      "hook": "¿Y el azúcar? Lo que le hace a tu cuerpo cuando nadie mira, aquí"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "sugar-damage",
+    "diet-soda-dose"
+  ]
+}

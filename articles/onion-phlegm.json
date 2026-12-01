@@ -1,0 +1,82 @@
+{
+  "slug": "onion-phlegm",
+  "videos": [
+    "onion-phlegm-es"
+  ],
+  "codewords": [
+    "CEBOLLA"
+  ],
+  "keywords": [
+    "cebolla",
+    "jengibre",
+    "flema",
+    "moco",
+    "garganta",
+    "miel"
+  ],
+  "topic": "immune",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Cebolla y jengibre para la flema pegada en la garganta",
+  "dek": "El agua morada de mi abuela: cebolla, jengibre, una cucharada de miel y una de aceite de oliva.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Hay flemas que se quedan semanas pegadas en la garganta. El jugo de naranja, las bebidas deportivas, el jarabe: a mí nada de eso me aflojaba el moco. Mi abuela, en cambio, agarraba una cebolla y un pedazo de jengibre."
+    },
+    {
+      "type": "recipe",
+      "title": "Agua de cebolla y jengibre de mi abuela",
+      "ingredients": [
+        "Una cebolla",
+        "Unas rodajas de jengibre fresco",
+        "Agua",
+        "Una cucharada de miel",
+        "Una cucharada de aceite de oliva"
+      ],
+      "steps": [
+        "Pela la cebolla y córtala en aros finitos, directo a la olla con agua.",
+        "Agrega unas rodajas de jengibre fresco.",
+        "Déjalo hervir unos minutos, hasta que el agua se ponga morada.",
+        "Cuélala en una taza.",
+        "Agrega la cucharada de miel y la de aceite de oliva, y revuelve."
+      ],
+      "note": "Tómala calientita, a sorbos. La miel no es para niños menores de un año."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué me hace bien"
+    },
+    {
+      "type": "p",
+      "text": "Lo caliente y el vapor ayudan a aflojar el moco, la miel suaviza la garganta y el jengibre calienta por dentro. Es una costumbre de mi casa para la temporada de gripe, y con ella me siento mejor."
+    },
+    {
+      "type": "teaser",
+      "article": "turmeric-lung-drink",
+      "hook": "¿Pecho cargado además de la garganta? La bebida de cúrcuma que hago yo"
+    },
+    {
+      "type": "tip",
+      "text": "No soy médico: si la flema viene con fiebre alta, falta de aire o dura más de unas semanas, ve a que te revisen."
+    },
+    {
+      "type": "p",
+      "text": "¿Cuánto tomar y cada cuánto? Lo prometí en el video: comenta CEBOLLA y te lo mando."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "soda-gargle",
+      "hook": "Y para la garganta que raspa, la gárgara de bicarbonato de mi casa"
+    }
+  ],
+  "next": [
+    "turmeric-lung-drink",
+    "soda-gargle",
+    "clove-lime-tea"
+  ]
+}

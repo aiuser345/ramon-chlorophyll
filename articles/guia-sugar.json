@@ -1,0 +1,31 @@
+{
+  "slug": "guia-sugar",
+  "videos": [],
+  "codewords": [],
+  "keywords": ["azúcar", "antojos", "dulce", "refresco", "postre"],
+  "topic": "sugar",
+  "stage": 3,
+  "fit": "high",
+  "title": "Cómo le bajé al dulce sin pelearme con la cocina",
+  "dek": "Lo que cambié en mi mesa para los antojos de azúcar, lo que no hago y lo que tomo además.",
+  "read_min": 4,
+  "blocks": [
+    {"type": "p", "text": "A media tarde el cuerpo me pedía pan dulce, un refresco, algo. Y después de comer me daba un sueño que no me dejaba hacer nada. Después de los cuarenta esto le pasa a mucha gente, y en mi familia, además, hay diabetes, así que empecé a poner atención."},
+    {"type": "p", "text": "No dejé el dulce de un día para otro. Con fuerza de voluntad sola no me duraba ni una semana. Lo que sí funcionó fue cambiar cosas pequeñas en la cocina, una por una."},
+    {"type": "h2", "text": "Qué me funciona en casa"},
+    {"type": "recipe", "title": "Vaso tibio de la mañana", "ingredients": ["Cúrcuma", "Jengibre picado", "Una pizca de cayena", "Una pizca de sal del Himalaya", "El jugo de medio limón", "Un vaso de agua tibia"], "steps": ["Pon todo en el vaso de agua tibia.", "Revuelve bien.", "Tómalo en ayunas."], "note": "Lo tomo antes del desayuno. El desayuno sigue: saltármelo es justo lo que me traía los antojos de la tarde."},
+    {"type": "list", "items": ["Agua en lugar de refresco: agua natural con rodajas de limón o pepino, bien fría si extraño el refresco.", "Postres de casa: mi brownie de un huevo, cacao, yogur griego y un poco de miel, veinte minutos al horno a 180 grados. Sin azúcar refinada.", "Primero la verdura: empiezo el plato por lo verde y dejo el pan y el arroz para el final.", "Caminar después de comer: diez minutos, sin prisa."]},
+    {"type": "teaser", "article": "aquafaba-mousse", "hook": "El agua de la lata de garbanzos que tiras puede ser postre. ¿Cómo?"},
+    {"type": "p", "text": "El azúcar se esconde: en el jugo de caja, en las salsas, en el pan blanco. Cuando empecé a leer etiquetas me sorprendí. No se trata de no volver a probar nada dulce, sino de que el dulce venga de la fruta y de mi cocina, no de la bolsa."},
+    {"type": "h2", "text": "Lo que no hago"},
+    {"type": "list", "items": ["No dejo lo que me indicó el médico para el azúcar. Las costumbres de casa van además, no en lugar.", "No creo en bebidas que «bajan el azúcar en una semana». Lo que cuenta es lo que como todos los días.", "No me asusto con cada titular: también ahí importa la dosis, no el miedo."]},
+    {"type": "h2", "text": "Cuando no me da tiempo de cocinar"},
+    {"type": "p", "text": "No siempre puedo hornear ni preparar el vaso de la mañana. Esos días, además de cuidar el plato, tomo una ayuda ya preparada, como complemento de mi alimentación y apoyo para el equilibrio del azúcar. No reemplaza nada de lo anterior."},
+    {"type": "p", "text": "La tomo como dice la etiqueta, ni más ni menos, y le aviso a mi médico lo que estoy tomando. Esta es la que uso yo:"},
+    {"type": "offer"},
+    {"type": "p", "text": "No soy médico: te cuento lo que hago yo. Si tienes sed muy seguido, mucho cansancio o diabetes en la familia, hazte revisar. Si tomas medicamentos, consulta a tu médico antes de agregar cualquier cosa."},
+    {"type": "teaser", "article": "protein-brownie", "hook": "Un huevo, cacao y una cucharada de yogur. ¿Sale un brownie de verdad?"},
+    {"type": "tip", "text": "Cambia primero el refresco de la comida por agua fría con limón. Es un solo cambio, pero se repite todos los días."}
+  ],
+  "next": ["sugar-damage", "protein-brownie", "aquafaba-mousse"]
+}

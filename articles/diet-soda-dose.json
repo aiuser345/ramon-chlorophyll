@@ -1,0 +1,80 @@
+{
+  "slug": "diet-soda-dose",
+  "videos": [
+    "diet-soda-dose-es"
+  ],
+  "codewords": [
+    "DOSIS"
+  ],
+  "keywords": [
+    "aspartame",
+    "refresco",
+    "dieta",
+    "metanol",
+    "fenilalanina",
+    "dosis"
+  ],
+  "topic": "sugar",
+  "stage": 1,
+  "fit": "medium",
+  "title": "¿Tu desayuno trae más «químicos» que una lata de refresco de dieta?",
+  "dek": "Jugo de tomate, leche y huevo traen lo mismo que la gente le teme al aspartame. La diferencia está en la dosis.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El refresco de dieta tiene aspartame, y dicen que te puede dejar ciego. Cuando lo escuché por primera vez, me asusté como todos. Luego me puse a ver de qué estaba hecho el miedo."
+    },
+    {
+      "type": "h2",
+      "text": "Qué hace el cuerpo con el aspartame"
+    },
+    {
+      "type": "p",
+      "text": "Tu cuerpo lo convierte en tres cosas: metanol, ácido aspártico y fenilalanina. Suena feo, ¿no? Pero mira dónde más aparecen esas mismas cosas."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Un vaso de jugo de tomate trae más metanol que una lata de refresco de dieta.",
+        "Un vaso de leche trae más fenilalanina que el aspartame de una lata.",
+        "Un solo huevo trae más ácido aspártico que varias latas juntas."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Lo que importa es la dosis"
+    },
+    {
+      "type": "p",
+      "text": "Entonces, ¿por qué nadie le tiene miedo al tomate, a la leche y al huevo? Porque lo que importa es cuánto. Para pasar el límite seguro de aspartame, un adulto tendría que tomar muchísimas latas cada día, mucho más de lo que toma cualquiera."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-sugar",
+      "hook": "¿Y el azúcar de verdad? Lo que yo hago para no depender del dulce"
+    },
+    {
+      "type": "p",
+      "text": "Hay una excepción que sí vale la pena saber: las latas dicen «contiene fenilalanina» porque hay personas que no la pueden procesar. Ellas sí deben evitarla. Para los demás, el miedo vende muchos malos consejos."
+    },
+    {
+      "type": "tip",
+      "text": "Que no te asuste el refresco de dieta no quiere decir que sea bueno. El agua sigue siendo mejor, y en mi casa es lo que va a la mesa."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "teaser",
+      "article": "sugar-damage",
+      "hook": "Lo que el azúcar le hace a tu cuerpo sí me preocupa. Te cuento por qué"
+    }
+  ],
+  "next": [
+    "guia-sugar",
+    "sugar-damage",
+    "alcohol-truth"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "kiwi-skin",
+  "videos": [
+    "kiwi-skin-es"
+  ],
+  "codewords": [
+    "KIWI"
+  ],
+  "keywords": [
+    "kiwi",
+    "piel del kiwi",
+    "actinidina",
+    "melatonina",
+    "dormir",
+    "digestión"
+  ],
+  "topic": "gut",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Por qué ya no pelo el kiwi (y me lo como antes de dormir)",
+  "dek": "La enzima que deshace la carne y la piel peluda que casi todos tiran a la basura.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Toda la vida pelé el kiwi y tiré la piel peluda sin mirarla. Hasta que entendí que lo que tiraba era justo la parte que más me interesa."
+    },
+    {
+      "type": "p",
+      "text": "Si pones kiwi sobre la carne cruda, al rato la carne se ablanda y se deshace. Eso es por la actinidina, una enzima que lleva el kiwi debajo de la piel y que corta las proteínas."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué me ayuda después de comer carne"
+    },
+    {
+      "type": "p",
+      "text": "Después de una comida con mucha carne, el estómago trabaja de más y a veces me quedo hinchado. Un kiwi de postre me ayuda a sentir la digestión más ligera. Es una costumbre sencilla que hice mía."
+    },
+    {
+      "type": "recipe",
+      "title": "Mi kiwi con piel",
+      "ingredients": [
+        "1 kiwi",
+        "Una esponja limpia solo para frutas",
+        "Agua"
+      ],
+      "steps": [
+        "Talla el kiwi con la esponja bajo el agua para quitarle la pelusa.",
+        "Después de una comida con carne, cómelo de postre para la digestión.",
+        "Para la noche, cómete un kiwi con piel una hora antes de dormir."
+      ],
+      "note": "Si eres alérgico al látex, el kiwi te puede dar reacción. En ese caso, mejor no."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿Qué más como cuando la digestión se pone lenta? Te lo cuento aquí"
+    },
+    {
+      "type": "h2",
+      "text": "El truco está en la piel"
+    },
+    {
+      "type": "p",
+      "text": "La piel del kiwi tiene serotonina vegetal, y el cuerpo usa la serotonina para hacer melatonina, la que nos ayuda a dormir. Por eso lo como en la noche. A mí me ayuda a cerrar el día tranquilo."
+    },
+    {
+      "type": "tip",
+      "text": "No tienes que masticar pelusa. Con la esponja bajo el agua queda lisa en un minuto."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico. Si tomas medicamentos, consulta a tu médico antes de cambiar tus costumbres."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "liver-fruits",
+      "hook": "El kiwi también está en mi lista de siete frutas para el hígado…"
+    }
+  ],
+  "next": [
+    "guia-gut",
+    "liver-fruits",
+    "sleep-socks"
+  ]
+}

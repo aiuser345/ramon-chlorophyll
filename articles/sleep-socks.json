@@ -1,0 +1,88 @@
+{
+ "slug": "sleep-socks",
+ "videos": [
+  "sleep-socks-es"
+ ],
+ "codewords": [
+  "SUEÑO"
+ ],
+ "keywords": [
+  "calcetines",
+  "dormir",
+  "pies",
+  "noche",
+  "lana",
+  "sueño"
+ ],
+ "topic": "pressure",
+ "stage": 2,
+ "fit": "medium",
+ "title": "Por qué duermo con calcetines (y no es por el frío)",
+ "dek": "Lo que pasa en el cuerpo cuando los pies se calientan antes de dormir.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Mi esposa se reía de mí por meterme a la cama con calcetines de lana. Ahora ella hace lo mismo. Algo tan simple puede cambiar cómo pasas la noche, y casi nadie sabe por qué."
+  },
+  {
+   "type": "h2",
+   "text": "Pies calientes, cuerpo listo para dormir"
+  },
+  {
+   "type": "p",
+   "text": "Para quedarse dormido, el cuerpo necesita bajar un poco su temperatura por dentro. Cuando calientas los pies, los vasos se abren y el cuerpo suelta por ahí el calor que le sobra. Esa es la señal: ya es hora de descansar."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Me duermo más rápido.",
+    "Duermo más tiempo seguido.",
+    "Me despierto menos en la noche."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "guia-pressure",
+   "hook": "¿Qué hago yo cuando el estrés no me deja descansar? Lo cuento aquí"
+  },
+  {
+   "type": "recipe",
+   "title": "Mi costumbre de calcetines",
+   "ingredients": [
+    "Unos calcetines gruesos de lana, limpios y secos"
+   ],
+   "steps": [
+    "Póntelos un rato antes de acostarte, cuando ya estés en casa tranquilo.",
+    "Que no aprieten en el tobillo: tienen que dejar correr la sangre.",
+    "Si a media noche te dan calor, quítatelos sin problema."
+   ],
+   "note": "Nada más. Pruébalo esta noche y mañana me cuentas."
+  },
+  {
+   "type": "tip",
+   "text": "Usa calcetines solo para dormir. Los del día traen humedad y los pies no se calientan igual."
+  },
+  {
+   "type": "p",
+   "text": "El buen sueño se arma con varias cosas pequeñas: cenar ligero, apagar la pantalla, el cuarto oscuro. Los calcetines son la más fácil de todas."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Si tienes mala circulación, diabetes o los pies se te duermen, pregúntale a tu médico antes."
+  },
+  {
+   "type": "teaser",
+   "article": "breathing-478",
+   "hook": "Y si aun así no llega el sueño, hay una respiración que hago yo…"
+  }
+ ],
+ "next": [
+  "guia-pressure",
+  "breathing-478",
+  "magnesium-yes-no"
+ ]
+}

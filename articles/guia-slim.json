@@ -1,0 +1,31 @@
+{
+  "slug": "guia-slim",
+  "videos": [],
+  "codewords": [],
+  "keywords": ["hinchado", "ligero", "desinflamar", "peso", "brócoli", "chía"],
+  "topic": "slim",
+  "stage": 3,
+  "fit": "high",
+  "title": "Cómo me siento más ligero sin dietas raras",
+  "dek": "Mi bebida de la mañana, recetas sin freír, lo que no hago y lo que tomo los días sin tiempo.",
+  "read_min": 4,
+  "blocks": [
+    {"type": "p", "text": "Al final del día me sentía hinchado y la ropa me apretaba más que antes. Y eso que no comía tanto. Pero cenaba tarde, tomaba poca agua y mucho de lo que comía venía en bolsa o en caja. Después de los cuarenta, eso se nota más."},
+    {"type": "p", "text": "No hice ninguna dieta de esas que te dejan con hambre. Fui cambiando lo que entraba a mi cocina, y con eso me empecé a sentir más ligero."},
+    {"type": "h2", "text": "Qué me funciona en casa"},
+    {"type": "recipe", "title": "Bebida de la mañana", "ingredients": ["El jugo de un limón", "Una cucharadita de chía", "Una cucharadita de cúrcuma", "Una pizca de pimienta negra", "Agua"], "steps": ["Pon todo en una olla con agua.", "Diez minutos a fuego lento.", "Cuélalo y tómalo tibio."], "note": "Es mi primer vaso del día, antes del café."},
+    {"type": "list", "items": ["Chips de brócoli: brócoli cocido, aplastado, con parmesano recién rallado, veinte minutos al horno a 200 grados. Crujiente, sin freír.", "Postre de casa: mi brownie de huevo, cacao y yogur griego, sin azúcar refinada.", "Cenar temprano: algo ligero antes de las ocho. Al otro día se nota.", "Agua durante el día: menos refresco y más agua natural."]},
+    {"type": "teaser", "article": "broccoli-chips", "hook": "Mis nietos ahora me piden brócoli. ¿Cuál es el truco?"},
+    {"type": "p", "text": "Lo que más hincha no es la comida casera, sino la de paquete: trae sal, azúcar y harina que no se ven. Cuando cocino yo, sé lo que lleva el plato. Y si además me muevo un poco después de comer, la tarde se siente distinta."},
+    {"type": "h2", "text": "Lo que no hago"},
+    {"type": "list", "items": ["No creo en bajar de talla en una semana. Lo que se sostiene es lo que hago todos los días.", "No dejo de comer ni me salto comidas: eso solo me traía antojos.", "No dejo lo que me indicó el médico por ninguna bebida ni receta."]},
+    {"type": "h2", "text": "Cuando no me da tiempo de cocinar"},
+    {"type": "p", "text": "Hay días de mucho trabajo en que no preparo la bebida ni el horno. Para esos días tomo además una ayuda ya preparada, como complemento de una alimentación ligera. No reemplaza la comida casera ni el movimiento."},
+    {"type": "p", "text": "La tomo como dice la etiqueta, ni más ni menos. Esta es la que uso yo:"},
+    {"type": "offer"},
+    {"type": "p", "text": "No soy médico: te cuento lo que hago en mi cocina. Si el peso cambia mucho sin razón o te hinchas seguido, ve a consulta. Si tomas medicamentos, consulta a tu médico antes de agregar cualquier cosa."},
+    {"type": "teaser", "article": "healer-detox-drink", "hook": "Lo que comes «sano» cada día puede ser lo que no te deja desinflamarte…"},
+    {"type": "tip", "text": "Empieza por la cena: más temprano y más ligera. Es el cambio que yo noté primero, al día siguiente."}
+  ],
+  "next": ["healer-detox-drink", "broccoli-chips", "protein-brownie"]
+}

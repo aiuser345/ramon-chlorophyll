@@ -1,0 +1,872 @@
+{
+ "articles": [
+  {
+   "slug": "apple-marshmallow",
+   "title": "Malvaviscos de manzana: parecen algodón de azúcar, pero no lo son",
+   "dek": "Solo manzana, poquita agua y la batidora a lo máximo. El dulce lo pone la propia fruta.",
+   "topic": "sugar",
+   "stage": 1,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "apple-marshmallow-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "malvaviscos",
+    "manzana",
+    "algodón",
+    "batidora",
+    "esponjosa"
+   ],
+   "cover": "img/articles/apple-marshmallow.jpg"
+  },
+  {
+   "slug": "aquafaba-mousse",
+   "title": "El agua de los garbanzos que tiras se vuelve mousse de chocolate",
+   "dek": "Sin huevo, sin crema y sin azúcar refinada. Solo esa agua turbia de la lata, cacao y un poquito de miel de maple.",
+   "topic": "sugar",
+   "stage": 1,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "aquafaba-mousse-es"
+   ],
+   "codewords": [
+    "MOUSSE"
+   ],
+   "keywords": [
+    "garbanzos",
+    "aquafaba",
+    "mousse",
+    "chocolate",
+    "cacao",
+    "maple"
+   ],
+   "cover": "img/articles/aquafaba-mousse.jpg"
+  },
+  {
+   "slug": "broccoli-chips",
+   "title": "Bocaditos de brócoli que truenan como papitas",
+   "dek": "Brócoli aplastado, parmesano recién rallado y el horno a 200 grados. Mis nietos ahora me piden brócoli.",
+   "topic": "slim",
+   "stage": 1,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "broccoli-chips-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "brócoli",
+    "parmesano",
+    "crujiente",
+    "papitas",
+    "bocaditos",
+    "horno"
+   ],
+   "cover": "img/articles/broccoli-chips.jpg"
+  },
+  {
+   "slug": "diet-soda-dose",
+   "title": "¿Tu desayuno trae más «químicos» que una lata de refresco de dieta?",
+   "dek": "Jugo de tomate, leche y huevo traen lo mismo que la gente le teme al aspartame. La diferencia está en la dosis.",
+   "topic": "sugar",
+   "stage": 1,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "diet-soda-dose-es"
+   ],
+   "codewords": [
+    "DOSIS"
+   ],
+   "keywords": [
+    "aspartame",
+    "refresco",
+    "dieta",
+    "metanol",
+    "fenilalanina",
+    "dosis"
+   ],
+   "cover": "img/articles/diet-soda-dose.jpg"
+  },
+  {
+   "slug": "egg-water-hair",
+   "title": "El agua de los huevos que tiras cada mañana (y lo que hago con ella)",
+   "dek": "Antes la echaba al fregadero. Ahora la guardo en un atomizador para las raíces del pelo.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 2,
+   "videos": [
+    "egg-water-hair-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "huevos",
+    "agua de huevo",
+    "pelo",
+    "cabello",
+    "raíces",
+    "atomizador"
+   ],
+   "cover": "img/articles/egg-water-hair.jpg"
+  },
+  {
+   "slug": "kitchen-tests",
+   "title": "Tres pruebas que hago en mi cocina antes de dar de comer a mi familia",
+   "dek": "El pollo con agua hirviendo, la carne molida con una servilleta y el té en agua fría.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 2,
+   "videos": [
+    "kitchen-tests-es"
+   ],
+   "codewords": [],
+   "keywords": [
+    "pollo crudo",
+    "agua hirviendo",
+    "carne molida",
+    "servilleta",
+    "bolsita de té",
+    "agua fría"
+   ],
+   "cover": "img/articles/kitchen-tests.jpg"
+  },
+  {
+   "slug": "make-your-bed",
+   "title": "Mira tu cama ahora mismo: ya sabe cómo manejas tu dinero",
+   "dek": "Las tazas en el fregadero, los zapatos tirados y la disciplina para ahorrar vienen del mismo lugar.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "make-your-bed-es"
+   ],
+   "codewords": [
+    "RUTINA"
+   ],
+   "keywords": [
+    "cama",
+    "desorden",
+    "disciplina",
+    "rutina",
+    "hábitos",
+    "ricos"
+   ],
+   "cover": "img/articles/make-your-bed.jpg"
+  },
+  {
+   "slug": "market-food-tricks",
+   "title": "Tres pruebas con agua antes de cocinar lo que compraste en el mercado",
+   "dek": "El salmón en agua caliente, el pescado en agua fría y el brócoli con vinagre. El agua nunca miente.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "market-food-tricks-es"
+   ],
+   "codewords": [],
+   "keywords": [
+    "salmón",
+    "pescado",
+    "brócoli",
+    "vinagre",
+    "agua fría",
+    "mercado"
+   ],
+   "cover": "img/articles/market-food-tricks.jpg"
+  },
+  {
+   "slug": "market-veg-pick",
+   "title": "Cómo escojo las verduras en el mercado (y cuáles dejo)",
+   "dek": "Lo que miro en el pimiento, el ajo, la berenjena, el limón y el jengibre antes de pagar.",
+   "topic": "gut",
+   "stage": 1,
+   "fit": "low",
+   "read_min": 4,
+   "videos": [
+    "market-veg-pick-es",
+    "market-veg-pick-u1-es",
+    "market-veg-pick-u2-es",
+    "market-veg-pick-u3-es",
+    "market-veg-pick-u4-es"
+   ],
+   "codewords": [
+    "VERDE"
+   ],
+   "keywords": [
+    "pimiento",
+    "ajo",
+    "berenjena",
+    "limón",
+    "jengibre",
+    "mercado"
+   ],
+   "cover": "img/articles/market-veg-pick.jpg"
+  },
+  {
+   "slug": "mattress-salt",
+   "title": "Un puñado de sal en el colchón: el truco de mi esposa",
+   "dek": "Sal, bicarbonato, suavizante y una taza de agua para limpiar el colchón y quitarle el mal olor.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "mattress-salt-es"
+   ],
+   "codewords": [
+    "COLCHÓN"
+   ],
+   "keywords": [
+    "colchón",
+    "sal",
+    "bicarbonato",
+    "suavizante",
+    "ácaros",
+    "comezón"
+   ],
+   "cover": "img/articles/mattress-salt.jpg"
+  },
+  {
+   "slug": "oil-down-drain",
+   "title": "No tires el aceite de la sartén al fregadero: haz esto",
+   "dek": "El aceite se endurece en los tubos y el olor llega a toda la casa. Con bicarbonato lo tiras a la basura.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "oil-down-drain-es"
+   ],
+   "codewords": [],
+   "keywords": [
+    "aceite",
+    "sartén",
+    "fregadero",
+    "bicarbonato",
+    "tubos",
+    "mal olor"
+   ],
+   "cover": "img/articles/oil-down-drain.jpg"
+  },
+  {
+   "slug": "supplement-timing",
+   "title": "A qué hora tomo cada vitamina (y por qué no todas juntas)",
+   "dek": "Vitamina D, zinc, omega-3, vitamina C, magnesio y creatina: la hora importa.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "supplement-timing-es"
+   ],
+   "codewords": [
+    "GUÍA"
+   ],
+   "keywords": [
+    "suplementos",
+    "vitaminas",
+    "creatina",
+    "zinc",
+    "omega",
+    "magnesio"
+   ],
+   "cover": "img/articles/supplement-timing.jpg"
+  },
+  {
+   "slug": "teeth-whitening-paste",
+   "title": "Mi pasta de coco y bicarbonato para el amarillo de los dientes",
+   "dek": "Tres cosas que ya tienes en la cocina, dos minutos de cepillado y un cuidado importante.",
+   "topic": null,
+   "stage": 1,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "teeth-whitening-paste-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "dientes",
+    "coco",
+    "bicarbonato",
+    "pasta",
+    "manchas",
+    "amarillo"
+   ],
+   "cover": "img/articles/teeth-whitening-paste.jpg"
+  },
+  {
+   "slug": "alcohol-truth",
+   "title": "Lo que una copa «para relajarte» le cobra a tu cuerpo",
+   "dek": "No hace falta emborracharse: lo que muchos toman en una semana ya pesa en el sueño, el peso y la cabeza.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "alcohol-truth-es"
+   ],
+   "codewords": [
+    "SANO"
+   ],
+   "keywords": [
+    "alcohol",
+    "copa",
+    "cortisol",
+    "sueño",
+    "cerebro",
+    "tóxica"
+   ],
+   "cover": "img/articles/alcohol-truth.jpg"
+  },
+  {
+   "slug": "backed-up-gut",
+   "title": "Calcetines que marcan, jeans que aprietan: lo que reviso por dentro",
+   "dek": "Las señales que me hacen pensar en mi intestino y la bebida tibia de limón, chía y cúrcuma que preparo en casa.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "backed-up-gut-es"
+   ],
+   "codewords": [
+    "INTESTINO"
+   ],
+   "keywords": [
+    "intestino",
+    "calcetines",
+    "jeans",
+    "papada",
+    "chía",
+    "cúrcuma",
+    "limón"
+   ],
+   "cover": "img/articles/backed-up-gut.jpg"
+  },
+  {
+   "slug": "breathing-478",
+   "title": "4-7-8: la respiración que hago cuando el día me pesa",
+   "dek": "Cuatro segundos para tomar aire, siete para sostenerlo, ocho para soltarlo. Tres rondas y el cuerpo baja la guardia.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "breathing-478-es"
+   ],
+   "codewords": [
+    "CALMA"
+   ],
+   "keywords": [
+    "respiración",
+    "478",
+    "estrés",
+    "dormir",
+    "respira",
+    "calma"
+   ],
+   "cover": "img/articles/breathing-478.jpg"
+  },
+  {
+   "slug": "clove-lime-tea",
+   "title": "Clavo y limón hirviendo juntos: el té dorado de mi abuela",
+   "dek": "Clavo, limón, canela, jengibre y una pizca de cúrcuma. Lo tomo cuando siento la panza pesada.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "clove-lime-tea-es"
+   ],
+   "codewords": [
+    "TÉ"
+   ],
+   "keywords": [
+    "clavo",
+    "limón",
+    "canela",
+    "jengibre",
+    "panza",
+    "té"
+   ],
+   "cover": "img/articles/clove-lime-tea.jpg"
+  },
+  {
+   "slug": "garlic-vinegar-tonic",
+   "title": "El frasco de ajo y vinagre que nunca faltó en la cocina de mi familia",
+   "dek": "Ajo, vinagre de manzana, limón, miel y sal rosada. Cómo lo preparo y cómo lo tomo cada mañana.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "garlic-vinegar-tonic-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "ajo",
+    "vinagre de manzana",
+    "limón",
+    "miel",
+    "sal rosada",
+    "venas",
+    "ayunas"
+   ],
+   "cover": "img/articles/garlic-vinegar-tonic.jpg"
+  },
+  {
+   "slug": "healer-detox-drink",
+   "title": "Mi bebida de limón, chía y cúrcuma para las mañanas pesadas",
+   "dek": "Diez minutos a fuego lento, se cuela y listo. Por qué la tomo cuando me siento hinchado.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "healer-detox-drink-es"
+   ],
+   "codewords": [
+    "RECETAS"
+   ],
+   "keywords": [
+    "limón",
+    "chía",
+    "cúrcuma",
+    "pimienta negra",
+    "hinchazón",
+    "desinflamar"
+   ],
+   "cover": "img/articles/healer-detox-drink.jpg"
+  },
+  {
+   "slug": "iodine-foot-grid",
+   "title": "La rejilla de yodo que mi abuela pintaba en los pies antes de dormir",
+   "dek": "Una costumbre de farmacia que hago dos veces al año, y la regla de la mañana que me enseñó ella.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "iodine-foot-grid-es"
+   ],
+   "codewords": [
+    "YODO"
+   ],
+   "keywords": [
+    "yodo",
+    "rejilla",
+    "plantas de los pies",
+    "talones",
+    "dormir",
+    "abuela"
+   ],
+   "cover": "img/articles/iodine-foot-grid.jpg"
+  },
+  {
+   "slug": "kiwi-skin",
+   "title": "Por qué ya no pelo el kiwi (y me lo como antes de dormir)",
+   "dek": "La enzima que deshace la carne y la piel peluda que casi todos tiran a la basura.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "kiwi-skin-es"
+   ],
+   "codewords": [
+    "KIWI"
+   ],
+   "keywords": [
+    "kiwi",
+    "piel del kiwi",
+    "actinidina",
+    "melatonina",
+    "dormir",
+    "digestión"
+   ],
+   "cover": "img/articles/kiwi-skin.jpg"
+  },
+  {
+   "slug": "leg-bounce",
+   "title": "Esa pierna que rebota cuando estás sentado no es una mala costumbre",
+   "dek": "Parece nervios, pero puede que te esté cuidando. Lo que pasa con la sangre cuando pasas horas quieto.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "leg-bounce-es"
+   ],
+   "codewords": [
+    "PIERNA"
+   ],
+   "keywords": [
+    "pierna",
+    "rebotar",
+    "sentado",
+    "circulación",
+    "arterias",
+    "nervios"
+   ],
+   "cover": "img/articles/leg-bounce.jpg"
+  },
+  {
+   "slug": "liver-fruits",
+   "title": "Las siete frutas que como cuando pienso en mi hígado",
+   "dek": "Manzana, kiwi, frambuesas, arándanos, pera, aguacate y granada. Casi todos tiran la mejor parte con la cáscara.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "liver-fruits-es"
+   ],
+   "codewords": [
+    "HÍGADO"
+   ],
+   "keywords": [
+    "hígado graso",
+    "frutas",
+    "fibra",
+    "manzana",
+    "kiwi",
+    "frambuesas",
+    "granada",
+    "aguacate"
+   ],
+   "cover": "img/articles/liver-fruits.jpg"
+  },
+  {
+   "slug": "magnesium-seed-powder",
+   "title": "Mi polvo de magnesio de la alacena: cuatro cosas y una licuadora",
+   "dek": "Almendras, semillas de calabaza, ajonjolí y cacao crudo. Una cucharada al día en lo que comas.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "magnesium-seed-powder-es"
+   ],
+   "codewords": [
+    "MAGNESIO"
+   ],
+   "keywords": [
+    "magnesio",
+    "almendras",
+    "semillas de calabaza",
+    "ajonjolí",
+    "cacao crudo",
+    "polvo"
+   ],
+   "cover": "img/articles/magnesium-seed-powder.jpg"
+  },
+  {
+   "slug": "magnesium-yes-no",
+   "title": "Magnesio, ¿sí o no? Mis respuestas cortas a las dudas de siempre",
+   "dek": "Corazón, presión, huesos, migraña, sueño y nervios. Y por qué no todos los magnesios son iguales.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 4,
+   "videos": [
+    "magnesium-yes-no-es"
+   ],
+   "codewords": [
+    "MAGNESIO"
+   ],
+   "keywords": [
+    "magnesio",
+    "glicinato",
+    "presión",
+    "migraña",
+    "sueño",
+    "huesos"
+   ],
+   "cover": "img/articles/magnesium-yes-no.jpg"
+  },
+  {
+   "slug": "onion-phlegm",
+   "title": "Cebolla y jengibre para la flema pegada en la garganta",
+   "dek": "El agua morada de mi abuela: cebolla, jengibre, una cucharada de miel y una de aceite de oliva.",
+   "topic": "immune",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "onion-phlegm-es"
+   ],
+   "codewords": [
+    "CEBOLLA"
+   ],
+   "keywords": [
+    "cebolla",
+    "jengibre",
+    "flema",
+    "moco",
+    "garganta",
+    "miel"
+   ],
+   "cover": "img/articles/onion-phlegm.jpg"
+  },
+  {
+   "slug": "pomegranate-peel",
+   "title": "La parte de la granada que casi todos tiran a la basura",
+   "dek": "Por qué guardo la cáscara para el té y como la media granada de la mañana con kéfir.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 4,
+   "videos": [
+    "pomegranate-peel-es"
+   ],
+   "codewords": [
+    "GRANADA"
+   ],
+   "keywords": [
+    "granada",
+    "cáscara",
+    "kéfir",
+    "polifenoles",
+    "mitocondrias",
+    "té"
+   ],
+   "cover": "img/articles/pomegranate-peel.jpg"
+  },
+  {
+   "slug": "protein-brownie",
+   "title": "El brownie que sale con un huevo y cacao",
+   "dek": "Oscuro, húmedo y sin azúcar refinada. Así lo hago en mi cocina, paso a paso.",
+   "topic": "sugar",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "protein-brownie-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "brownie",
+    "huevo",
+    "cacao",
+    "yogur",
+    "miel",
+    "proteína"
+   ],
+   "cover": "img/articles/protein-brownie.jpg"
+  },
+  {
+   "slug": "sleep-socks",
+   "title": "Por qué duermo con calcetines (y no es por el frío)",
+   "dek": "Lo que pasa en el cuerpo cuando los pies se calientan antes de dormir.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "sleep-socks-es"
+   ],
+   "codewords": [
+    "SUEÑO"
+   ],
+   "keywords": [
+    "calcetines",
+    "dormir",
+    "pies",
+    "noche",
+    "lana",
+    "sueño"
+   ],
+   "cover": "img/articles/sleep-socks.jpg"
+  },
+  {
+   "slug": "soda-gargle",
+   "title": "El olor que sale de la garganta y lo que hago cada noche",
+   "dek": "Agua tibia, bicarbonato, sal y limón: mis gárgaras de antes de dormir.",
+   "topic": "immune",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "soda-gargle-es"
+   ],
+   "codewords": [
+    "SANAR"
+   ],
+   "keywords": [
+    "bicarbonato",
+    "gárgaras",
+    "garganta",
+    "aliento",
+    "olor",
+    "limón"
+   ],
+   "cover": "img/articles/soda-gargle.jpg"
+  },
+  {
+   "slug": "sugar-damage",
+   "title": "Los antojos de azúcar que no se van con fuerza de voluntad",
+   "dek": "Lo que tomo cada mañana en ayunas cuando el cuerpo me pide dulce todo el día.",
+   "topic": "sugar",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [
+    "sugar-damage-es"
+   ],
+   "codewords": [
+    "AZÚCAR"
+   ],
+   "keywords": [
+    "azúcar",
+    "antojos",
+    "cúrcuma",
+    "jengibre",
+    "cayena",
+    "ayunas"
+   ],
+   "cover": "img/articles/sugar-damage.jpg"
+  },
+  {
+   "slug": "turmeric-lung-drink",
+   "title": "La bebida de cúrcuma que tomo cuando el pecho se siente cargado",
+   "dek": "Cúrcuma, jengibre fresco, limón y miel: diez minutos en la olla y una taza tibia cada mañana.",
+   "topic": "immune",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "turmeric-lung-drink-es"
+   ],
+   "codewords": [
+    "SÍ"
+   ],
+   "keywords": [
+    "cúrcuma",
+    "jengibre",
+    "pulmones",
+    "flema",
+    "limón",
+    "miel"
+   ],
+   "cover": "img/articles/turmeric-lung-drink.jpg"
+  },
+  {
+   "slug": "guia-gut",
+   "title": "Lo que hago en casa cuando la barriga se pone pesada",
+   "dek": "Mis costumbres de cocina para la digestión, lo que no hago nunca y lo que tomo los días sin tiempo.",
+   "topic": "gut",
+   "stage": 3,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [],
+   "codewords": [],
+   "keywords": [
+    "barriga",
+    "digestión",
+    "panza",
+    "fibra",
+    "intestino",
+    "hinchazón"
+   ],
+   "cover": "img/topics/gut.jpg"
+  },
+  {
+   "slug": "guia-joints",
+   "title": "Rodillas que crujen: lo que hago yo para seguir moviéndome",
+   "dek": "Mi rutina de movimiento suave, la bebida dorada de la mañana, lo que no hago y lo que uso además.",
+   "topic": "joints",
+   "stage": 3,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [],
+   "codewords": [],
+   "keywords": [
+    "rodillas",
+    "articulaciones",
+    "piernas",
+    "sentado",
+    "cúrcuma",
+    "caminar"
+   ],
+   "cover": "img/topics/joints.jpg"
+  },
+  {
+   "slug": "guia-pressure",
+   "title": "Mi rutina para la tensión: respirar, dormir y menos sal",
+   "dek": "Lo que hago en casa cuando el día pesa, lo que no hago nunca y lo que tomo además.",
+   "topic": "pressure",
+   "stage": 3,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [],
+   "codewords": [],
+   "keywords": [
+    "presión",
+    "estrés",
+    "respiración",
+    "sueño",
+    "magnesio",
+    "calma"
+   ],
+   "cover": "img/topics/pressure.jpg"
+  },
+  {
+   "slug": "guia-slim",
+   "title": "Cómo me siento más ligero sin dietas raras",
+   "dek": "Mi bebida de la mañana, recetas sin freír, lo que no hago y lo que tomo los días sin tiempo.",
+   "topic": "slim",
+   "stage": 3,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [],
+   "codewords": [],
+   "keywords": [
+    "hinchado",
+    "ligero",
+    "desinflamar",
+    "peso",
+    "brócoli",
+    "chía"
+   ],
+   "cover": "img/topics/slim.jpg"
+  },
+  {
+   "slug": "guia-sugar",
+   "title": "Cómo le bajé al dulce sin pelearme con la cocina",
+   "dek": "Lo que cambié en mi mesa para los antojos de azúcar, lo que no hago y lo que tomo además.",
+   "topic": "sugar",
+   "stage": 3,
+   "fit": "high",
+   "read_min": 4,
+   "videos": [],
+   "codewords": [],
+   "keywords": [
+    "azúcar",
+    "antojos",
+    "dulce",
+    "refresco",
+    "postre"
+   ],
+   "cover": "img/topics/sugar.jpg"
+  }
+ ]
+}

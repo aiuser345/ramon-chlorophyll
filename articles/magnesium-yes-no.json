@@ -1,0 +1,99 @@
+{
+  "slug": "magnesium-yes-no",
+  "videos": [
+    "magnesium-yes-no-es"
+  ],
+  "codewords": [
+    "MAGNESIO"
+  ],
+  "keywords": [
+    "magnesio",
+    "glicinato",
+    "presión",
+    "migraña",
+    "sueño",
+    "huesos"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "Magnesio, ¿sí o no? Mis respuestas cortas a las dudas de siempre",
+  "dek": "Corazón, presión, huesos, migraña, sueño y nervios. Y por qué no todos los magnesios son iguales.",
+  "read_min": 4,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En la familia siempre hay alguien que pregunta lo mismo: ¿el magnesio sirve o es moda? Yo lo contesto como en el video, pregunta por pregunta, sí o no. Aquí te dejo cada respuesta con un poco más de calma."
+    },
+    {
+      "type": "list",
+      "items": [
+        "¿Tiene que ver con el corazón y la presión? Sí, el magnesio ayuda a que los músculos, también los de los vasos, se relajen.",
+        "¿Solo se toma de noche? No, depende de para qué lo quieras.",
+        "¿Tiene que ver con los huesos? Sí, una buena parte del magnesio del cuerpo está en ellos.",
+        "¿Ayuda con la migraña y el dolor de cabeza? Mucha gente dice que sí.",
+        "¿Da sueño de día? No.",
+        "¿Ayuda con las molestias antes de la regla? Muchas mujeres dicen que sí.",
+        "¿Calma los nervios? Sí, a mí me deja más tranquilo.",
+        "¿Mejora el sueño? A mí sí."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "La pregunta que más sorprende"
+    },
+    {
+      "type": "p",
+      "text": "¿Todos los magnesios son iguales? No. El magnesio siempre viene unido a otra cosa, y esa pareja cambia cómo se siente en el cuerpo. El glicinato de magnesio es el que más se usa para dormir, porque es suave con el estómago."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Sueño ligero, nervios y presión que sube? Lo que cambié en mis noches"
+    },
+    {
+      "type": "h2",
+      "text": "Primero, la comida"
+    },
+    {
+      "type": "p",
+      "text": "Antes de comprar nada, yo miro el plato: semillas, almendras, cacao, verduras de hoja verde, frijoles. Con eso hasta hago un polvo que guardo en un frasco y le pongo una cucharada a la comida."
+    },
+    {
+      "type": "recipe",
+      "title": "Cómo lo pienso yo antes de tomar magnesio",
+      "ingredients": [
+        "Tu lista de lo que ya tomas cada día",
+        "Una pregunta clara: ¿lo quiero para dormir, para los calambres o para los nervios?"
+      ],
+      "steps": [
+        "Revisa si en tu comida ya hay semillas, almendras, cacao y verduras verdes.",
+        "Decide para qué lo quieres, porque eso decide la forma.",
+        "Para dormir, la forma que más se usa es el glicinato.",
+        "La cantidad la ves con tu médico; en el video digo que a la mayoría le va bien entre doscientos y cuatrocientos miligramos al día."
+      ],
+      "note": "Es mi manera de ordenar las dudas, no una indicación para ti."
+    },
+    {
+      "type": "tip",
+      "text": "Si tomas medicamentos, consulta a tu médico antes de sumar magnesio, sobre todo si tienes algo en los riñones."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "p",
+      "text": "Y si quieres saber cuál tomo yo para dormir, comenta MAGNESIO en el video y te lo digo."
+    },
+    {
+      "type": "teaser",
+      "article": "magnesium-seed-powder",
+      "hook": "Mi magnesio de la alacena: cuatro cosas, una licuadora y un frasco"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "magnesium-seed-powder",
+    "supplement-timing"
+  ]
+}

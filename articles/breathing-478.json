@@ -1,0 +1,96 @@
+{
+  "slug": "breathing-478",
+  "videos": [
+    "breathing-478-es"
+  ],
+  "codewords": [
+    "CALMA"
+  ],
+  "keywords": [
+    "respiración",
+    "478",
+    "estrés",
+    "dormir",
+    "respira",
+    "calma"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "4-7-8: la respiración que hago cuando el día me pesa",
+  "dek": "Cuatro segundos para tomar aire, siete para sostenerlo, ocho para soltarlo. Tres rondas y el cuerpo baja la guardia.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "¿Estrés? ¿Mente nublada? ¿No duermes bien? Hay días que pesan, y el cuerpo se queda en alerta aunque ya estés en el sillón. Para esos días tengo un número: 4, 7, 8."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo se hace"
+    },
+    {
+      "type": "recipe",
+      "title": "Respiración 4-7-8",
+      "ingredients": [
+        "Un lugar donde sentarte o acostarte",
+        "Un par de minutos para ti"
+      ],
+      "steps": [
+        "Siéntate cómodo y suelta los hombros.",
+        "Toma aire por la nariz contando hasta 4.",
+        "Sostén el aire contando hasta 7.",
+        "Suéltalo despacio por la boca contando hasta 8.",
+        "Haz 3 rondas así."
+      ],
+      "note": "Si te mareas, para y respira normal. Lo importante es soltar el aire más largo de lo que lo tomaste."
+    },
+    {
+      "type": "h2",
+      "text": "¿Por qué el cuerpo le hace caso?"
+    },
+    {
+      "type": "p",
+      "text": "Cuando estamos tensos respiramos corto y rápido, y el cuerpo lo toma como señal de peligro. Al soltar el aire despacio, más largo de lo que lo tomas, le dices lo contrario: que ya puede bajar la guardia. El corazón se calma y la cabeza se aclara."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Te late fuerte el corazón cuando te estresas? Lo que yo hago está aquí"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo la uso yo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "En el sillón, cuando el día pesa.",
+        "En la cama, antes de dormir.",
+        "Antes de una plática difícil.",
+        "Cuando la cabeza se nubla y no puedo pensar claro."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Guárdalo para tu próximo día pesado. No esperes a estar muy alterado: empieza con la primera señal."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "teaser",
+      "article": "sleep-socks",
+      "hook": "¿Calcetines para dormir mejor? Parece cuento, pero te explico por qué"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "sleep-socks",
+    "make-your-bed"
+  ]
+}

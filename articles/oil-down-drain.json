@@ -1,0 +1,74 @@
+{
+  "slug": "oil-down-drain",
+  "videos": [
+    "oil-down-drain-es"
+  ],
+  "codewords": [],
+  "keywords": [
+    "aceite",
+    "sartén",
+    "fregadero",
+    "bicarbonato",
+    "tubos",
+    "mal olor"
+  ],
+  "topic": null,
+  "stage": 1,
+  "fit": "low",
+  "title": "No tires el aceite de la sartén al fregadero: haz esto",
+  "dek": "El aceite se endurece en los tubos y el olor llega a toda la casa. Con bicarbonato lo tiras a la basura.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mi nieta iba a tirar el aceite de la sartén al fregadero, y la paré justo a tiempo. Ni al fregadero ni al escusado, mija. ¿Y entonces dónde? Te cuento."
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa en los tubos"
+    },
+    {
+      "type": "p",
+      "text": "El aceite no se disuelve en el agua. Flota, se enfría, se endurece y se pega a los tubos. Poco a poco el agua ya no baja, y esa mugre empieza a apestar. La cocina de mi tía olió así durante meses."
+    },
+    {
+      "type": "recipe",
+      "title": "Cómo tiro el aceite de la sartén",
+      "ingredients": [
+        "El aceite que quedó en la sartén",
+        "Bicarbonato",
+        "Una bolsa"
+      ],
+      "steps": [
+        "Deja que el aceite se entibie, no lo toques caliente.",
+        "Echa bicarbonato al aceite, ahí mismo en la sartén.",
+        "Espera a que lo absorba todo.",
+        "Pásalo a una bolsa y a la basura."
+      ],
+      "note": "Si es mucho aceite, ve echando bicarbonato poco a poco hasta que ya no quede líquido."
+    },
+    {
+      "type": "teaser",
+      "article": "kitchen-tests",
+      "hook": "¿Tu miel o tu aceite son lo que dice la etiqueta? Pruebas de mi cocina"
+    },
+    {
+      "type": "tip",
+      "text": "Antes de lavar la sartén, límpiala con una servilleta de papel. Así casi nada de grasa llega al fregadero."
+    },
+    {
+      "type": "p",
+      "text": "Guarda esta página para la próxima vez que cocines. Te ahorras el plomero y el olor."
+    },
+    {
+      "type": "teaser",
+      "article": "liver-fruits",
+      "hook": "La grasa tapa los tubos de la casa. ¿Qué fruta pongo en mi mesa por el hígado?"
+    }
+  ],
+  "next": [
+    "kitchen-tests",
+    "mattress-salt",
+    "market-food-tricks"
+  ]
+}

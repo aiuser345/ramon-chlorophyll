@@ -1,0 +1,92 @@
+{
+  "slug": "clove-lime-tea",
+  "videos": [
+    "clove-lime-tea-es"
+  ],
+  "codewords": [
+    "TÉ"
+  ],
+  "keywords": [
+    "clavo",
+    "limón",
+    "canela",
+    "jengibre",
+    "panza",
+    "té"
+  ],
+  "topic": "gut",
+  "stage": 2,
+  "fit": "high",
+  "title": "Clavo y limón hirviendo juntos: el té dorado de mi abuela",
+  "dek": "Clavo, limón, canela, jengibre y una pizca de cúrcuma. Lo tomo cuando siento la panza pesada.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Clavo y limón en la misma olla. Suena raro, pero en mi familia es de toda la vida. Mi abuela lo ponía a hervir cuando alguien andaba con la panza pesada o hinchada, y decía que espantaba los bichos de la panza."
+    },
+    {
+      "type": "h2",
+      "text": "Así lo preparo"
+    },
+    {
+      "type": "recipe",
+      "title": "Té dorado de clavo y limón",
+      "ingredients": [
+        "Agua",
+        "Clavos enteros",
+        "Unas rodajas de limón",
+        "Una raja de canela",
+        "Unas rodajas de jengibre fresco",
+        "Una pizca de cúrcuma"
+      ],
+      "steps": [
+        "Pon a hervir el agua.",
+        "Échale los clavos enteros y las rodajas de limón.",
+        "Agrega la raja de canela y las rodajas de jengibre fresco.",
+        "Al final, una pizca de cúrcuma.",
+        "Déjalo diez minutos a fuego lento.",
+        "Cuélalo y listo."
+      ],
+      "note": "Mi abuela lo hacía sin medir nada, y yo tampoco mido."
+    },
+    {
+      "type": "h2",
+      "text": "¿Por qué estas especias juntas?"
+    },
+    {
+      "type": "p",
+      "text": "El clavo, el jengibre y la canela son especias calientes que en muchas cocinas se usan desde siempre después de comer pesado. El limón le da su aroma fresco y la cúrcuma, el color dorado. Tomado tibio, a mí me asienta la panza y me siento más ligero."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿La panza pesada después de comer? Todo lo que hago yo está en esta guía"
+    },
+    {
+      "type": "p",
+      "text": "No es magia ni lo vendo como tal. Es una taza caliente con especias que conozco de toda la vida. Lo que sí noto es que, cuando lo tomo, como más despacio y me cuido más el resto del día."
+    },
+    {
+      "type": "tip",
+      "text": "El jengibre fresco pica. Si es tu primera vez, empieza con pocas rodajas y ve subiendo a tu gusto."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "teaser",
+      "article": "backed-up-gut",
+      "hook": "¿Te marcan los calcetines y te aprietan los jeans? Esto es lo que reviso"
+    }
+  ],
+  "next": [
+    "guia-gut",
+    "backed-up-gut",
+    "turmeric-lung-drink"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "soda-gargle",
+ "videos": [
+  "soda-gargle-es"
+ ],
+ "codewords": [
+  "SANAR"
+ ],
+ "keywords": [
+  "bicarbonato",
+  "gárgaras",
+  "garganta",
+  "aliento",
+  "olor",
+  "limón"
+ ],
+ "topic": "immune",
+ "stage": 2,
+ "fit": "medium",
+ "title": "El olor que sale de la garganta y lo que hago cada noche",
+ "dek": "Agua tibia, bicarbonato, sal y limón: mis gárgaras de antes de dormir.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Hay un olor que no es el mal aliento de siempre. Sale del fondo de la garganta, y por más enjuague bucal que uses, vuelve. El enjuague se queda en la boca y no llega hasta allá."
+  },
+  {
+   "type": "h2",
+   "text": "¿De dónde sale ese olor?"
+  },
+  {
+   "type": "p",
+   "text": "En el fondo de la garganta, en los pliegues de las amígdalas, se juntan restos de comida y bacterias. A veces se forman unas piedritas blancas que huelen fuerte. Por eso el cepillo y el enjuague no bastan."
+  },
+  {
+   "type": "recipe",
+   "title": "Mis gárgaras de bicarbonato",
+   "ingredients": [
+    "Un vaso de agua tibia",
+    "1 cucharadita de bicarbonato",
+    "Una pizca de sal",
+    "Un poco de jugo de limón"
+   ],
+   "steps": [
+    "Pon el bicarbonato, la sal y el limón en el agua tibia.",
+    "Revuélvelo bien hasta que se disuelva.",
+    "Cada noche, antes de dormir, haz gárgaras hondas y despacio.",
+    "Escupe todo. No te lo tragues."
+   ],
+   "note": "Cuesta menos que cualquier enjuague caro, y todo está en tu cocina."
+  },
+  {
+   "type": "teaser",
+   "article": "onion-phlegm",
+   "hook": "¿Flema en la garganta por las mañanas? En mi casa se usaba la cebolla…"
+  },
+  {
+   "type": "tip",
+   "text": "Lo importante es ir hondo y despacio. Unas gárgaras rápidas solo mueven el agua por arriba."
+  },
+  {
+   "type": "p",
+   "text": "Es una costumbre de mi casa y me deja la boca fresca. Los que están cerca de ti lo van a notar."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Si el olor no se va, si te duele la garganta o tienes fiebre, ve al dentista o al médico: a veces el olor avisa de otra cosa. Y si cuidas la presión, no abuses de la sal."
+  },
+  {
+   "type": "teaser",
+   "article": "clove-lime-tea",
+   "hook": "Un té de clavo y lima que en mi casa se toma después de comer…"
+  }
+ ],
+ "next": [
+  "onion-phlegm",
+  "turmeric-lung-drink",
+  "clove-lime-tea"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "make-your-bed",
+  "videos": [
+    "make-your-bed-es"
+  ],
+  "codewords": [
+    "RUTINA"
+  ],
+  "keywords": [
+    "cama",
+    "desorden",
+    "disciplina",
+    "rutina",
+    "hábitos",
+    "ricos"
+  ],
+  "topic": null,
+  "stage": 1,
+  "fit": "low",
+  "title": "Mira tu cama ahora mismo: ya sabe cómo manejas tu dinero",
+  "dek": "Las tazas en el fregadero, los zapatos tirados y la disciplina para ahorrar vienen del mismo lugar.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La cama sin hacer, las tazas en el fregadero, los platos que se juntan, los zapatos por toda la casa. Parece poca cosa. Pero cada día que lo dejas así, estás entrenando algo, y se llama desorden."
+    },
+    {
+      "type": "p",
+      "text": "Yo lo aprendí tarde: la manera en que llevas lo pequeño es la misma con la que llevas lo grande. Si no puedes seguir una rutina ni limpiar después de comer, cuesta creer que vas a tener la disciplina para ahorrar, invertir o empezar un negocio."
+    },
+    {
+      "type": "h2",
+      "text": "Lo que hago cada mañana"
+    },
+    {
+      "type": "recipe",
+      "title": "Mi rutina de lo pequeño",
+      "ingredients": [
+        "Diez minutos al despertar",
+        "Las ganas de cumplirte a ti mismo"
+      ],
+      "steps": [
+        "Haz la cama apenas te levantes.",
+        "Lava la taza en cuanto terminas el café; no la dejes en el fregadero.",
+        "Limpia después de comer, no al final del día.",
+        "Pon los zapatos en su lugar al entrar a la casa.",
+        "Cumple lo que prometes, aunque sea una cosa chiquita."
+      ],
+      "note": "No se trata de una casa perfecta, sino de no dejar que lo pequeño se acumule."
+    },
+    {
+      "type": "teaser",
+      "article": "sleep-socks",
+      "hook": "La mañana empieza la noche anterior. ¿Sabes qué me pongo para dormir?"
+    },
+    {
+      "type": "h2",
+      "text": "Por qué funciona"
+    },
+    {
+      "type": "p",
+      "text": "La riqueza no empieza en tu cuenta del banco, empieza en cómo llevas tu vida. Cada promesa pequeña que te cumples es un ladrillo. Quien aprende a controlar lo pequeño construye la disciplina para crear algo enorme."
+    },
+    {
+      "type": "tip",
+      "text": "Empieza solo por la cama. Una semana entera. Cuando ya no te cueste, suma la taza."
+    },
+    {
+      "type": "p",
+      "text": "En el video lo prometí: comenta RUTINA y te mando la rutina diaria que las familias ricas enseñan a sus hijos."
+    },
+    {
+      "type": "teaser",
+      "article": "breathing-478",
+      "hook": "Un orden más que me cambió el día: cómo respiro cuando todo se me junta"
+    }
+  ],
+  "next": [
+    "breathing-478",
+    "sleep-socks",
+    "kitchen-tests"
+  ]
+}

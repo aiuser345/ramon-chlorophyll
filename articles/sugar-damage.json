@@ -1,0 +1,99 @@
+{
+ "slug": "sugar-damage",
+ "videos": [
+  "sugar-damage-es"
+ ],
+ "codewords": [
+  "AZÚCAR"
+ ],
+ "keywords": [
+  "azúcar",
+  "antojos",
+  "cúrcuma",
+  "jengibre",
+  "cayena",
+  "ayunas"
+ ],
+ "topic": "sugar",
+ "stage": 2,
+ "fit": "high",
+ "title": "Los antojos de azúcar que no se van con fuerza de voluntad",
+ "dek": "Lo que tomo cada mañana en ayunas cuando el cuerpo me pide dulce todo el día.",
+ "read_min": 4,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Quitar los carbohidratos, tomar más agua, aguantarse con pura fuerza de voluntad. Yo probé todo eso, y a las cinco de la tarde ahí estaba otra vez, buscando algo dulce."
+  },
+  {
+   "type": "p",
+   "text": "Con los años entendí que no era falta de voluntad. Cuando uno come mucho azúcar por mucho tiempo, la barriga se queda pesada, la cabeza nublada, y el cuerpo sigue pidiendo más."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que hago yo cada mañana"
+  },
+  {
+   "type": "recipe",
+   "title": "Vaso de cúrcuma y jengibre en ayunas",
+   "ingredients": [
+    "Un vaso de agua tibia",
+    "Cúrcuma",
+    "Jengibre picado",
+    "Una pizca de cayena",
+    "Una pizca de sal del Himalaya",
+    "El jugo de medio limón"
+   ],
+   "steps": [
+    "En el vaso de agua tibia agrega la cúrcuma y el jengibre picado.",
+    "Añade una pizca de cayena y una pizca de sal del Himalaya.",
+    "Exprime medio limón y revuelve.",
+    "Tómalo en ayunas, todas las mañanas."
+   ],
+   "note": "La cayena pica. Empieza con muy poquita y ve viendo cómo te cae."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-sugar",
+   "hook": "¿Qué más hago para no buscar dulce cada tarde? Te lo cuento aquí"
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué estos ingredientes?"
+  },
+  {
+   "type": "list",
+   "items": [
+    "La cúrcuma: en mi familia siempre se usó para calmar la barriga inflamada.",
+    "El jengibre: ayuda a que la digestión se mueva cuando todo se siente estancado.",
+    "La cayena: da calor y despierta el cuerpo en la mañana.",
+    "La pizca de sal y el agua tibia: el cuerpo empieza el día bien hidratado."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Desde que tengo esta costumbre, me siento más ligero en las mañanas y los antojos de la tarde me pesan menos. Cada cuerpo es distinto, pero a mí me ayuda."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "Este vaso no reemplaza una buena comida. Si en el almuerzo hay verduras y proteína, la tarde se aguanta mucho mejor."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Si tienes diabetes, pregunta antes de tomar cúrcuma, jengibre o cayena todos los días. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "diet-soda-dose",
+   "hook": "¿Y el refresco «sin azúcar»? Lo que yo miro antes de abrir una lata…"
+  }
+ ],
+ "next": [
+  "guia-sugar",
+  "diet-soda-dose",
+  "protein-brownie"
+ ]
+}

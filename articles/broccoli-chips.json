@@ -1,0 +1,87 @@
+{
+  "slug": "broccoli-chips",
+  "videos": [
+    "broccoli-chips-es"
+  ],
+  "codewords": [
+    "SÍ"
+  ],
+  "keywords": [
+    "brócoli",
+    "parmesano",
+    "crujiente",
+    "papitas",
+    "bocaditos",
+    "horno"
+  ],
+  "topic": "slim",
+  "stage": 1,
+  "fit": "medium",
+  "title": "Bocaditos de brócoli que truenan como papitas",
+  "dek": "Brócoli aplastado, parmesano recién rallado y el horno a 200 grados. Mis nietos ahora me piden brócoli.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mis nietos antes apartaban el brócoli al borde del plato. Ahora me lo piden. El truco no es esconderlo: es hacerlo crujiente, con costra dorada de queso, como unas papitas."
+    },
+    {
+      "type": "h2",
+      "text": "La receta"
+    },
+    {
+      "type": "recipe",
+      "title": "Bocaditos crujientes de brócoli",
+      "ingredients": [
+        "Brócoli cocido",
+        "Parmesano recién rallado"
+      ],
+      "steps": [
+        "Pon el brócoli cocido sobre una charola para hornear.",
+        "Aplasta cada ramito.",
+        "Cúbrelo con parmesano recién rallado.",
+        "Hornéalo a 200 grados por 20 minutos, hasta que el queso forme una costra dorada."
+      ],
+      "note": "Sin aceites de semilla y sin harinas procesadas."
+    },
+    {
+      "type": "h2",
+      "text": "¿Por qué quedan tan crujientes?"
+    },
+    {
+      "type": "p",
+      "text": "Al aplastar el brócoli, queda más superficie tocando la charola y el calor la seca. El parmesano se derrite, se dora y se vuelve una tapita que truena. No hace falta freír ni empanizar."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-slim",
+      "hook": "¿Quieres comer rico sin sentirte pesado después? Así como yo en casa"
+    },
+    {
+      "type": "p",
+      "text": "Me gusta porque es verdura de verdad, con su fibra, y llena. Es bajo en calorías y facilísimo: lo hago cualquier noche y se acaba en minutos."
+    },
+    {
+      "type": "tip",
+      "text": "Que el brócoli esté bien escurrido antes de aplastarlo. Si entra al horno mojado, se cuece al vapor y no truena."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ralla el parmesano en el momento: se dora mejor.",
+        "Deja espacio entre los ramitos en la charola.",
+        "Cómelos recién salidos del horno, que es cuando más truenan."
+      ]
+    },
+    {
+      "type": "teaser",
+      "article": "market-veg-pick",
+      "hook": "¿Cómo escojo las verduras en el mercado? Lo que miro antes de pagar"
+    }
+  ],
+  "next": [
+    "guia-slim",
+    "market-veg-pick",
+    "protein-brownie"
+  ]
+}

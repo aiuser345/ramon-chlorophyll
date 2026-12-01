@@ -1,0 +1,90 @@
+{
+ "slug": "turmeric-lung-drink",
+ "videos": [
+  "turmeric-lung-drink-es"
+ ],
+ "codewords": [
+  "SÍ"
+ ],
+ "keywords": [
+  "cúrcuma",
+  "jengibre",
+  "pulmones",
+  "flema",
+  "limón",
+  "miel"
+ ],
+ "topic": "immune",
+ "stage": 2,
+ "fit": "medium",
+ "title": "La bebida de cúrcuma que tomo cuando el pecho se siente cargado",
+ "dek": "Cúrcuma, jengibre fresco, limón y miel: diez minutos en la olla y una taza tibia cada mañana.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Muchos amigos míos fumaron años, y conozco bien esa flema de las mañanas y el pecho apretado. Esta bebida es una costumbre de mi casa para esos días, y todo sale de la cocina."
+  },
+  {
+   "type": "recipe",
+   "title": "Bebida de cúrcuma, jengibre, limón y miel",
+   "ingredients": [
+    "Agua",
+    "Cúrcuma",
+    "Jengibre fresco",
+    "Jugo de limón",
+    "Miel"
+   ],
+   "steps": [
+    "Pon la cúrcuma y el jengibre fresco en agua hirviendo.",
+    "Déjalo hervir unos 10 minutos.",
+    "Apaga, deja que se entibie y agrega el jugo de limón y la miel.",
+    "Caliéntalo un poco antes de servir y tómalo en las mañanas."
+   ],
+   "note": "La miel va cuando el agua ya no hierve: así se queda tibia y espesa."
+  },
+  {
+   "type": "h2",
+   "text": "¿Qué hace cada cosa?"
+  },
+  {
+   "type": "list",
+   "items": [
+    "La cúrcuma: en mi familia se toma para calmar la inflamación.",
+    "El jengibre fresco: me ayuda a soltar la flema.",
+    "El limón: le da un sabor fresco y vitamina C.",
+    "La miel: suaviza la garganta."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "onion-phlegm",
+   "hook": "¿Flema que no se va? En mi casa también se usaba la cebolla…"
+  },
+  {
+   "type": "p",
+   "text": "Una taza tibia en la mañana me abre el pecho y siento que respiro más tranquilo. No es magia: es calor, vapor y cosas que la gente de mi tierra lleva generaciones tomando."
+  },
+  {
+   "type": "tip",
+   "text": "Respira el vapor de la taza antes de tomarla. A mí me gusta casi tanto como el sabor."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Ninguna bebida borra años de cigarro. Si la tos o la falta de aire siguen, ve al médico. Si tomas medicamentos, consulta a tu médico antes de tomar cúrcuma a diario."
+  },
+  {
+   "type": "teaser",
+   "article": "healer-detox-drink",
+   "hook": "Hay otra bebida de olla que se preparaba en mi pueblo para limpiar…"
+  }
+ ],
+ "next": [
+  "onion-phlegm",
+  "soda-gargle",
+  "healer-detox-drink"
+ ]
+}

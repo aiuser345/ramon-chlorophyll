@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f6f1e4">
 <link rel="icon" href="img/avatar.jpg">
-<link rel="stylesheet" href="styles.css?v=m1a">
+<link rel="stylesheet" href="styles.css?v=blog4">
 <script>
   // Старые ссылки вида /?p=<страница> ведут на преленд
   if (/[?&]p=/.test(location.search)) location.replace('receta/' + location.search);
@@ -37,7 +37,7 @@
       <h1>La cocina de <em>Don&nbsp;Ramón.</em></h1>
       <p class="lead">Todo lo que sé lo aprendí en la cocina de mi familia y en la mía. Aquí junto las recetas de mis videos, ordenadas por tema, para que encuentres rápido la que buscas.</p>
       <div class="hero-actions">
-        <a class="btn" href="#temas">Ver los temas</a>
+        <a class="btn" href="#recetas">Ver las recetas</a>
         <a class="link" href="#sobre-mi">¿Quién soy?</a>
       </div>
     </div>
@@ -49,6 +49,14 @@
       <h2>¿Qué te preocupa hoy?</h2>
     </div>
     <div class="topics" id="topics"></div>
+  </section>
+
+  <section class="block" id="recetas">
+    <div class="block-head">
+      <p class="eyebrow">De mis videos</p>
+      <h2>Lo que te prometí en el video</h2>
+    </div>
+    <div class="feed" id="feed"></div>
   </section>
 
   <section class="block what" id="sobre-mi">
@@ -95,7 +103,12 @@
     const m = (navigator.language || '').match(/-([A-Z]{2})$/i);
     return m ? m[1].toUpperCase() : '';
   }
-  const [T, R] = await Promise.all([fetch('topics.json').then(r => r.json()), fetch('go/routes.json').then(r => r.json())]);
+  const [T, R, I] = await Promise.all([fetch('topics.json').then(r => r.json()), fetch('go/routes.json').then(r => r.json()),
+    fetch('articles/index.json').then(r => r.json()).catch(() => ({ articles: [] }))]);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  document.getElementById('feed').innerHTML = I.articles.filter(a => a.stage !== 3).map(a =>
+    '<a class="art-teaser" href="articulo/?a=' + a.slug + '&s=' + encodeURIComponent(sub) + (forced ? '&geo=' + forced : '') + '"><img src="' + esc(a.cover) + '" alt="" loading="lazy" width="600" height="1066">' +
+    '<span><em>' + esc(a.dek) + '</em><strong>' + esc(a.title) + ' →</strong></span></a>').join('');
   if (R.default && R.default.url) { document.getElementById('channel-link').href = R.default.url; document.getElementById('top-channel').href = R.default.url; }
   const box = document.getElementById('topics');
   const draw = (cc) => {
@@ -105,7 +118,7 @@
       return !!(f && (f.geo[cc] || []).some(o => o.page && R.pages[o.page] && R.pages[o.page].ready));
     };
     box.innerHTML = Object.entries(T.topics).filter(([tid]) => has(tid)).map(([tid, t]) => {
-      const href = 'go/?f=' + tid + '&s=' + encodeURIComponent(sub) + (forced ? '&geo=' + forced : '');
+      const href = 'articulo/?a=guia-' + tid + '&s=' + encodeURIComponent(sub) + (forced ? '&geo=' + forced : '');
       return '<a class="topic" href="' + href + '"><img src="' + t.img + '" alt="" loading="lazy" width="720" height="1280">' +
         '<span class="topic-text"><strong>' + t.card[0] + '</strong><span>' + t.card[1] + '</span></span></a>';
     }).join('') || '<p>Pronto habrá temas para tu país. Mientras tanto, te espero en mi canal.</p>';

@@ -1,0 +1,95 @@
+{
+  "slug": "garlic-vinegar-tonic",
+  "videos": [
+    "garlic-vinegar-tonic-es"
+  ],
+  "codewords": [
+    "SÍ"
+  ],
+  "keywords": [
+    "ajo",
+    "vinagre de manzana",
+    "limón",
+    "miel",
+    "sal rosada",
+    "venas",
+    "ayunas"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "El frasco de ajo y vinagre que nunca faltó en la cocina de mi familia",
+  "dek": "Ajo, vinagre de manzana, limón, miel y sal rosada. Cómo lo preparo y cómo lo tomo cada mañana.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En mi casa siempre hubo un frasco con ajo en la cocina. Mi madre lo tenía al lado de la estufa y cada mañana, antes del café, tomaba una cucharada. De niño no entendía por qué; ahora lo preparo yo."
+    },
+    {
+      "type": "p",
+      "text": "Si alguna vez le echaste vinagre al ajo picado, viste que cambia de color y se pone vivo. Esa reacción me sigue gustando de ver. En mi familia este frasco se tomaba para la circulación, para tener las manos y los pies calientitos."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué tanta gente se fija en la circulación"
+    },
+    {
+      "type": "p",
+      "text": "Con los años muchos notamos las manos frías, los pies hinchados al final del día o el cuerpo pesado. Pasamos más tiempo sentados y nos movemos menos. Por eso estas costumbres de la mañana me sirven: me obligan a empezar el día cuidándome."
+    },
+    {
+      "type": "recipe",
+      "title": "Frasco de ajo y vinagre de manzana",
+      "ingredients": [
+        "Unos dientes de ajo",
+        "2 cucharadas de vinagre de manzana",
+        "El jugo de medio limón",
+        "1 cucharada de miel",
+        "1 cucharadita de sal rosada del Himalaya",
+        "Agua tibia"
+      ],
+      "steps": [
+        "Pela los dientes de ajo y ponlos en un frasco limpio.",
+        "Agrega el vinagre de manzana, el jugo de medio limón, la miel y la sal rosada.",
+        "Llena el frasco con agua tibia y mezcla.",
+        "Toma una o dos cucharadas cada mañana en ayunas."
+      ],
+      "note": "Si tomas anticoagulantes, pregúntale primero a tu médico: el ajo refuerza su efecto."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Qué más hago en casa para cuidar la presión y el corazón? Te lo cuento aquí"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que yo siento"
+    },
+    {
+      "type": "p",
+      "text": "Desde que lo tomo, siento las manos y los pies más calientitos, menos hinchazón al final del día y más ganas de moverme. Es lo que me pasa a mí, no una promesa. Cada cuerpo es distinto."
+    },
+    {
+      "type": "tip",
+      "text": "Empieza con una cucharada. El ajo y el vinagre en ayunas son fuertes; si te cae pesado al estómago, tómalo después de un pan o déjalo."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico: esto es una costumbre de mi casa. Si tomas medicamentos, consulta a tu médico antes de agregar algo nuevo a tus mañanas."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "leg-bounce",
+      "hook": "¿Tu pierna rebota sola cuando estás sentado? Puede que te esté cuidando"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "leg-bounce",
+    "clove-lime-tea"
+  ]
+}

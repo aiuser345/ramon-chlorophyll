@@ -1,0 +1,96 @@
+{
+  "slug": "liver-fruits",
+  "videos": [
+    "liver-fruits-es"
+  ],
+  "codewords": [
+    "HÍGADO"
+  ],
+  "keywords": [
+    "hígado graso",
+    "frutas",
+    "fibra",
+    "manzana",
+    "kiwi",
+    "frambuesas",
+    "granada",
+    "aguacate"
+  ],
+  "topic": "gut",
+  "stage": 2,
+  "fit": "high",
+  "title": "Las siete frutas que como cuando pienso en mi hígado",
+  "dek": "Manzana, kiwi, frambuesas, arándanos, pera, aguacate y granada. Casi todos tiran la mejor parte con la cáscara.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando alguien me pregunta qué comer pensando en el hígado graso, no empiezo por lo que hay que dejar. Empiezo por lo que sí: frutas con mucha fibra, que ya compras en el mercado."
+    },
+    {
+      "type": "p",
+      "text": "La fibra ayuda a que el intestino se mueva y a que la comida no caiga de golpe. Y casi siempre la mejor parte está en la cáscara, justo la que mucha gente tira."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué la fibra es mi primera regla"
+    },
+    {
+      "type": "p",
+      "text": "El hígado y el intestino trabajan juntos. Cuando el estómago anda lento y uno come pesado, todo se resiente. Por eso en mi casa la fruta con piel está en la mesa todos los días."
+    },
+    {
+      "type": "recipe",
+      "title": "Mis siete frutas, en orden",
+      "ingredients": [
+        "Manzana",
+        "Kiwi",
+        "Frambuesas",
+        "Arándanos",
+        "Peras",
+        "Aguacate",
+        "Granada"
+      ],
+      "steps": [
+        "Manzana con cáscara.",
+        "Kiwi: dos al día si sufres de estreñimiento, y sí, la piel se come.",
+        "Frambuesas, de las frutas con más fibra: en la avena o en yogur griego.",
+        "Arándanos, frescos o congelados.",
+        "Peras sin pelar, para más fibra.",
+        "Aguacate, lleno de fibra y grasas sanas.",
+        "Granada sobre el yogur o en ensaladas."
+      ],
+      "note": "Lava bien las frutas que comes con cáscara."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿Qué más hago en casa para cuidar el hígado y el intestino? Te lo cuento aquí"
+    },
+    {
+      "type": "tip",
+      "text": "No tienes que comerlas todas el mismo día. Yo elijo dos o tres y las voy cambiando durante la semana."
+    },
+    {
+      "type": "p",
+      "text": "La fruta no hace milagros sola: también cuenta lo que comes el resto del día, cuánto te mueves y cuánto duermes. Pero es un buen lugar para empezar."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico, y el hígado graso lo tiene que ver tu médico. Si tomas medicamentos, consulta a tu médico."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "kiwi-skin",
+      "hook": "¿Por qué ya no pelo el kiwi? La respuesta está en su piel"
+    }
+  ],
+  "next": [
+    "guia-gut",
+    "kiwi-skin",
+    "pomegranate-peel"
+  ]
+}

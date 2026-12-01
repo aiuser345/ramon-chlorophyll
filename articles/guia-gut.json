@@ -1,0 +1,31 @@
+{
+  "slug": "guia-gut",
+  "videos": [],
+  "codewords": [],
+  "keywords": ["barriga", "digestión", "panza", "fibra", "intestino", "hinchazón"],
+  "topic": "gut",
+  "stage": 3,
+  "fit": "high",
+  "title": "Lo que hago en casa cuando la barriga se pone pesada",
+  "dek": "Mis costumbres de cocina para la digestión, lo que no hago nunca y lo que tomo los días sin tiempo.",
+  "read_min": 4,
+  "blocks": [
+    {"type": "p", "text": "Pasados los cuarenta, la barriga empieza a avisar. Uno come lo mismo de siempre y, sin embargo, por la tarde se siente pesado, el pantalón aprieta y al baño se va menos de lo normal. A mí me pasaba seguido, y no por comer mucho, sino por comer con prisa y casi sin verduras."},
+    {"type": "p", "text": "No es nada raro ni para asustarse. Es el cuerpo diciendo que le falta fibra, agua y un poco de calma. Lo bueno es que casi todo lo que me ayuda ya estaba en mi cocina."},
+    {"type": "h2", "text": "Qué me funciona en casa"},
+    {"type": "recipe", "title": "Agua tibia de la mañana", "ingredients": ["El jugo de un limón", "Una cucharadita de chía", "Una cucharadita de cúrcuma", "Una pizca de pimienta negra", "Agua"], "steps": ["Pon todo en una olla con agua.", "Déjalo diez minutos al fuego.", "Cuélalo y tómalo tibio, por la mañana."], "note": "Es la costumbre con la que empiezo el día. No sustituye el desayuno: lo acompaña."},
+    {"type": "list", "items": ["Té de clavo y limón: clavo entero, limón en rodajas, una raja de canela, jengibre fresco y al final una pizca de cúrcuma. Diez minutos a fuego lento. Lo tomo cuando siento la panza pesada.", "El frasco de ajo de mi familia: ajo, vinagre de manzana, medio limón y miel en agua tibia. Si tomas anticoagulantes, pregunta antes a tu médico: el ajo refuerza su efecto.", "Algo verde en cada plato: espinaca, nopal, perejil, cilantro. Aunque sea un puñito.", "Fruta con cáscara: manzana, pera, kiwi con piel. La fibra está justo en lo que muchos tiran."]},
+    {"type": "teaser", "article": "clove-lime-tea", "hook": "¿Qué pasa cuando el clavo y el limón hierven juntos? Mi abuela lo sabía"},
+    {"type": "p", "text": "Ninguna de estas cosas hace magia. Lo que ayuda es la costumbre: un vaso tibio por la mañana, verdura en el plato, comer sentado y sin prisa. Si lo hago tres días y lo dejo, la barriga me lo recuerda enseguida."},
+    {"type": "h2", "text": "Lo que no hago"},
+    {"type": "list", "items": ["No dejo lo que me indicó el médico por una receta de internet, ni por una mía.", "No creo en limpiezas de una semana que prometen dejarte como nuevo. La barriga se cuida todos los días, no de golpe.", "No me lleno de agua con limón en ayunas esperando un milagro si el resto del día como de bolsa y de prisa."]},
+    {"type": "h2", "text": "Cuando no me da tiempo de cocinar"},
+    {"type": "p", "text": "Hay días en que no hay tiempo para hervir nada ni para ir al mercado. Esos días, además de lo que pueda comer verde, tomo una ayuda ya preparada, como complemento y apoyo a la digestión. No reemplaza la comida: las verduras siguen en el plato."},
+    {"type": "p", "text": "La tomo como dice la etiqueta, ni más ni menos, y nunca en lugar de lo que me haya indicado el médico. Esta es la que uso yo:"},
+    {"type": "offer"},
+    {"type": "p", "text": "No soy médico: te cuento lo que hago en mi cocina. Si la barriga te molesta seguido, si hay dolor o cambios que no se van, ve a consulta. Si tomas medicamentos, consulta a tu médico antes de agregar cualquier cosa."},
+    {"type": "teaser", "article": "backed-up-gut", "hook": "Las marcas de los calcetines dicen más de tu barriga de lo que crees…"},
+    {"type": "tip", "text": "Empieza por una sola cosa: el vaso tibio de la mañana. Cuando ya sea costumbre, agrega lo verde en el plato. Poco a poco se sostiene mejor."}
+  ],
+  "next": ["backed-up-gut", "clove-lime-tea", "garlic-vinegar-tonic"]
+}

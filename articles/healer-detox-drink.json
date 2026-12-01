@@ -1,0 +1,94 @@
+{
+  "slug": "healer-detox-drink",
+  "videos": [
+    "healer-detox-drink-es"
+  ],
+  "codewords": [
+    "RECETAS"
+  ],
+  "keywords": [
+    "limón",
+    "chía",
+    "cúrcuma",
+    "pimienta negra",
+    "hinchazón",
+    "desinflamar"
+  ],
+  "topic": "gut",
+  "stage": 2,
+  "fit": "high",
+  "title": "Mi bebida de limón, chía y cúrcuma para las mañanas pesadas",
+  "dek": "Diez minutos a fuego lento, se cuela y listo. Por qué la tomo cuando me siento hinchado.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Te dijeron que la manzana, la espinaca, el pollo y el yogur son buenos para ti, y lo son. Pero comer bien no siempre basta para sentirse ligero. Hay días en que el estómago se queda pesado y el cuerpo hinchado aunque hayas comido sano."
+    },
+    {
+      "type": "p",
+      "text": "Para esas mañanas tengo una bebida de olla que aprendí hace muchos años. Es sencilla, lleva cosas que seguro ya tienes en la cocina, y me ayuda a arrancar el día sin esa sensación de pesadez."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el cuerpo se siente pesado"
+    },
+    {
+      "type": "p",
+      "text": "Comidas tarde, poca agua, poco movimiento, días de estrés. Todo eso se junta y el intestino se vuelve lento. Algo caliente en ayunas me despierta el estómago, y el limón, la cúrcuma y la chía son de lo que más uso en mi casa."
+    },
+    {
+      "type": "recipe",
+      "title": "Bebida de limón, chía y cúrcuma",
+      "ingredients": [
+        "Una olla con agua",
+        "1 limón fresco",
+        "1 cucharadita de chía",
+        "1 cucharadita de cúrcuma",
+        "Una pizca de pimienta negra"
+      ],
+      "steps": [
+        "Pon a hervir la olla con agua.",
+        "Corta el limón en rodajas y échalas al agua.",
+        "Agrega la chía, la cúrcuma y la pizca de pimienta negra.",
+        "Déjalo a fuego lento diez minutos.",
+        "Cuélalo en una taza y tómalo tibio."
+      ],
+      "note": "La pimienta negra va siempre con la cúrcuma: en mi casa nunca se pone una sin la otra."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿Qué otras costumbres me ayudan cuando el estómago no se mueve? Te lo cuento aquí"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que noto yo"
+    },
+    {
+      "type": "p",
+      "text": "Cuando la tomo varios días seguidos me siento menos hinchado, el estómago se vacía mejor por la mañana y ando más ligero y tranquilo. Es lo que me pasa a mí; tu cuerpo te dirá lo suyo."
+    },
+    {
+      "type": "tip",
+      "text": "Tómala despacio, sentado, antes del desayuno. Si un día no tienes tiempo de hervir nada, no te castigues: lo importante es la costumbre, no la perfección."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico. Si tomas medicamentos, consulta a tu médico, sobre todo antes de tomar cúrcuma todos los días."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "backed-up-gut",
+      "hook": "¿Y cuando el intestino lleva días sin moverse? Esto es lo que hago"
+    }
+  ],
+  "next": [
+    "guia-gut",
+    "backed-up-gut",
+    "liver-fruits"
+  ]
+}

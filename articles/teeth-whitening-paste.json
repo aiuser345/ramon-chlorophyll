@@ -1,0 +1,84 @@
+{
+ "slug": "teeth-whitening-paste",
+ "videos": [
+  "teeth-whitening-paste-es"
+ ],
+ "codewords": [
+  "SÍ"
+ ],
+ "keywords": [
+  "dientes",
+  "coco",
+  "bicarbonato",
+  "pasta",
+  "manchas",
+  "amarillo"
+ ],
+ "topic": null,
+ "stage": 1,
+ "fit": "low",
+ "title": "Mi pasta de coco y bicarbonato para el amarillo de los dientes",
+ "dek": "Tres cosas que ya tienes en la cocina, dos minutos de cepillado y un cuidado importante.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Café, té, alguna copa de vino: con los años los dientes se ponen amarillos. Yo los cuido con una pasta que hago en un tazón con tres cosas de la cocina."
+  },
+  {
+   "type": "recipe",
+   "title": "Pasta de coco, bicarbonato y limón",
+   "ingredients": [
+    "1 cucharada de aceite de coco",
+    "Media cucharadita de bicarbonato",
+    "3 gotas de jugo de limón"
+   ],
+   "steps": [
+    "Pon todo en un tazón pequeño.",
+    "Mézclalo hasta que se haga una pasta.",
+    "Cepíllate con ella en la mañana, dos minutos.",
+    "Escupe y enjuágate con agua tibia."
+   ],
+   "note": "Si el aceite de coco está duro por el frío, tíbialo un poco entre los dedos o en la cuchara."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué estas tres cosas?"
+  },
+  {
+   "type": "p",
+   "text": "El bicarbonato es un polvo fino que ayuda a quitar las manchas de encima del diente, las del café y el té. El aceite de coco le da cuerpo a la pasta y la hace suave. Y las gotas de limón le dan un toque fresco. Son solo tres gotas, y así lo dejo."
+  },
+  {
+   "type": "teaser",
+   "article": "soda-gargle",
+   "hook": "El bicarbonato también me sirve para otra cosa, de noche y en la garganta…"
+  },
+  {
+   "type": "tip",
+   "text": "Si tienes los dientes sensibles, úsala de vez en cuando, no a diario. El bicarbonato y el limón raspan, y el esmalte no vuelve."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Cepilla suave, sin apretar.",
+    "No le pongas más limón del que dice la receta.",
+    "Tu pasta de siempre sigue: esta es un extra."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "No soy dentista. Pregúntale al tuyo antes de usarla, sobre todo si tienes coronas, encías delicadas o dientes sensibles."
+  },
+  {
+   "type": "teaser",
+   "article": "kitchen-tests",
+   "hook": "¿Sabes cómo probar en casa si la carne o el té están limpios?"
+  }
+ ],
+ "next": [
+  "soda-gargle",
+  "kitchen-tests",
+  "oil-down-drain"
+ ]
+}

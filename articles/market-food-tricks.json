@@ -1,0 +1,75 @@
+{
+  "slug": "market-food-tricks",
+  "videos": [
+    "market-food-tricks-es"
+  ],
+  "codewords": [],
+  "keywords": [
+    "salmón",
+    "pescado",
+    "brócoli",
+    "vinagre",
+    "agua fría",
+    "mercado"
+  ],
+  "topic": null,
+  "stage": 1,
+  "fit": "low",
+  "title": "Tres pruebas con agua antes de cocinar lo que compraste en el mercado",
+  "dek": "El salmón en agua caliente, el pescado en agua fría y el brócoli con vinagre. El agua nunca miente.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En el mercado te pueden vender cualquier cosa. Por eso, antes de cocinar, hago tres pruebas en mi cocina. No necesito nada raro: agua, un poco de vinagre y un minuto."
+    },
+    {
+      "type": "recipe",
+      "title": "Las tres pruebas de Don Ramón",
+      "ingredients": [
+        "Agua caliente",
+        "Agua fría",
+        "Un poco de vinagre",
+        "Un recipiente hondo"
+      ],
+      "steps": [
+        "Salmón: échalo en agua caliente. Si se deshace fácil, no es carne de verdad.",
+        "Pescado: ponlo en agua fría. Si se hunde, está fresco.",
+        "Si el pescado flota arriba, estuvo demasiado tiempo por fuera.",
+        "Brócoli: ponlo en agua y agrégale un poco de vinagre. Los bichitos y huevitos escondidos adentro se sueltan y se quedan en el agua."
+      ],
+      "note": "Después de la prueba del brócoli, enjuágalo bien con agua limpia antes de cocinarlo."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué me fijo tanto"
+    },
+    {
+      "type": "p",
+      "text": "Lo que entra a la olla termina en tu estómago. Un pescado que pasó horas fuera del frío o un brócoli con visitas escondidas no se nota a la vista, pero sí después de comer."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-gut",
+      "hook": "¿Comes bien y aun así el estómago se queja? Esto es lo que yo reviso"
+    },
+    {
+      "type": "tip",
+      "text": "Las hojas y los floretes cerrados, como el brócoli, son los que más esconden. Siempre un rato en agua antes de cortar."
+    },
+    {
+      "type": "p",
+      "text": "Tengo trucos así para casi todo lo que compras. Guarda esta página y dime en el video qué alimento quieres que revise después."
+    },
+    {
+      "type": "teaser",
+      "article": "kitchen-tests",
+      "hook": "¿Tu miel es de verdad? Más pruebas de cocina que hago en casa"
+    }
+  ],
+  "next": [
+    "market-veg-pick",
+    "kitchen-tests",
+    "guia-gut"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "aquafaba-mousse",
+  "videos": [
+    "aquafaba-mousse-es"
+  ],
+  "codewords": [
+    "MOUSSE"
+  ],
+  "keywords": [
+    "garbanzos",
+    "aquafaba",
+    "mousse",
+    "chocolate",
+    "cacao",
+    "maple"
+  ],
+  "topic": "sugar",
+  "stage": 1,
+  "fit": "medium",
+  "title": "El agua de los garbanzos que tiras se vuelve mousse de chocolate",
+  "dek": "Sin huevo, sin crema y sin azúcar refinada. Solo esa agua turbia de la lata, cacao y un poquito de miel de maple.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Esa agua turbia de la lata de garbanzos, la que todos tiran al fregadero, se convierte en postre. Yo tampoco lo creía hasta que lo probé. Desde entonces no tiro ni una gota."
+    },
+    {
+      "type": "h2",
+      "text": "La receta"
+    },
+    {
+      "type": "recipe",
+      "title": "Mousse de chocolate con agua de garbanzos",
+      "ingredients": [
+        "El agua de una lata de garbanzos",
+        "Cacao en polvo",
+        "Un poquito de miel de maple"
+      ],
+      "steps": [
+        "Vierte el agua de la lata en un tazón.",
+        "Bátela hasta que quede espesa y blanca, como clara de huevo.",
+        "Agrega el cacao en polvo y un poquito de miel de maple, y mezcla con suavidad.",
+        "Mételo al refrigerador 3 horas."
+      ],
+      "note": "Sin huevo, sin crema y sin azúcar refinada."
+    },
+    {
+      "type": "h2",
+      "text": "¿Por qué esa agua se bate como la clara?"
+    },
+    {
+      "type": "p",
+      "text": "El garbanzo suelta en el agua algo de su almidón y de su proteína. Por eso, al batirla, atrapa aire y se pone blanca y firme, igual que una clara de huevo. A esa agua muchos la llaman aquafaba."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-sugar",
+      "hook": "¿Quieres comer postre sin pelearte con el azúcar? Te cuento cómo lo hago"
+    },
+    {
+      "type": "tip",
+      "text": "Mezcla el cacao con movimientos envolventes, de abajo hacia arriba. Si lo revuelves con fuerza, la espuma se baja."
+    },
+    {
+      "type": "p",
+      "text": "Me gusta porque el sabor es de chocolate de verdad, por el cacao, y el dulce lo controlo yo con la miel de maple. Empieza con poquita y prueba: siempre se puede agregar, quitar no."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Usa la lata que ya ibas a abrir: los garbanzos van a otra comida.",
+        "Un tazón limpio y seco ayuda a que la espuma suba mejor.",
+        "Sírvelo frío, en vasitos, recién sacado del refri."
+      ]
+    },
+    {
+      "type": "teaser",
+      "article": "apple-marshmallow",
+      "hook": "Parecen algodón de azúcar, pero son pura manzana. Mira cómo los hago"
+    }
+  ],
+  "next": [
+    "guia-sugar",
+    "apple-marshmallow",
+    "protein-brownie"
+  ]
+}

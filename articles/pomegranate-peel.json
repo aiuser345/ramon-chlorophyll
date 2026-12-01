@@ -1,0 +1,87 @@
+{
+ "slug": "pomegranate-peel",
+ "videos": [
+  "pomegranate-peel-es"
+ ],
+ "codewords": [
+  "GRANADA"
+ ],
+ "keywords": [
+  "granada",
+  "cáscara",
+  "kéfir",
+  "polifenoles",
+  "mitocondrias",
+  "té"
+ ],
+ "topic": "gut",
+ "stage": 2,
+ "fit": "medium",
+ "title": "La parte de la granada que casi todos tiran a la basura",
+ "dek": "Por qué guardo la cáscara para el té y como la media granada de la mañana con kéfir.",
+ "read_min": 4,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Cada vez que alguien en mi casa abre una granada, yo estoy atento a la cáscara. Casi todos la tiran sin pensarlo. Yo no: la seco y la guardo en un frasco para el té."
+  },
+  {
+   "type": "p",
+   "text": "Te explico por qué. La cáscara tiene unas tres veces más polifenoles que los granos. Los polifenoles son esas sustancias de las plantas que dan el color fuerte y el sabor un poco amargo. O sea, lo que más tiramos es justo lo más rico en ellas."
+  },
+  {
+   "type": "h2",
+   "text": "La granada y la limpieza dentro de la célula"
+  },
+  {
+   "type": "p",
+   "text": "Dentro de cada célula hay unas pequeñas centrales de energía, las mitocondrias. Con los años se gastan, y el cuerpo tiene su propia forma de cambiar las viejas por nuevas. Se llama mitofagia. La granada ayuda a ese cambio, pero con una condición: necesita a las bacterias buenas del intestino para hacer su parte."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-gut",
+   "hook": "¿Qué como yo cuando la barriga se pone pesada? Lo cuento aquí"
+  },
+  {
+   "type": "p",
+   "text": "Por eso en mi casa la granada nunca va sola. La como con kéfir, que es leche fermentada y trae sus propias bacterias. Es una costumbre sencilla y me gusta cómo me siento con ella."
+  },
+  {
+   "type": "recipe",
+   "title": "Mi granada de la mañana y el té de cáscara",
+   "ingredients": [
+    "Media granada",
+    "Un vaso o un tazón de kéfir",
+    "La cáscara de la granada, bien seca"
+   ],
+   "steps": [
+    "En la mañana, desgrana media granada y mézclala con el kéfir.",
+    "Corta la cáscara en trozos pequeños y déjala secar al aire, en un lugar seco, hasta que cruja al partirla.",
+    "Guárdala en un frasco de vidrio bien cerrado.",
+    "Para el té, pon unos trocitos de cáscara seca en una taza de agua caliente, deja reposar unos minutos y cuela."
+   ],
+   "note": "El té de cáscara sale un poco amargo. Si quieres, endúlzalo con una cucharadita de miel."
+  },
+  {
+   "type": "tip",
+   "text": "Lava bien la granada antes de abrirla. Si vas a usar la cáscara, quieres que esté limpia por fuera."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hago en mi cocina. Si tomas medicamentos, consulta a tu médico antes de tomar té de cáscara todos los días."
+  },
+  {
+   "type": "teaser",
+   "article": "liver-fruits",
+   "hook": "Hay otras frutas que en mi casa nunca faltan. ¿Adivinas cuáles?"
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "kiwi-skin",
+  "liver-fruits"
+ ]
+}

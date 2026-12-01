@@ -1,0 +1,96 @@
+{
+ "slug": "protein-brownie",
+ "videos": [
+  "protein-brownie-es"
+ ],
+ "codewords": [
+  "SÍ"
+ ],
+ "keywords": [
+  "brownie",
+  "huevo",
+  "cacao",
+  "yogur",
+  "miel",
+  "proteína"
+ ],
+ "topic": "sugar",
+ "stage": 2,
+ "fit": "medium",
+ "title": "El brownie que sale con un huevo y cacao",
+ "dek": "Oscuro, húmedo y sin azúcar refinada. Así lo hago en mi cocina, paso a paso.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Yo tardé muchos años en saber que un brownie puede salir con un huevo y cacao. Toda la vida pensé que hacía falta harina, mantequilla y una taza de azúcar. Pues no."
+  },
+  {
+   "type": "p",
+   "text": "Este sale oscuro y húmedo, y sabe como el de verdad. Lo hago cuando me dan ganas de algo dulce en la tarde y no quiero una bolsa de galletas."
+  },
+  {
+   "type": "recipe",
+   "title": "Brownie de huevo y cacao",
+   "ingredients": [
+    "1 huevo",
+    "Cacao en polvo",
+    "Un poco de miel",
+    "1 cucharada de yogur griego",
+    "Un poco de aceite o mantequilla para engrasar el molde"
+   ],
+   "steps": [
+    "Rompe el huevo en un tazón, agrega el cacao y bate hasta que esté sedoso.",
+    "Añade un poco de miel y la cucharada de yogur griego.",
+    "Bate otra vez hasta que la mezcla tome un color café claro.",
+    "Pásala a un molde pequeño engrasado.",
+    "Hornea veinte minutos a 180 °C.",
+    "Déjalo reposar antes de cortarlo."
+   ],
+   "note": "No lo cortes caliente: al reposar se asienta y queda húmedo por dentro."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué este no me cae pesado?"
+  },
+  {
+   "type": "p",
+   "text": "No lleva azúcar refinada, casi no tiene carbohidratos y tiene la proteína del huevo y del yogur. El cacao y el yogur son amables con las bacterias buenas del intestino. Y como no es una bomba de azúcar, no me deja con ese bajón y con más hambre una hora después."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-sugar",
+   "hook": "¿Por qué el cuerpo pide dulce cada tarde? Te cuento lo que hago yo"
+  },
+  {
+   "type": "tip",
+   "text": "Si la miel es muy espesa, tíbiala un poco al baño maría: se mezcla mejor con el huevo."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Sin azúcar refinada",
+    "Bajo en carbohidratos",
+    "Alto en proteína",
+    "Listo en media hora"
+   ]
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Si tomas medicamentos, consulta a tu médico. Si cuidas tu azúcar, pregúntale también qué dulces te convienen. La miel también es azúcar, así que con medida."
+  },
+  {
+   "type": "teaser",
+   "article": "aquafaba-mousse",
+   "hook": "Otro postre que sale de algo que casi todos tiran por el fregadero…"
+  }
+ ],
+ "next": [
+  "guia-sugar",
+  "aquafaba-mousse",
+  "apple-marshmallow"
+ ]
+}

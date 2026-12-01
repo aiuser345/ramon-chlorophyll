@@ -1,0 +1,85 @@
+{
+ "slug": "supplement-timing",
+ "videos": [
+  "supplement-timing-es"
+ ],
+ "codewords": [
+  "GUÍA"
+ ],
+ "keywords": [
+  "suplementos",
+  "vitaminas",
+  "creatina",
+  "zinc",
+  "omega",
+  "magnesio"
+ ],
+ "topic": null,
+ "stage": 1,
+ "fit": "low",
+ "title": "A qué hora tomo cada vitamina (y por qué no todas juntas)",
+ "dek": "Vitamina D, zinc, omega-3, vitamina C, magnesio y creatina: la hora importa.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Casi todos hacemos lo mismo: todas las vitaminas juntas con el café de la mañana, y listo. Yo también lo hacía. Luego aprendí que algunas necesitan grasa, otras se pelean entre sí y otras van mejor de noche."
+  },
+  {
+   "type": "h2",
+   "text": "Mi horario, una por una"
+  },
+  {
+   "type": "recipe",
+   "title": "Cuándo tomo cada suplemento",
+   "ingredients": [
+    "Creatina",
+    "Vitamina D",
+    "Zinc",
+    "Omega-3",
+    "Vitamina C",
+    "Magnesio"
+   ],
+   "steps": [
+    "Creatina: la hora da igual. Lo que cuenta es tomarla cada día; en el video hablo de 5 gramos al día.",
+    "Vitamina D: por la mañana y siempre con algo de grasa, porque es una vitamina liposoluble.",
+    "Vitamina C: mejor por la mañana. Yo la tomo con el desayuno, así cae mejor al estómago.",
+    "Omega-3: a cualquier hora, pero con comida. En el video digo de 2 a 3 gramos al día, repartidos en varias tomas.",
+    "Zinc: mejor de noche y lejos del calcio, porque juntos se estorban.",
+    "Magnesio: de treinta a sesenta minutos antes de dormir."
+   ],
+   "note": "Las cantidades que valen son las de la etiqueta de tu producto y las que te diga tu médico."
+  },
+  {
+   "type": "tip",
+   "text": "¿Qué es «algo de grasa»? Un huevo, un poco de aguacate, unas nueces o el queso del desayuno. No hace falta más."
+  },
+  {
+   "type": "teaser",
+   "article": "magnesium-yes-no",
+   "hook": "¿El magnesio es para todos? Te cuento cuándo sí y cuándo no"
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué importa la hora?"
+  },
+  {
+   "type": "p",
+   "text": "Las vitaminas que se disuelven en grasa, como la D, se aprovechan mejor cuando hay grasa en el plato. Algunos minerales, como el zinc y el calcio, compiten por el mismo camino y se estorban. Y el magnesio a mí me relaja, por eso lo dejo para la noche y duermo más tranquilo."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hago yo. Si tomas medicamentos, consulta a tu médico antes de sumar cualquier suplemento."
+  },
+  {
+   "type": "teaser",
+   "article": "magnesium-seed-powder",
+   "hook": "Y hay un polvo de semillas que preparo yo para el magnesio…"
+  }
+ ],
+ "next": [
+  "magnesium-yes-no",
+  "magnesium-seed-powder",
+  "sleep-socks"
+ ]
+}

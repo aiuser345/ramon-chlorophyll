@@ -1,0 +1,31 @@
+{
+  "slug": "guia-joints",
+  "videos": [],
+  "codewords": [],
+  "keywords": ["rodillas", "articulaciones", "piernas", "sentado", "cúrcuma", "caminar"],
+  "topic": "joints",
+  "stage": 3,
+  "fit": "high",
+  "title": "Rodillas que crujen: lo que hago yo para seguir moviéndome",
+  "dek": "Mi rutina de movimiento suave, la bebida dorada de la mañana, lo que no hago y lo que uso además.",
+  "read_min": 4,
+  "blocks": [
+    {"type": "p", "text": "Al subir la escalera la rodilla me crujía, y por la mañana me costaba arrancar. Cuando cambiaba el clima, peor. Pasados los cuarenta esto es de lo más común, y casi siempre se junta con algo más: pasamos muchas horas sentados."},
+    {"type": "p", "text": "No hace falta correr ni ir al gimnasio. Lo que más me ayudó fue moverme un poco, pero todos los días, y darle a las rodillas un poco de calor."},
+    {"type": "h2", "text": "Qué me funciona en casa"},
+    {"type": "recipe", "title": "Rebote de piernas", "ingredients": ["Una silla", "Dos o tres minutos"], "steps": ["Siéntate con los pies apoyados en el piso.", "Sube y baja los talones despacio, sin forzar.", "Sigue dos o tres minutos. Yo lo hago viendo la tele."], "note": "Si pasas horas sentado, la sangre de las piernas corre cada vez más lento. Moverlas un poco la mantiene en marcha."},
+    {"type": "list", "items": ["Bebida dorada: cúrcuma, jengibre fresco y una pizca de pimienta negra en agua tibia; en mi casa le ponemos limón y miel. La tomo por la mañana.", "Caminar después de comer: diez minutos alrededor de la casa o de la cuadra, sin prisa.", "Calor en la noche: una compresa tibia en la rodilla antes de dormir.", "Levantarme cada rato: si estoy sentado mucho tiempo, me paro y doy unos pasos."]},
+    {"type": "teaser", "article": "leg-bounce", "hook": "Esa pierna que no se queda quieta no es una mala costumbre…"},
+    {"type": "p", "text": "Las articulaciones se cuidan moviéndolas. Cuando me quedo quieto todo el día, la rodilla amanece más tiesa. Cuando me muevo un poco a cada rato, arranco mejor."},
+    {"type": "h2", "text": "Lo que no hago"},
+    {"type": "list", "items": ["No dejo lo que me indicó el médico para el dolor, ni lo cambio por una bebida de casa.", "No me pongo a hacer ejercicios fuertes de golpe para «recuperar el tiempo». Suave y todos los días.", "No aguanto un dolor fuerte o una rodilla hinchada esperando que se pase sola: eso se revisa."]},
+    {"type": "h2", "text": "Cuando no me da tiempo de cocinar"},
+    {"type": "p", "text": "No todas las mañanas preparo la bebida dorada. Para esos días uso además una ayuda ya preparada, como complemento y apoyo para moverme con más comodidad. El rebote de piernas y la caminata siguen cada día."},
+    {"type": "p", "text": "La uso como dice la etiqueta, ni más ni menos. Esta es la que uso yo:"},
+    {"type": "offer"},
+    {"type": "p", "text": "No soy médico: te cuento lo que hago yo. Si la rodilla se hincha, duele mucho o no puedes apoyarla, ve a consulta. Si tomas medicamentos, consulta a tu médico antes de agregar cualquier cosa."},
+    {"type": "teaser", "article": "turmeric-lung-drink", "hook": "Cúrcuma, jengibre, limón y miel: la taza tibia de mis mañanas"},
+    {"type": "tip", "text": "Pon el rebote de piernas en algo que ya haces todos los días, como la novela o el noticiero. Así no se te olvida."}
+  ],
+  "next": ["leg-bounce", "turmeric-lung-drink", "healer-detox-drink"]
+}

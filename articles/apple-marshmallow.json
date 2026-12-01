@@ -1,0 +1,90 @@
+{
+  "slug": "apple-marshmallow",
+  "videos": [
+    "apple-marshmallow-es"
+  ],
+  "codewords": [
+    "SÍ"
+  ],
+  "keywords": [
+    "malvaviscos",
+    "manzana",
+    "algodón",
+    "batidora",
+    "esponjosa"
+  ],
+  "topic": "sugar",
+  "stage": 1,
+  "fit": "medium",
+  "title": "Malvaviscos de manzana: parecen algodón de azúcar, pero no lo son",
+  "dek": "Solo manzana, poquita agua y la batidora a lo máximo. El dulce lo pone la propia fruta.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mis nietos los ven y piensan que son dulces de feria. Blancos, suavecitos, como algodón de azúcar. Luego les digo que es pura manzana y no me lo creen. Les desaparecen del plato."
+    },
+    {
+      "type": "h2",
+      "text": "Así los hago"
+    },
+    {
+      "type": "recipe",
+      "title": "Malvaviscos de manzana",
+      "ingredients": [
+        "Unas manzanas",
+        "Poquita agua",
+        "Papel encerado para el molde"
+      ],
+      "steps": [
+        "Pela las manzanas y córtalas en cubitos.",
+        "Cuécelas con poquita agua hasta que estén suaves.",
+        "Licúa todo hasta que quede liso.",
+        "Pásalo a la batidora y bate a lo máximo, hasta que quede una crema blanca y esponjosa.",
+        "Ponla en un molde con papel encerado, alisa la superficie y tapa.",
+        "Déjala unas horas en el refri.",
+        "Sácala del molde y córtala en cubitos suavecitos."
+      ],
+      "note": "No lleva azúcar añadida: el dulce es de la propia manzana."
+    },
+    {
+      "type": "h2",
+      "text": "¿Por qué la manzana se pone blanca y esponjosa?"
+    },
+    {
+      "type": "p",
+      "text": "Al batir fuerte, la manzana cocida atrapa mucho aire, como cuando bates claras. La manzana trae pectina, esa fibra que hace que las mermeladas cuajen, y es la que ayuda a que la espuma aguante en el frío."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-sugar",
+      "hook": "¿Te gana el antojo de dulce por la tarde? Esto es lo que hago yo en casa"
+    },
+    {
+      "type": "p",
+      "text": "Por eso me gustan tanto. Es un dulce que no viene de una bolsa, trae la fibra de la fruta y lo hago con lo que ya tengo en la cocina. Para los niños es un juego; para mí, una forma de cambiar el dulce de tienda por fruta."
+    },
+    {
+      "type": "tip",
+      "text": "Bate con paciencia. Si paras antes de que esté bien blanca, te queda un puré rico, pero no un malvavisco."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Guárdalos tapados en el refri.",
+        "Córtalos con un cuchillo mojado para que no se peguen.",
+        "Sírvelos fríos: así se sienten más esponjosos."
+      ]
+    },
+    {
+      "type": "teaser",
+      "article": "aquafaba-mousse",
+      "hook": "¿Tiras el agua de los garbanzos? Con ella hago un postre de chocolate"
+    }
+  ],
+  "next": [
+    "guia-sugar",
+    "aquafaba-mousse",
+    "protein-brownie"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "kitchen-tests",
+  "videos": [
+    "kitchen-tests-es"
+  ],
+  "codewords": [],
+  "keywords": [
+    "pollo crudo",
+    "agua hirviendo",
+    "carne molida",
+    "servilleta",
+    "bolsita de té",
+    "agua fría"
+  ],
+  "topic": null,
+  "stage": 1,
+  "fit": "low",
+  "title": "Tres pruebas que hago en mi cocina antes de dar de comer a mi familia",
+  "dek": "El pollo con agua hirviendo, la carne molida con una servilleta y el té en agua fría.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ya no compro como antes, confiando en lo que dice la etiqueta. Con los años aprendí unas pruebas caseras que hago en la cocina antes de cocinar. No son un análisis de laboratorio, pero me dicen mucho."
+    },
+    {
+      "type": "p",
+      "text": "Te enseño las tres que más uso. Son rápidas, no cuestan nada y las puedes hacer hoy mismo con lo que compraste en el súper."
+    },
+    {
+      "type": "recipe",
+      "title": "Las tres pruebas de mi cocina",
+      "ingredients": [
+        "Agua hirviendo",
+        "Un trozo de pollo crudo",
+        "Carne molida",
+        "Servilletas de papel",
+        "Una bolsita de té seca",
+        "Un vaso de agua fría"
+      ],
+      "steps": [
+        "Pollo: échale agua hirviendo encima. Si salen grumos blancos y espuma babosa, yo desconfío de ese pollo. Si la carne queda firme y solo cambia de color, lo cocino tranquilo.",
+        "Carne molida: presiona una servilleta encima. Si pasa un tinte rosa brillante y la carne se pone gris, le agregaron algo. Si apenas queda una mancha, está bien.",
+        "Té: echa una bolsita seca en agua fría. Si se pone café oscuro al instante, para mí ese té tenía algo de más."
+      ],
+      "note": "Son pruebas caseras para darte una idea, no un análisis de laboratorio."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué me fijo en esto"
+    },
+    {
+      "type": "p",
+      "text": "El pollo y la carne que se ven perfectos en la bandeja no siempre son los que mejor salen en la olla. Y un té de verdad suelta su color poco a poco en agua fría, no de golpe. Con el tiempo uno aprende a mirar."
+    },
+    {
+      "type": "teaser",
+      "article": "market-food-tricks",
+      "hook": "¿Sabes qué trucos usan algunos vendedores en el mercado? Te lo cuento aquí"
+    },
+    {
+      "type": "tip",
+      "text": "Haz la prueba de la servilleta con dos carnes al lado, de dos tiendas distintas. La diferencia se ve enseguida."
+    },
+    {
+      "type": "p",
+      "text": "Tengo pruebas así para casi todo lo de la cocina. Guarda el video para tenerlo a la mano cuando vayas al súper."
+    },
+    {
+      "type": "teaser",
+      "article": "market-veg-pick",
+      "hook": "Y en las verduras, ¿cuáles dejo en el puesto sin pensarlo?"
+    }
+  ],
+  "next": [
+    "market-food-tricks",
+    "market-veg-pick",
+    "egg-water-hair"
+  ]
+}

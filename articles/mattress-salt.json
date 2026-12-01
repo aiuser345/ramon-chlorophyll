@@ -1,0 +1,78 @@
+{
+  "slug": "mattress-salt",
+  "videos": [
+    "mattress-salt-es"
+  ],
+  "codewords": [
+    "COLCHÓN"
+  ],
+  "keywords": [
+    "colchón",
+    "sal",
+    "bicarbonato",
+    "suavizante",
+    "ácaros",
+    "comezón"
+  ],
+  "topic": null,
+  "stage": 1,
+  "fit": "low",
+  "title": "Un puñado de sal en el colchón: el truco de mi esposa",
+  "dek": "Sal, bicarbonato, suavizante y una taza de agua para limpiar el colchón y quitarle el mal olor.",
+  "read_min": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Tu colchón tiene huéspedes que no ves. Si te da comezón al acostarte, puede que no sea la piel, sino lo que vive en la tela. Mi esposa lo limpiaba cada cambio de estación, y el colchón quedaba como nuevo."
+    },
+    {
+      "type": "recipe",
+      "title": "Limpiador de colchón de la casa",
+      "ingredients": [
+        "Un puñado de sal",
+        "Bicarbonato",
+        "Un chorrito de suavizante",
+        "Una taza de agua",
+        "Un recipiente",
+        "Un cepillo"
+      ],
+      "steps": [
+        "En un recipiente, mezcla el bicarbonato, la sal, el suavizante y la taza de agua.",
+        "Con el cepillo, pasa la mezcla por el colchón.",
+        "Deja que se seque bien antes de poner las sábanas."
+      ],
+      "note": "Prueba primero en una esquina, por si la tela se mancha. Ventila el cuarto mientras se seca."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué funciona"
+    },
+    {
+      "type": "p",
+      "text": "La sal y el bicarbonato absorben la humedad y los olores, y la mezcla ayuda a quitar los ácaros y los bichitos que no se ven. Se va el mal olor y la mugre de meses."
+    },
+    {
+      "type": "teaser",
+      "article": "sleep-socks",
+      "hook": "Colchón limpio, ¿y los pies fríos? Lo que me pongo para dormir de corrido"
+    },
+    {
+      "type": "tip",
+      "text": "Cuando cambies de estación, cambia también la almohada de lado y saca el colchón al aire un rato si se puede."
+    },
+    {
+      "type": "p",
+      "text": "¿Quieres las medidas exactas como las hacía ella? Comenta COLCHÓN en el video y te paso la receta."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Te acuestas cansado y te levantas igual? Esto revisé en mis noches"
+    }
+  ],
+  "next": [
+    "sleep-socks",
+    "oil-down-drain",
+    "kitchen-tests"
+  ]
+}

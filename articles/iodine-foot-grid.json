@@ -1,0 +1,91 @@
+{
+  "slug": "iodine-foot-grid",
+  "videos": [
+    "iodine-foot-grid-es"
+  ],
+  "codewords": [
+    "YODO"
+  ],
+  "keywords": [
+    "yodo",
+    "rejilla",
+    "plantas de los pies",
+    "talones",
+    "dormir",
+    "abuela"
+  ],
+  "topic": "pressure",
+  "stage": 2,
+  "fit": "medium",
+  "title": "La rejilla de yodo que mi abuela pintaba en los pies antes de dormir",
+  "dek": "Una costumbre de farmacia que hago dos veces al año, y la regla de la mañana que me enseñó ella.",
+  "read_min": 2,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mi abuela guardaba un frasquito de yodo en el botiquín y lo usaba para mucho más que las raspaduras. Dos veces al año, antes de dormir, nos pintaba una rejilla en las plantas de los pies. Yo sigo haciéndolo."
+    },
+    {
+      "type": "p",
+      "text": "Ella tenía una regla: si en la mañana las líneas ya no se veían, decía que el cuerpo quería más yodo, y la volvía a pintar la noche siguiente. Así lo aprendí y así te lo cuento, como una costumbre de familia."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué me importa tanto dormir bien"
+    },
+    {
+      "type": "p",
+      "text": "Cuando duermo mal, todo el día siguiente sale torcido: ando cansado, de mal humor y con el cuerpo tenso. Con los años el sueño se vuelve más ligero, y cualquier ritual que me calme antes de acostarme lo cuido mucho."
+    },
+    {
+      "type": "recipe",
+      "title": "Rejilla de yodo en las plantas de los pies",
+      "ingredients": [
+        "Yodo de farmacia",
+        "Un hisopo de algodón"
+      ],
+      "steps": [
+        "Antes de dormir, lávate y sécate bien los pies.",
+        "Con el hisopo, pinta unas líneas cruzadas, como una rejilla, en las plantas y los talones.",
+        "Deja que se seque y ponte a dormir.",
+        "En la mañana mira las líneas. Si ya no están, vuelve a pintar la rejilla la noche siguiente.",
+        "Yo lo hago solo dos veces al año."
+      ],
+      "note": "Si tienes problemas de tiroides o eres alérgico al yodo, consulta a tu médico antes."
+    },
+    {
+      "type": "teaser",
+      "article": "guia-pressure",
+      "hook": "¿Qué más hago para dormir de corrido y cuidar el corazón? Te lo cuento aquí"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que me pasa a mí"
+    },
+    {
+      "type": "p",
+      "text": "Las noches que lo hago duermo de corrido hasta la mañana y me levanto como si volviera de vacaciones. Los viejos de mi pueblo también decían que ayuda con los resfriados y la hinchazón. Yo te cuento lo que se decía en mi casa, no te prometo nada."
+    },
+    {
+      "type": "tip",
+      "text": "No es para todos los días. Mi abuela era estricta: dos veces al año y basta."
+    },
+    {
+      "type": "p",
+      "text": "No soy médico. Si tomas medicamentos, consulta a tu médico antes de probarlo."
+    },
+    {
+      "type": "offer"
+    },
+    {
+      "type": "teaser",
+      "article": "sleep-socks",
+      "hook": "¿Por qué duermo con calcetines aunque haga calor? Te lo explico aquí"
+    }
+  ],
+  "next": [
+    "guia-pressure",
+    "sleep-socks",
+    "breathing-478"
+  ]
+}

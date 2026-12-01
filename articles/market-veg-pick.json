@@ -1,0 +1,90 @@
+{
+ "slug": "market-veg-pick",
+ "videos": [
+  "market-veg-pick-es",
+  "market-veg-pick-u1-es",
+  "market-veg-pick-u2-es",
+  "market-veg-pick-u3-es",
+  "market-veg-pick-u4-es"
+ ],
+ "codewords": [
+  "VERDE"
+ ],
+ "keywords": [
+  "pimiento",
+  "ajo",
+  "berenjena",
+  "limón",
+  "jengibre",
+  "mercado"
+ ],
+ "topic": "gut",
+ "stage": 1,
+ "fit": "low",
+ "title": "Cómo escojo las verduras en el mercado (y cuáles dejo)",
+ "dek": "Lo que miro en el pimiento, el ajo, la berenjena, el limón y el jengibre antes de pagar.",
+ "read_min": 4,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "En el mercado casi todos escogen por el tamaño y el color. Yo miro la parte de abajo, la piel y el peso. Así me llevo a casa lo más dulce y lo más jugoso, y no pago por agua."
+  },
+  {
+   "type": "recipe",
+   "title": "Mi guía para escoger en el mercado",
+   "ingredients": [
+    "Pimiento morrón",
+    "Ajo",
+    "Berenjena",
+    "Limón amarillo",
+    "Jengibre"
+   ],
+   "steps": [
+    "Pimiento: voltéalo. Tres bultos abajo, es para cocinar. Cuatro bultos, es más dulce y va en ensalada.",
+    "Ajo: escógelo por la piel. Las rayas moradas dicen que es bueno; el ajo muy blanquito lo trataron para que dure.",
+    "Berenjena: mira la marca de abajo. Si es ovalada, trae muchas semillas y sabe amarga. Si es un puntito redondo, la pulpa es más dulce y casi sin semillas.",
+    "Limón amarillo: no lo escojas por el tamaño. Liso y pesado tiene más jugo; ligero y de cáscara gruesa está seco.",
+    "Jengibre: con pocos nudos lo sacaron antes de tiempo y es pura agua. Busca cuatro ramas o más."
+   ],
+   "note": "Toma cada pieza en la mano. El peso dice más que el color."
+  },
+  {
+   "type": "tip",
+   "text": "Ve temprano. Lo mejor del puesto se va primero, y con calma puedes voltear cada pieza sin que nadie te apure."
+  },
+  {
+   "type": "h2",
+   "text": "La pregunta incómoda"
+  },
+  {
+   "type": "p",
+   "text": "Ahora dime la verdad: ¿cuándo comiste verduras por última vez? Sí, yo tampoco tan seguido como quisiera. Uno aprende a escogerlas y luego se quedan en el refrigerador."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-gut",
+   "hook": "¿Pocas verduras y el estómago lento? Lo que hago yo cada mañana"
+  },
+  {
+   "type": "p",
+   "text": "La fibra y lo verde ayudan a que el estómago se mueva y uno se sienta más ligero. Cuando no me alcanza el plato, me ayudo con algo más sencillo para la digestión. Te dejo aquí abajo lo que tomo yo."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "p",
+   "text": "Te lo prometí en el video, y aquí está: arriba tienes cuál uso yo. No soy médico: es lo que hago en mi cocina, no una indicación para ti."
+  },
+  {
+   "type": "teaser",
+   "article": "market-food-tricks",
+   "hook": "¿El pescado se hunde o flota? Tres pruebas con agua antes de cocinar"
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "market-food-tricks",
+  "backed-up-gut"
+ ]
+}

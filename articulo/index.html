@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La cocina de Don Ramón</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f1e4">
+<link rel="icon" href="../img/avatar.jpg">
+<link rel="stylesheet" href="../styles.css?v=blog4">
+</head>
+<body class="is-loading art-page">
+<!-- Статья блога: ../articles/<slug>.json (схема — articles/SCHEMA.md). Оффер по теме и стране — ../go/routes.json + ../offers.json.
+     ?a=<slug> статья · ?s=<subid ролика> метка до заявки · ?geo=CC тест страны. -->
+<div class="read-bar" id="read-bar"></div>
+<header class="top">
+  <a class="brand" href="../"><img src="../img/avatar.jpg" alt="" width="36" height="36"><span>Don Ramón</span></a>
+  <a class="top-cta" id="top-cta" href="#sigue">Más recetas</a>
+</header>
+
+<div class="art-wrap">
+  <article class="art" id="art">
+    <p class="eyebrow" id="art-eyebrow">De la cocina de Don Ramón</p>
+    <h1 class="art-title" id="art-title"></h1>
+    <p class="art-dek" id="art-dek"></p>
+    <p class="art-meta"><img src="../img/avatar.jpg" alt="" width="28" height="28"> Don Ramón · <span id="art-min"></span> min de lectura</p>
+    <figure class="art-cover"><img id="art-cover" src="" alt="" width="600" height="1066"></figure>
+    <div class="art-body" id="art-body"></div>
+  </article>
+  <aside class="art-side" id="art-side"></aside>
+</div>
+
+<section class="block sigue" id="sigue">
+  <div class="block-head"><p class="eyebrow">Sigue leyendo</p><h2>Más de mi cocina</h2></div>
+  <div class="art-grid" id="sigue-grid"></div>
+  <div class="channel-card" style="margin-top:28px">
+    <img src="../img/ramon-portrait.jpg" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Una receta nueva cada día</h2>
+      <p>En mi canal de Telegram comparto las recetas de mis videos, paso a paso.</p>
+      <a class="btn" id="channel-link" href="https://t.me/+r3ChAXDuEDUzMTE6">Unirme al canal</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-brand"><img src="../img/avatar.jpg" alt="" width="28" height="28"><span>Don Ramón</span></div>
+  <p>No soy médico: comparto lo que hago en mi cocina y mi opinión personal. No es consejo médico. Si tienes una molestia fuerte o que no se pasa, si estás embarazada o tomas medicamentos, consulta a tu médico.</p>
+  <p><a class="link" href="../">Todas las recetas</a> · <a class="link" href="../privacidad.html">Privacidad</a></p>
+</footer>
+
+<a class="sticky-cta art-sticky" id="art-sticky" href="#" hidden></a>
+
+<script src="../js/geo.js"></script>
+<script>
+(async function () {
+  var G = window.RamonGeo, q = G.q;
+  var slug = (q.get('a') || '').replace(/[^a-z0-9-]/g, '');
+  var sub = (q.get('s') || q.get('subid') || '').slice(0, 64);
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var get = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); };
+  var A, IDX, R, O, T;
+  try { [A, IDX, R, O, T] = await Promise.all([get('../articles/' + slug + '.json'), get('../articles/index.json'), get('../go/routes.json'), get('../offers.json'), get('../topics.json')]); }
+  catch (e) { location.replace('../'); return; }
+  if (R.default && R.default.url) $('channel-link').href = R.default.url;
+  var byslug = {}; (IDX.articles || []).forEach(function (a) { byslug[a.slug] = a; });
+  var link = function (s2) { return '?a=' + s2 + (sub ? '&s=' + encodeURIComponent(sub) : '') + (q.get('geo') ? '&geo=' + q.get('geo') : ''); };
+
+  document.title = A.title + ' — Don Ramón';
+  $('art-title').textContent = A.title; $('art-dek').textContent = A.dek || ''; $('art-min').textContent = A.read_min || 4;
+  var me = byslug[A.slug] || {};
+  $('art-cover').src = '../' + (me.cover || 'img/hero-glass.jpg'); $('art-cover').alt = A.title;
+  if (A.topic && T.topics[A.topic]) $('art-eyebrow').textContent = T.topics[A.topic].card[0];
+
+  // оффер страны читателя по теме статьи (с запасными темами, как роутер)
+  var cc = await G.detectGeo();
+  var hit = A.topic ? G.pickPage(R, A.topic, cc) : null;
+  var page = hit ? O.pages[hit.page] : null;
+  var preUrl = page ? '../receta/?p=' + hit.page + '&s=' + encodeURIComponent(sub || ('blog-' + A.slug)) + '&f=' + hit.funnel + '&m=' + encodeURIComponent('blog-' + A.slug) : null;
+  var tTopic = hit ? T.topics[hit.funnel] : null;
+  var offerCard = function (cls) {
+    if (!page) return '';
+    return '<aside class="art-offer ' + (cls || '') + '"><p class="eyebrow">Lo que yo tomo</p>' +
+      '<div class="ao-row"><img src="../' + esc(page.img) + '" alt="" width="300" height="300"><div><p class="ao-name">' + esc(page.name) + '</p>' +
+      '<p class="ao-desc">' + esc(page.desc) + '</p><p class="ao-price">' + esc(page.price) + ' <small>' + esc(page.cur) + '</small> · pagas al recibir</p></div></div>' +
+      '<a class="btn btn-full" href="' + preUrl + '">Ver cómo lo tomo</a></aside>';
+  };
+  var teaserCard = function (s2, hook) {
+    var t = byslug[s2]; if (!t) return '';
+    return '<a class="art-teaser" href="' + link(s2) + '"><img src="../' + esc(t.cover) + '" alt="" loading="lazy" width="600" height="1066">' +
+      '<span><em>' + esc(hook || t.dek) + '</em><strong>' + esc(t.title) + ' →</strong></span></a>';
+  };
+
+  // тело статьи
+  var html = (A.blocks || []).map(function (b) {
+    switch (b.type) {
+      case 'p': return '<p>' + esc(b.text) + '</p>';
+      case 'h2': return '<h2>' + esc(b.text) + '</h2>';
+      case 'list': return '<ul>' + (b.items || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+      case 'tip': return '<p class="art-tip">' + esc(b.text) + '</p>';
+      case 'recipe': return '<div class="art-recipe"><p class="eyebrow">Receta</p><h3>' + esc(b.title) + '</h3>' +
+        ((b.ingredients || []).length ? '<p class="ar-h">Lo que necesitas</p><ul>' + b.ingredients.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+        ((b.steps || []).length ? '<p class="ar-h">Cómo lo hago</p><ol>' + b.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' : '') +
+        (b.note ? '<p class="ar-note">' + esc(b.note) + '</p>' : '') + '</div>';
+      case 'teaser': return teaserCard(b.article, b.hook);
+      case 'offer': return offerCard('inline');
+      default: return '';
+    }
+  }).join('');
+  $('art-body').innerHTML = html;
+
+  // сбоку на ПК: оффер + две статьи; у бытовых статей — мостики к темам
+  var side = offerCard('side');
+  var sideList = (A.next || []).slice(0, 2);
+  if (!A.topic) sideList = ['guia-gut', 'guia-slim'].filter(function (s2) { return byslug[s2]; });
+  side += sideList.map(function (s2) { return teaserCard(s2); }).join('');
+  $('art-side').innerHTML = side;
+
+  // «Sigue leyendo»
+  var nxt = (A.next || []).concat((IDX.articles || []).filter(function (a) { return a.topic === A.topic && a.slug !== A.slug; }).map(function (a) { return a.slug; }));
+  nxt = nxt.filter(function (v, i) { return v !== A.slug && nxt.indexOf(v) === i && byslug[v]; }).slice(0, 4);
+  $('sigue-grid').innerHTML = nxt.map(function (s2) { var t = byslug[s2]; return '<a class="art-card" href="' + link(s2) + '"><img src="../' + esc(t.cover) + '" alt="" loading="lazy" width="600" height="1066"><span><strong>' + esc(t.title) + '</strong><em>' + esc(t.dek) + '</em></span></a>'; }).join('');
+
+  // липкая кнопка на телефоне после половины статьи
+  var sticky = $('art-sticky');
+  if (page) { sticky.href = preUrl; sticky.textContent = tTopic ? 'Lo que tomo: ' + tTopic.card[0].toLowerCase() + ' →' : 'Lo que yo tomo →'; }
+  else if (nxt[0]) { sticky.href = link(nxt[0]); sticky.textContent = 'Sigue: ' + byslug[nxt[0]].title.slice(0, 34) + '…'; }
+  var bar = $('read-bar'), art = $('art');
+  var onScroll = function () {
+    var r = art.getBoundingClientRect(), total = r.height - innerHeight, done = Math.min(1, Math.max(0, -r.top / Math.max(1, total)));
+    bar.style.transform = 'scaleX(' + done + ')';
+    var inSigue = $('sigue').getBoundingClientRect().top < innerHeight;
+    sticky.hidden = !(sticky.href && !sticky.href.endsWith('#')) ; sticky.classList.toggle('show', done > 0.45 && !inSigue);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  document.body.classList.remove('is-loading');
+})();
+</script>
+</body>
+</html>

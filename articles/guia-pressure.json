@@ -1,0 +1,31 @@
+{
+  "slug": "guia-pressure",
+  "videos": [],
+  "codewords": [],
+  "keywords": ["presión", "estrés", "respiración", "sueño", "magnesio", "calma"],
+  "topic": "pressure",
+  "stage": 3,
+  "fit": "high",
+  "title": "Mi rutina para la tensión: respirar, dormir y menos sal",
+  "dek": "Lo que hago en casa cuando el día pesa, lo que no hago nunca y lo que tomo además.",
+  "read_min": 4,
+  "blocks": [
+    {"type": "p", "text": "Con los años noté que la tensión se me juntaba: amanecía cansado, por la tarde me dolía la cabeza y en la noche me costaba soltar el día. En la consulta ya me habían dicho que cuidara la presión."},
+    {"type": "p", "text": "Eso no se arregla con una sola cosa. A mí me ayudó juntar varias costumbres pequeñas: respirar despacio, dormir mejor, menos sal en la mesa y más semillas en la comida."},
+    {"type": "h2", "text": "Qué me funciona en casa"},
+    {"type": "recipe", "title": "Respiración 4-7-8", "ingredients": ["Un lugar tranquilo para sentarte", "Un par de minutos"], "steps": ["Toma aire por la nariz contando hasta 4.", "Sostén el aire contando hasta 7.", "Suéltalo despacio contando hasta 8.", "Haz tres rondas así."], "note": "Lo hago en el sillón cuando el día pesa, y también antes de dormir."},
+    {"type": "list", "items": ["Polvo de semillas: almendras, semillas de calabaza, ajonjolí y cacao crudo, licuados hasta quedar un polvo fino. Una cucharada al día en lo que coma.", "Pies calientitos: unos calcetines gruesos de lana para dormir. A mí me ayudan a dormirme más rápido.", "Menos sal: sazono con limón, ajo y hierbas, y el salero se queda en la alacena.", "Cuidado con lo de sobre: embutidos, sopas de sobre y botanas traen más sal de la que parece."]},
+    {"type": "teaser", "article": "sleep-socks", "hook": "Hay algo que haces mal cada noche antes de dormir, y está en tus pies…"},
+    {"type": "p", "text": "La respiración lenta le dice al cuerpo que ya puede bajar la guardia. El sueño hace lo mismo durante la noche. Cuando duermo bien y respiro con calma, el día siguiente se siente distinto."},
+    {"type": "h2", "text": "Lo que no hago"},
+    {"type": "list", "items": ["No dejo lo que me indicó el médico para la presión, ni lo cambio por recetas de casa.", "No me tomo la presión diez veces al día por nervios: la mido como me dijeron y la anoto.", "No me tomo todas las vitaminas juntas con el café, a ver qué pasa. Cada cosa tiene su hora."]},
+    {"type": "h2", "text": "Cuando no me da tiempo de cocinar"},
+    {"type": "p", "text": "Hay semanas en que no muelo semillas ni cocino con calma. Para esos días tomo además una ayuda ya preparada, como complemento para cuidarme cada día y apoyo a la calma. Respirar y comer mejor sigue siendo lo primero."},
+    {"type": "p", "text": "La tomo como dice la etiqueta, ni más ni menos, y mi médico sabe que la tomo. Esta es la que uso yo:"},
+    {"type": "offer"},
+    {"type": "p", "text": "No soy médico: te cuento mi rutina. Si sientes mareos, dolor en el pecho o la presión muy alta, no esperes: ve a consulta. Si tomas medicamentos, consulta a tu médico antes de agregar cualquier cosa."},
+    {"type": "teaser", "article": "magnesium-seed-powder", "hook": "Lo que tenía en la alacena me hizo dejar de comprar frascos de pastillas…"},
+    {"type": "tip", "text": "Haz tres rondas de 4-7-8 esta noche, ya acostado. Es gratis y en dos minutos sabes si te sirve."}
+  ],
+  "next": ["breathing-478", "magnesium-seed-powder", "sleep-socks"]
+}
