@@ -1,0 +1,111 @@
+{
+ "slug": "candida-tongue",
+ "videos": [
+  "candida-tongue-es"
+ ],
+ "codewords": [
+  "LENGUA"
+ ],
+ "keywords": [
+  "lengua blanca",
+  "cándida",
+  "aliento",
+  "aceite de coco",
+  "orégano",
+  "jengibre",
+  "flora"
+ ],
+ "topic": "gut",
+ "stage": 2,
+ "fit": "high",
+ "title": "¿Lengua blanca cada mañana? Yo miro más abajo de la boca",
+ "dek": "Por qué rasparla no me bastaba y el vaso tibio de aceite de coco, jengibre y orégano que preparo en casa.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Te cepillas, te raspas la lengua, usas enjuague, masticas chicle. Y a la mañana siguiente, ahí está otra vez esa capa blanca. A mí me pasó por temporadas, y la verdad me daba pena hasta hablar de cerca."
+  },
+  {
+   "type": "p",
+   "text": "Rasparla no tiene nada de malo, la higiene de la boca siempre ayuda. Pero si la capa vuelve todos los días, yo dejé de pensar que el problema estaba solo en la boca."
+  },
+  {
+   "type": "p",
+   "text": "Mucha gente relaciona esa capa con la cándida, un hongo que todos llevamos y que normalmente vive tranquilo entre las bacterias buenas de la panza. Cuando las defensas bajan o la flora se desordena, ese equilibrio se rompe, y a veces lo primero que uno nota es la lengua y el aliento."
+  },
+  {
+   "type": "list",
+   "items": [
+    "La capa blanca vuelve aunque te limpies bien la boca.",
+    "El aliento se siente pesado desde temprano.",
+    "Andas con la digestión lenta o con la barriga inflada.",
+    "Te sientes con las defensas bajas, como cansado de más."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "guia-gut",
+   "hook": "¿Qué como cuando la panza y la flora andan desordenadas? Te lo cuento aquí"
+  },
+  {
+   "type": "h2",
+   "text": "El vaso tibio que preparo en casa"
+  },
+  {
+   "type": "recipe",
+   "title": "Agua tibia con aceite de coco, jengibre y orégano",
+   "ingredients": [
+    "Un vaso de agua tibia",
+    "Una cucharadita de aceite de coco",
+    "Jengibre fresco",
+    "Una pizca de orégano"
+   ],
+   "steps": [
+    "Calienta el agua hasta que esté tibia, no hirviendo.",
+    "Agrega la cucharadita de aceite de coco.",
+    "Ralla o pica un poco de jengibre fresco y échalo.",
+    "Termina con una pizca de orégano.",
+    "Revuelve y tómalo por la mañana."
+   ],
+   "note": "El aceite de coco flota arriba; revuelve justo antes de tomarlo."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué estos tres?"
+  },
+  {
+   "type": "list",
+   "items": [
+    "El aceite de coco: trae ácido caprílico, por eso en muchas casas se usa cuando se habla de la cándida.",
+    "El jengibre fresco: a mí me calma la digestión y me quita esa pesadez de la mañana.",
+    "El orégano: es una hierba de cocina de toda la vida, y en mi casa se usa para cuidar la flora desde adentro."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Te voy a ser sincero, como lo dije en el video. Comprar todo esto cada semana y prepararlo cada mañana cansa rápido. Al principio uno lo hace con ganas, y a la segunda semana ya se le olvida el jengibre o se acaba el aceite. Por eso yo busqué una rutina más práctica para los días en que no me da el tiempo."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "Lo dulce y la harina blanca le dan de comer a lo que no queremos que crezca. Mientras cuido la panza, yo le bajo al pan dulce y al refresco."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. Una lengua blanca que no se va, que duele o que viene con otras molestias la tiene que ver un médico o un dentista. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "kiwi-skin",
+   "hook": "¿Comer el kiwi con todo y cáscara? Esto hago yo para la panza"
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "backed-up-gut",
+  "cortisol-gut"
+ ]
+}

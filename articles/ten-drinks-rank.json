@@ -1,0 +1,109 @@
+{
+ "slug": "ten-drinks-rank",
+ "videos": [
+  "ten-drinks-rank-es"
+ ],
+ "codewords": [
+  "BEBIDAS"
+ ],
+ "keywords": [
+  "bebidas",
+  "ranking",
+  "té verde",
+  "kéfir",
+  "agua de coco",
+  "refresco",
+  "jugo"
+ ],
+ "topic": "gut",
+ "stage": 2,
+ "fit": "medium",
+ "title": "Califico 10 bebidas de todos los días, del 10 al 1",
+ "dek": "Agua, té verde, café, kéfir, jugo, refresco. Mi lista honesta pensando en el intestino, el hígado y el azúcar.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Mucha gente me pregunta qué tomo yo en el día. Así que hice mi lista: diez bebidas de todos los días, calificadas del 10 al 1, pensando en tres cosas: cómo me cae en la barriga, cómo trato a mi hígado y cuánta azúcar me meto sin darme cuenta."
+  },
+  {
+   "type": "p",
+   "text": "No es una lista de prohibidos. Es la que uso yo para decidir qué va en el vaso más seguido y qué dejo para de vez en cuando."
+  },
+  {
+   "type": "h2",
+   "text": "De la mejor a la peor"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Agua pura, 10 de 10. No tiene azúcar, no tiene nada que cuidar. Es la base de todo lo demás.",
+    "Té verde, 9 de 10. Sin azúcar, suave para el estómago. Lo tomo a media mañana.",
+    "Café negro sin azúcar, 8 de 10. Me gusta y me cae bien, pero solo en la mañana y sin endulzar.",
+    "Infusiones de jengibre o menta, 8 de 10. Las de la tarde, después de comer, cuando la barriga anda pesada.",
+    "Kéfir natural sin azúcar, 8 de 10. Es fermentado, y en mi casa siempre se dijo que eso le gusta al intestino. Ojo: natural, sin sabores.",
+    "Agua de coco natural, 7 de 10. Refresca mucho, pero trae su propia azúcar, así que con medida.",
+    "Leche sin azúcar, 6 de 10. A unos les cae bien y a otros les inflama la barriga. Tú sabrás cómo te va.",
+    "Jugo de fruta, 4 de 10. Aunque sea natural, al colarlo se pierde la fibra y queda casi pura azúcar de fruta. Prefiero comerme la fruta entera.",
+    "Refresco sin azúcar, 3 de 10. No trae azúcar, pero sigue siendo refresco y el paladar se queda pidiendo dulce.",
+    "Refrescos azucarados y bebidas energéticas, 1 de 10. Mucha azúcar de un solo trago. En mi casa son de fiesta, no de diario."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "diet-soda-dose",
+   "hook": "¿Y el refresco «sin azúcar»? Lo que yo miro antes de abrir una lata"
+  },
+  {
+   "type": "h2",
+   "text": "Por qué el jugo sale tan abajo"
+  },
+  {
+   "type": "p",
+   "text": "Esta es la que más sorprende. Uno piensa que el jugo de naranja es lo más sano del desayuno. Pero para un vaso de jugo se necesitan varias naranjas, y te las tomas en un minuto, sin la fibra que las hace llenar. Con la fruta entera comes menos y la barriga trabaja mejor."
+  },
+  {
+   "type": "p",
+   "text": "Lo mismo con todo lo que viene endulzado. El hígado y el azúcar van de la mano: lo que entra dulce en el vaso, el cuerpo tiene que procesarlo igual que si fuera un postre."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "h2",
+   "text": "Cómo cambié mis vasos sin sufrir"
+  },
+  {
+   "type": "recipe",
+   "title": "Mi día de bebidas, paso a paso",
+   "ingredients": [
+    "Agua pura",
+    "Café negro sin azúcar",
+    "Té verde",
+    "Infusión de jengibre o menta",
+    "Kéfir natural sin azúcar"
+   ],
+   "steps": [
+    "Al levantarme, un vaso de agua antes que nada.",
+    "En el desayuno, café negro sin azúcar.",
+    "A media mañana, té verde.",
+    "Después de comer, una infusión de jengibre o menta.",
+    "El resto del día, agua. El kéfir natural lo tomo algunos días, como merienda."
+   ],
+   "note": "No lo cambié todo de golpe. Primero quité el refresco de la mesa del almuerzo, y lo demás vino solo."
+  },
+  {
+   "type": "tip",
+   "text": "Si te cuesta el agua sola, ponle unas rodajas de pepino o de limón a una jarra y déjala en el refrigerador. Se toma sola."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esta es mi lista de cocina, no una regla. Si tienes problemas de riñón o de azúcar, pregunta antes de cambiar lo que tomas. Si tomas medicamentos, consulta a tu médico."
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "liver-fruits",
+  "diet-soda-dose"
+ ]
+}

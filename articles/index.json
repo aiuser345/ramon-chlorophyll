@@ -404,6 +404,36 @@
    ]
   },
   {
+   "slug": "artery-smoothie",
+   "title": "Agua con limón cada mañana: lo que le faltaba a mi desayuno",
+   "dek": "Por qué el limón, el ajo o el vinagre solos no me bastaban, y el licuado de avena, manzana verde y chía que tomo ahora.",
+   "topic": "pressure",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "artery-smoothie-es"
+   ],
+   "codewords": [
+    "ARTERIAS"
+   ],
+   "keywords": [
+    "arterias",
+    "avena",
+    "manzana verde",
+    "chía",
+    "licuado",
+    "colesterol",
+    "agua con limón"
+   ],
+   "cover": "img/articles/artery-smoothie.jpg",
+   "images": [
+    "img/articles/artery-smoothie-1.jpg",
+    "img/articles/artery-smoothie-2.jpg",
+    "img/articles/artery-smoothie-3.jpg"
+   ]
+  },
+  {
    "slug": "backed-up-gut",
    "title": "Calcetines que marcan, jeans que aprietan: lo que reviso por dentro",
    "dek": "Las señales que me hacen pensar en mi intestino y la bebida tibia de limón, chía y cúrcuma que preparo en casa.",
@@ -431,6 +461,36 @@
     "img/articles/backed-up-gut-1.jpg",
     "img/articles/backed-up-gut-2.jpg",
     "img/articles/backed-up-gut-3.jpg"
+   ]
+  },
+  {
+   "slug": "blood-sugar-tea",
+   "title": "Agua con canela sola no me bastaba: la infusión que tomo tras comer",
+   "dek": "Canela de Ceilán, fenogreco, jengibre y limón: lo que hiervo diez minutos para después de mi comida más pesada.",
+   "topic": "sugar",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "blood-sugar-tea-es"
+   ],
+   "codewords": [
+    "AZÚCAR"
+   ],
+   "keywords": [
+    "fenogreco",
+    "canela de ceilán",
+    "glucosa",
+    "azúcar",
+    "infusión",
+    "jengibre",
+    "después de comer"
+   ],
+   "cover": "img/articles/blood-sugar-tea.jpg",
+   "images": [
+    "img/articles/blood-sugar-tea-1.jpg",
+    "img/articles/blood-sugar-tea-2.jpg",
+    "img/articles/blood-sugar-tea-3.jpg"
    ]
   },
   {
@@ -463,6 +523,36 @@
    ]
   },
   {
+   "slug": "candida-tongue",
+   "title": "¿Lengua blanca cada mañana? Yo miro más abajo de la boca",
+   "dek": "Por qué rasparla no me bastaba y el vaso tibio de aceite de coco, jengibre y orégano que preparo en casa.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 2,
+   "videos": [
+    "candida-tongue-es"
+   ],
+   "codewords": [
+    "LENGUA"
+   ],
+   "keywords": [
+    "lengua blanca",
+    "cándida",
+    "aliento",
+    "aceite de coco",
+    "orégano",
+    "jengibre",
+    "flora"
+   ],
+   "cover": "img/articles/candida-tongue.jpg",
+   "images": [
+    "img/articles/candida-tongue-1.jpg",
+    "img/articles/candida-tongue-2.jpg",
+    "img/articles/candida-tongue-3.jpg"
+   ]
+  },
+  {
    "slug": "clove-lime-tea",
    "title": "Clavo y limón hirviendo juntos: el té dorado de mi abuela",
    "dek": "Clavo, limón, canela, jengibre y una pizca de cúrcuma. Lo tomo cuando siento la panza pesada.",
@@ -489,6 +579,66 @@
     "img/articles/clove-lime-tea-1.jpg",
     "img/articles/clove-lime-tea-2.jpg",
     "img/articles/clove-lime-tea-3.jpg"
+   ]
+  },
+  {
+   "slug": "cortisol-gut",
+   "title": "La panza que no baja aunque comas poco: lo que reviso en la noche",
+   "dek": "El estrés no vive solo en la cabeza. Los tres pasos de la noche que me ayudan a calmar la panza y descansar.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "cortisol-gut-es"
+   ],
+   "codewords": [
+    "CORTISOL"
+   ],
+   "keywords": [
+    "cortisol",
+    "estrés",
+    "panza",
+    "intestino",
+    "cansancio",
+    "infusión",
+    "cena ligera"
+   ],
+   "cover": "img/articles/cortisol-gut.jpg",
+   "images": [
+    "img/articles/cortisol-gut-1.jpg",
+    "img/articles/cortisol-gut-2.jpg",
+    "img/articles/cortisol-gut-3.jpg"
+   ]
+  },
+  {
+   "slug": "foot-spray",
+   "title": "El atomizador de mi abuela para el olor de los pies",
+   "dek": "La versión de ajo que sale en el video y una más suave, de romero y vinagre, para las noches.",
+   "topic": null,
+   "stage": 2,
+   "fit": "low",
+   "read_min": 3,
+   "videos": [
+    "foot-spray-es"
+   ],
+   "codewords": [
+    "PIES"
+   ],
+   "keywords": [
+    "pies",
+    "mal olor",
+    "hongo",
+    "atomizador",
+    "ajo",
+    "romero",
+    "árbol de té"
+   ],
+   "cover": "img/articles/foot-spray.jpg",
+   "images": [
+    "img/articles/foot-spray-1.jpg",
+    "img/articles/foot-spray-2.jpg",
+    "img/articles/foot-spray-3.jpg"
    ]
   },
   {
@@ -669,6 +819,36 @@
    ]
   },
   {
+   "slug": "lymph-swelling",
+   "title": "Cara hinchada y anillos apretados al despertar: mi rutina de 3 puntos",
+   "dek": "Antes de dormir y al despertar: un masaje suave en tres puntos y un vaso tibio de jengibre y limón.",
+   "topic": "slim",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 2,
+   "videos": [
+    "lymph-swelling-es"
+   ],
+   "codewords": [
+    "LINFA"
+   ],
+   "keywords": [
+    "linfa",
+    "linfático",
+    "cara hinchada",
+    "anillos",
+    "aceite de ricino",
+    "clavículas",
+    "rodillas"
+   ],
+   "cover": "img/articles/lymph-swelling.jpg",
+   "images": [
+    "img/articles/lymph-swelling-1.jpg",
+    "img/articles/lymph-swelling-2.jpg",
+    "img/articles/lymph-swelling-3.jpg"
+   ]
+  },
+  {
    "slug": "magnesium-seed-powder",
    "title": "Mi polvo de magnesio de la alacena: cuatro cosas y una licuadora",
    "dek": "Almendras, semillas de calabaza, ajonjolí y cacao crudo. Una cucharada al día en lo que comas.",
@@ -814,6 +994,36 @@
    ]
   },
   {
+   "slug": "seven-hot-water",
+   "title": "Siete formas de tomar agua caliente según lo que te pide la barriga",
+   "dek": "Sola, con limón, jengibre, menta, hinojo, cúrcuma o pepino. Cada una para un momento distinto del día.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "high",
+   "read_min": 3,
+   "videos": [
+    "seven-hot-water-es"
+   ],
+   "codewords": [
+    "ABDOMEN"
+   ],
+   "keywords": [
+    "agua caliente",
+    "abdomen",
+    "digestión",
+    "gases",
+    "hinojo",
+    "menta",
+    "pepino"
+   ],
+   "cover": "img/articles/seven-hot-water.jpg",
+   "images": [
+    "img/articles/seven-hot-water-1.jpg",
+    "img/articles/seven-hot-water-2.jpg",
+    "img/articles/seven-hot-water-3.jpg"
+   ]
+  },
+  {
    "slug": "sleep-socks",
    "title": "Por qué duermo con calcetines (y no es por el frío)",
    "dek": "Lo que pasa en el cuerpo cuando los pies se calientan antes de dormir.",
@@ -898,6 +1108,36 @@
     "img/articles/sugar-damage-1.jpg",
     "img/articles/sugar-damage-2.jpg",
     "img/articles/sugar-damage-3.jpg"
+   ]
+  },
+  {
+   "slug": "ten-drinks-rank",
+   "title": "Califico 10 bebidas de todos los días, del 10 al 1",
+   "dek": "Agua, té verde, café, kéfir, jugo, refresco. Mi lista honesta pensando en el intestino, el hígado y el azúcar.",
+   "topic": "gut",
+   "stage": 2,
+   "fit": "medium",
+   "read_min": 3,
+   "videos": [
+    "ten-drinks-rank-es"
+   ],
+   "codewords": [
+    "BEBIDAS"
+   ],
+   "keywords": [
+    "bebidas",
+    "ranking",
+    "té verde",
+    "kéfir",
+    "agua de coco",
+    "refresco",
+    "jugo"
+   ],
+   "cover": "img/articles/ten-drinks-rank.jpg",
+   "images": [
+    "img/articles/ten-drinks-rank-1.jpg",
+    "img/articles/ten-drinks-rank-2.jpg",
+    "img/articles/ten-drinks-rank-3.jpg"
    ]
   },
   {

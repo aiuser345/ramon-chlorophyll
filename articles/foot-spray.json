@@ -1,0 +1,122 @@
+{
+ "slug": "foot-spray",
+ "videos": [
+  "foot-spray-es"
+ ],
+ "codewords": [
+  "PIES"
+ ],
+ "keywords": [
+  "pies",
+  "mal olor",
+  "hongo",
+  "atomizador",
+  "ajo",
+  "romero",
+  "árbol de té"
+ ],
+ "topic": null,
+ "stage": 2,
+ "fit": "low",
+ "title": "El atomizador de mi abuela para el olor de los pies",
+ "dek": "La versión de ajo que sale en el video y una más suave, de romero y vinagre, para las noches.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Yo también gasté en cremas para los pies. Una tras otra, cada una más cara que la anterior. Y al rato el olor volvía, sobre todo con los zapatos cerrados y el calor. Un día me acordé de lo que hacía mi abuela en su casa, con cosas que casi todos tenemos a la mano."
+  },
+  {
+   "type": "p",
+   "text": "No es nada raro: un atomizador limpio y tres cosas de la alacena y del botiquín. Te cuento cómo lo preparo, y también te dejo la opción suave que prometí en el video, para quien no aguanta el olor a ajo."
+  },
+  {
+   "type": "h2",
+   "text": "La versión de mi abuela, con ajo"
+  },
+  {
+   "type": "recipe",
+   "title": "Atomizador de ajo para los pies",
+   "ingredients": [
+    "Un atomizador limpio",
+    "Ajo bien picado",
+    "Agua oxigenada",
+    "Un chorrito de alcohol común"
+   ],
+   "steps": [
+    "Pon el ajo bien picado dentro del atomizador limpio.",
+    "Agrega el agua oxigenada.",
+    "Añade un chorrito de alcohol común.",
+    "Agítalo suave y déjalo reposar una hora para que todo se integre.",
+    "Rocíalo dos veces al día en la piel limpia y sana."
+   ],
+   "note": "Solo en piel sana. Si tienes grietas, heridas o la piel abierta entre los dedos, no lo uses: va a arder y puede irritar."
+  },
+  {
+   "type": "p",
+   "text": "El ajo es fuerte, y en mi familia siempre se usó para todo lo que huele a humedad. El alcohol y el agua oxigenada son de botiquín, de los que uno tiene para limpiar. Juntos me ayudan a controlar el olor y a tener las uñas más cuidadas. Eso sí: es una mezcla para la piel de afuera, nunca para tomar ni para acercar a los ojos."
+  },
+  {
+   "type": "teaser",
+   "article": "iodine-foot-grid",
+   "hook": "¿Por qué mi abuela pintaba una rejilla en los pies antes de dormir?"
+  },
+  {
+   "type": "h2",
+   "text": "La opción suave, sin olor a ajo"
+  },
+  {
+   "type": "p",
+   "text": "A mi esposa el ajo no le gusta ni en la cocina, así que para ella preparo otra versión. Es la que más uso en las noches, porque huele a limpio y no deja la casa oliendo a sofrito."
+  },
+  {
+   "type": "recipe",
+   "title": "Atomizador de romero y árbol de té",
+   "ingredients": [
+    "Media taza de vinagre de manzana",
+    "Media taza de agua tibia",
+    "Diez gotas de aceite esencial de árbol de té",
+    "Una ramita de romero fresco"
+   ],
+   "steps": [
+    "Pon en el atomizador el vinagre de manzana y el agua tibia.",
+    "Agrega las diez gotas de aceite de árbol de té.",
+    "Mete la ramita de romero fresco.",
+    "Agítalo bien antes de cada uso.",
+    "Rocíalo cada noche después de la ducha, con los pies limpios y bien secos."
+   ],
+   "note": "El aceite de árbol de té es concentrado: no le pongas más gotas de las que dice. Prueba primero en un pedacito de piel."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que hago además del atomizador"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Me seco bien entre los dedos después de bañarme. La humedad ahí es la que más problemas da.",
+    "Uso calcetines de algodón y los cambio todos los días.",
+    "No me pongo los mismos zapatos dos días seguidos: los dejo airear.",
+    "Corto las uñas rectas y las mantengo limpias."
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Rotula el atomizador y guárdalo lejos de los niños. Con agua oxigenada y alcohol adentro, no es algo que se deba confundir con un frasco de cocina."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hacemos en mi casa para el olor. Si la uña cambia de color, se pone gruesa o el problema no se va, que te lo vea un médico. Y si tienes diabetes o mala circulación en los pies, pregunta antes de ponerte cualquier cosa."
+  },
+  {
+   "type": "teaser",
+   "article": "sleep-socks",
+   "hook": "¿Dormir con calcetines? Tengo mis razones, y no es por el frío"
+  }
+ ],
+ "next": [
+  "iodine-foot-grid",
+  "sleep-socks",
+  "leg-bounce"
+ ]
+}

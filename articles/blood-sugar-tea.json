@@ -1,0 +1,108 @@
+{
+ "slug": "blood-sugar-tea",
+ "videos": [
+  "blood-sugar-tea-es"
+ ],
+ "codewords": [
+  "AZÚCAR"
+ ],
+ "keywords": [
+  "fenogreco",
+  "canela de ceilán",
+  "glucosa",
+  "azúcar",
+  "infusión",
+  "jengibre",
+  "después de comer"
+ ],
+ "topic": "sugar",
+ "stage": 2,
+ "fit": "high",
+ "title": "Agua con canela sola no me bastaba: la infusión que tomo tras comer",
+ "dek": "Canela de Ceilán, fenogreco, jengibre y limón: lo que hiervo diez minutos para después de mi comida más pesada.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Mucha gente me cuenta lo mismo: toma su agua con canela todos los días y después de comer se siente igual de pesada, con sueño y sin fuerzas. Yo también lo hice así durante mucho tiempo. La canela me gusta, pero sola se me quedaba corta."
+  },
+  {
+   "type": "p",
+   "text": "Otros prueban el vinagre de manzana o el agua con limón. Son costumbres buenas para empezar, no lo niego. Pero si después de un plato grande de arroz, tortillas o pan el cuerpo se te cae, a lo mejor le falta algo a esa taza."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que pasa después de comer"
+  },
+  {
+   "type": "p",
+   "text": "Cuando comemos mucho almidón de golpe, el azúcar en la sangre sube rápido. Y lo que sube rápido, baja rápido. Ese bajón es el que te deja con sueño en la tarde y con ganas de algo dulce. Por eso yo me fijo menos en lo que tomo en ayunas y más en lo que tomo justo después de mi comida más pesada."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-sugar",
+   "hook": "¿Qué más hago para que la tarde no me pida dulce? Lo tengo en una guía"
+  },
+  {
+   "type": "h2",
+   "text": "La infusión de mi cocina"
+  },
+  {
+   "type": "recipe",
+   "title": "Infusión de canela de Ceilán y fenogreco",
+   "ingredients": [
+    "Una olla con agua",
+    "2 ramas de canela de Ceilán",
+    "1 cucharada de semillas de fenogreco",
+    "Unas rodajas de jengibre fresco",
+    "El jugo de medio limón"
+   ],
+   "steps": [
+    "En la olla con agua pon las dos ramas de canela de Ceilán.",
+    "Agrega la cucharada de semillas de fenogreco y las rodajas de jengibre fresco.",
+    "Exprime el jugo de medio limón.",
+    "Hiérvelo diez minutos.",
+    "Cuélalo y toma una taza tibia justo después de tu comida más pesada del día."
+   ],
+   "note": "Busco la canela de Ceilán, la de corteza fina que se deshace en capas. Es la que uso para tomar seguido."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué estos ingredientes?"
+  },
+  {
+   "type": "list",
+   "items": [
+    "El fenogreco: semillitas amarillas, un poco amargas, que en muchas cocinas del mundo se usan desde siempre. Al hervirlas sueltan una baba suave, como la chía.",
+    "La canela de Ceilán: le da el sabor dulce sin azúcar y es la base de la taza.",
+    "El jengibre: me asienta la barriga después de comer.",
+    "El limón: le da frescura y hace que la taza se tome con gusto."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Juntos, el fenogreco y la canela me ayudan a mantener la glucosa más estable y a evitar ese bajón de energía de la tarde. Eso es lo que yo siento en mi cuerpo. Cada persona es distinta, así que fíjate cómo te cae a ti."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "La taza ayuda, pero el plato manda. Si a tu comida le pones verduras y algo de proteína antes del arroz o la tortilla, la tarde se siente mucho más tranquila."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico. El fenogreco y la canela pueden sumar a lo que ya te baja el azúcar, así que si tienes diabetes pregunta antes de tomarlos todos los días. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "sugar-damage",
+   "hook": "¿Y qué tomo en ayunas cuando el cuerpo me pide dulce todo el día?"
+  }
+ ],
+ "next": [
+  "guia-sugar",
+  "sugar-damage",
+  "artery-smoothie"
+ ]
+}

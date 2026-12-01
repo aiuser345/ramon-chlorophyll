@@ -1,0 +1,101 @@
+{
+ "slug": "lymph-swelling",
+ "videos": [
+  "lymph-swelling-es"
+ ],
+ "codewords": [
+  "LINFA"
+ ],
+ "keywords": [
+  "linfa",
+  "linfático",
+  "cara hinchada",
+  "anillos",
+  "aceite de ricino",
+  "clavículas",
+  "rodillas"
+ ],
+ "topic": "slim",
+ "stage": 2,
+ "fit": "medium",
+ "title": "Cara hinchada y anillos apretados al despertar: mi rutina de 3 puntos",
+ "dek": "Antes de dormir y al despertar: un masaje suave en tres puntos y un vaso tibio de jengibre y limón.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Hay mañanas en que me miro al espejo y la cara está como inflada. Los párpados pesados, la mandíbula redonda, y el anillo de casado que no quiere salir del dedo. Y uno piensa: ¿engordé de la noche a la mañana?"
+  },
+  {
+   "type": "p",
+   "text": "Casi nunca es eso. Si por la tarde la cara ya está normal, no fue grasa. Para mí es señal de que los líquidos se quedaron quietos mientras dormía, y el cuerpo necesita un empujoncito para moverlos."
+  },
+  {
+   "type": "h2",
+   "text": "Por qué pasa en la noche"
+  },
+  {
+   "type": "p",
+   "text": "Pasamos horas acostados sin movernos. Si la cena fue salada, si tomé poca agua en el día o si estuve sentado mucho tiempo, al día siguiente se nota más. El sistema linfático es como una red de canales por la que corren los líquidos del cuerpo, y no tiene bomba propia: se mueve cuando nos movemos, cuando respiramos hondo, cuando apretamos los músculos."
+  },
+  {
+   "type": "p",
+   "text": "Por eso comer menos, solo, no lo resuelve. Lo que a mí me ayuda es mover esos líquidos con las manos, suave, en tres puntos."
+  },
+  {
+   "type": "teaser",
+   "article": "backed-up-gut",
+   "hook": "¿Los calcetines te dejan marcas en el tobillo? Mira lo que reviso yo"
+  },
+  {
+   "type": "h2",
+   "text": "Mi rutina de tres puntos"
+  },
+  {
+   "type": "recipe",
+   "title": "Masaje de tres puntos antes de dormir y al despertar",
+   "ingredients": [
+    "Unas gotas de aceite de ricino",
+    "Un vaso de agua tibia",
+    "Jengibre",
+    "Limón"
+   ],
+   "steps": [
+    "Uno: con unas gotas de aceite de ricino en los dedos, masajea suave detrás de las orejas y baja despacio por la mandíbula.",
+    "Dos: haz círculos suaves justo encima de las clavículas, en ese huequito a cada lado del cuello.",
+    "Tres: si sientes las piernas pesadas, masajea suave detrás de las rodillas.",
+    "Al despertar: tómate un vaso de agua tibia con jengibre y limón."
+   ],
+   "note": "La presión es la de acariciar a un gato, no la de amasar pan. Se trabaja la piel, no el músculo."
+  },
+  {
+   "type": "p",
+   "text": "¿Por qué esos puntos? Detrás de las orejas, encima de las clavículas y detrás de las rodillas es donde en mi casa siempre se dijo que se juntan los canales. Yo empiezo por arriba, por el cuello, y siempre bajo la mano en dirección al corazón, nunca al revés."
+  },
+  {
+   "type": "p",
+   "text": "El vaso tibio de la mañana es costumbre mía de hace años. El jengibre me da calorcito, el limón le da sabor, y tomar algo tibio apenas me levanto me despierta el cuerpo mejor que cualquier otra cosa."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "Acompaña la rutina con una cena menos salada y una caminata corta en el día. Las piernas también son una bomba: cuando caminas, empujan los líquidos hacia arriba."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hago en mi casa. Si se te hincha una sola pierna, si duele, está roja o caliente, o si la hinchazón viene con falta de aire, eso no es para masaje: ve al médico ese mismo día. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-slim",
+   "hook": "¿Cómo me siento más ligero sin dietas raras? Lo junté todo aquí"
+  }
+ ],
+ "next": [
+  "guia-slim",
+  "backed-up-gut",
+  "seven-hot-water"
+ ]
+}

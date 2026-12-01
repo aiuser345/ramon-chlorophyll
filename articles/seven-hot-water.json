@@ -1,0 +1,113 @@
+{
+ "slug": "seven-hot-water",
+ "videos": [
+  "seven-hot-water-es"
+ ],
+ "codewords": [
+  "ABDOMEN"
+ ],
+ "keywords": [
+  "agua caliente",
+  "abdomen",
+  "digestión",
+  "gases",
+  "hinojo",
+  "menta",
+  "pepino"
+ ],
+ "topic": "gut",
+ "stage": 2,
+ "fit": "high",
+ "title": "Siete formas de tomar agua caliente según lo que te pide la barriga",
+ "dek": "Sola, con limón, jengibre, menta, hinojo, cúrcuma o pepino. Cada una para un momento distinto del día.",
+ "read_min": 3,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "En mi casa el agua caliente nunca faltó. Mi abuela tenía la olla en la estufa desde temprano, y a cada quien le servía distinto según cómo andaba de la barriga. Con los años aprendí sus combinaciones, y hoy te las paso todas."
+  },
+  {
+   "type": "p",
+   "text": "La base siempre es la misma: agua caliente, que no queme. Lo que cambia es lo que le agregas, y eso depende de lo que sientes. No hace falta comprar nada raro: todo está en tu cocina."
+  },
+  {
+   "type": "h2",
+   "text": "Las siete, una por una"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Uno, sola y en ayunas: cuando el baño no llega. Es lo primero que tomo al levantarme, antes del café.",
+    "Dos, con limón: cuando después de comer te da sueño y pesadez. A mí me ayuda a no quedarme dormido en la silla.",
+    "Tres, con jengibre fresco: cuando sientes el estómago a punto de explotar después de una comida pesada.",
+    "Cuatro, con hojas de menta: cuando hay cólicos y gas atrapado. Me ayuda a que el gas se mueva sin tanta molestia.",
+    "Cinco, con semillas de hinojo: cuando hay muchos gases. En mi familia siempre se masticaba hinojo después de los frijoles.",
+    "Seis, con cúrcuma y una pizca de pimienta negra: cuando el estómago anda irritado seguido. Es la que me asienta.",
+    "Siete, tibia con pepino: cuando el vientre se siente hinchado y como que retienes líquido durante el día."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "guia-gut",
+   "hook": "¿Qué como cuando la barriga se pone pesada? Lo tengo todo en una guía"
+  },
+  {
+   "type": "h2",
+   "text": "Cómo las preparo"
+  },
+  {
+   "type": "recipe",
+   "title": "Agua caliente para el abdomen, siete maneras",
+   "ingredients": [
+    "Agua caliente",
+    "Limón",
+    "Jengibre fresco",
+    "Hojas de menta",
+    "Semillas de hinojo",
+    "Cúrcuma y una pizca de pimienta negra",
+    "Pepino"
+   ],
+   "steps": [
+    "Calienta el agua y déjala que baje un poco: debe estar caliente, no hirviendo en la boca.",
+    "Para la del ayuno, tómala sola, a sorbos.",
+    "Para las demás, agrega al vaso el ingrediente que toca según lo que sientes.",
+    "Con el jengibre, el hinojo y la menta, deja reposar unos minutos para que suelten sabor.",
+    "La de pepino tómala tibia, no caliente."
+   ],
+   "note": "La cúrcuma siempre va con su pizca de pimienta negra: en mi cocina nunca van separadas."
+  },
+  {
+   "type": "h2",
+   "text": "Por qué lo caliente me cae mejor"
+  },
+  {
+   "type": "p",
+   "text": "Lo frío a mí me encoge el estómago. Lo caliente, en cambio, me relaja la barriga y me ayuda a que todo se mueva. Es la misma razón por la que uno pone una bolsa de agua caliente cuando hay cólicos: el calor afloja."
+  },
+  {
+   "type": "p",
+   "text": "Y cada hierba tiene su costumbre. La menta y el hinojo son de toda la vida para los gases. El jengibre es el que se usa en mi casa después de una comilona. El limón le da un toque ácido que me despierta después del almuerzo."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "El agua caliente es la mejor base, pero no hace milagros si comes rápido y sin masticar. Siéntate, come despacio, y verás que la barriga te lo agradece."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hacemos en mi casa. Si la hinchazón no se va, si hay dolor fuerte o cambios que te preocupan, ve a revisarte. Si tomas medicamentos, consulta a tu médico, sobre todo antes de tomar cúrcuma todos los días."
+  },
+  {
+   "type": "teaser",
+   "article": "clove-lime-tea",
+   "hook": "¿Clavo y limón hirviendo juntos? Este té dorado es de mi abuela"
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "clove-lime-tea",
+  "ten-drinks-rank"
+ ]
+}

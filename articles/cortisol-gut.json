@@ -1,0 +1,104 @@
+{
+ "slug": "cortisol-gut",
+ "videos": [
+  "cortisol-gut-es"
+ ],
+ "codewords": [
+  "CORTISOL"
+ ],
+ "keywords": [
+  "cortisol",
+  "estrés",
+  "panza",
+  "intestino",
+  "cansancio",
+  "infusión",
+  "cena ligera"
+ ],
+ "topic": "gut",
+ "stage": 2,
+ "fit": "medium",
+ "title": "La panza que no baja aunque comas poco: lo que reviso en la noche",
+ "dek": "El estrés no vive solo en la cabeza. Los tres pasos de la noche que me ayudan a calmar la panza y descansar.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Comes poco, te cuidas, y la panza sigue igual. En la mañana te levantas como si no hubieras dormido. Mucha gente piensa que es flojera o que es pura grasa. Yo también lo pensé, hasta que me puse a ver cómo vivía mis días."
+  },
+  {
+   "type": "p",
+   "text": "Vivía con prisa, con preocupaciones, cenando tarde y acostándome con la cabeza llena. Y ese estrés de todos los días no se queda solo en la cabeza. También lo carga la panza, aunque uno no lo relacione. Por eso a veces cuidas lo que comes y aun así no ves cambio."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que el estrés le hace a tu barriga"
+  },
+  {
+   "type": "p",
+   "text": "Entre el intestino y la cabeza hay una conversación que no para. Cuando vives tenso, las bacterias buenas de la panza se resienten, y el intestino le manda al cerebro señales de alerta. El cuerpo responde con cortisol, la hormona del estrés, y si esa alerta no se apaga, el cortisol se queda alto todo el día."
+  },
+  {
+   "type": "list",
+   "items": [
+    "La barriga se siente inflamada aunque comas poco.",
+    "La grasa se te acumula en la panza.",
+    "Te levantas cansado, sin fuerzas para empezar el día.",
+    "En la noche te cuesta soltar el día y descansar de verdad."
+   ]
+  },
+  {
+   "type": "teaser",
+   "article": "guia-gut",
+   "hook": "¿Qué como para que la panza no se inflame? Lo tengo todo en una guía"
+  },
+  {
+   "type": "h2",
+   "text": "Mis tres pasos de la noche, nada complicado"
+  },
+  {
+   "type": "recipe",
+   "title": "Rutina de la noche para calmar la panza",
+   "ingredients": [
+    "Una cena ligera",
+    "10 minutos de caminata",
+    "Una infusión tibia"
+   ],
+   "steps": [
+    "Cena ligero y temprano, para que la panza no se vaya a la cama trabajando.",
+    "Después de cenar, camina 10 minutos, aunque sea alrededor de la casa.",
+    "Antes de dormir, bebe una infusión tibia, despacito y sin pantallas."
+   ],
+   "note": "Para la infusión yo uso la hierba que tenga a la mano y que no tenga cafeína: manzanilla, hierbabuena o lo que acostumbres en tu casa."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué en la noche?"
+  },
+  {
+   "type": "p",
+   "text": "Porque es el momento en que el cuerpo tiene que bajar la guardia. Una cena pesada y tarde deja a la panza trabajando toda la noche, y una pantalla en la cama mantiene la cabeza despierta. Si la panza está tranquila, la señal de alerta baja, y el cuerpo por fin descansa de verdad. Yo noto la diferencia en la mañana: me levanto con más ganas y la barriga más en paz. Cada cuerpo es distinto, pero a mí me ayuda."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "La caminata no tiene que ser de ejercicio. Es para mover la panza y soltar la cabeza. Yo camino despacio, mirando las plantas del patio."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hago yo. Si el cansancio o la panza inflamada no se van, que te revise un médico. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "sleep-socks",
+   "hook": "¿Calcetines para dormir mejor? Esto es lo que hago yo en la noche"
+  }
+ ],
+ "next": [
+  "guia-gut",
+  "guia-pressure",
+  "sleep-socks"
+ ]
+}

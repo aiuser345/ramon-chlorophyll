@@ -1,0 +1,106 @@
+{
+ "slug": "artery-smoothie",
+ "videos": [
+  "artery-smoothie-es"
+ ],
+ "codewords": [
+  "ARTERIAS"
+ ],
+ "keywords": [
+  "arterias",
+  "avena",
+  "manzana verde",
+  "chía",
+  "licuado",
+  "colesterol",
+  "agua con limón"
+ ],
+ "topic": "pressure",
+ "stage": 2,
+ "fit": "medium",
+ "title": "Agua con limón cada mañana: lo que le faltaba a mi desayuno",
+ "dek": "Por qué el limón, el ajo o el vinagre solos no me bastaban, y el licuado de avena, manzana verde y chía que tomo ahora.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Durante años empecé el día igual: un vaso de agua con limón en ayunas. Me decían que era bueno para el corazón y para las arterias, y yo lo tomaba con mucha fe. No digo que esté mal. Pero un día me puse a pensar qué le estaba dando de verdad a mi cuerpo con ese vaso."
+  },
+  {
+   "type": "p",
+   "text": "Lo mismo pasa con el agua de ajo o con la cucharada de vinagre de manzana. Son costumbres que se pasan de casa en casa, y cada quien tiene la suya. El problema es que a ninguna de las tres le encuentras algo que a mí me importa mucho por la mañana: la fibra."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que no trae el vaso de limón"
+  },
+  {
+   "type": "p",
+   "text": "La fibra es esa parte de la comida que no se ve pero que trabaja. La avena, la manzana, las semillas. Un vaso de agua con limón no tiene casi nada de eso. Por eso, cuando me hablan de cuidar las arterias solo con limón, yo pienso que por sí solo no alcanza."
+  },
+  {
+   "type": "teaser",
+   "article": "guia-pressure",
+   "hook": "¿Qué más cuido en casa para el corazón y la presión? Te lo cuento aquí"
+  },
+  {
+   "type": "h2",
+   "text": "El licuado que tomo yo en la mañana"
+  },
+  {
+   "type": "recipe",
+   "title": "Licuado de avena, manzana verde y chía",
+   "ingredients": [
+    "2 cucharadas de avena",
+    "Una manzana verde",
+    "Chía remojada",
+    "Agua"
+   ],
+   "steps": [
+    "Pon la chía a remojar en un poco de agua, para que se ponga suave.",
+    "En la licuadora pon las 2 cucharadas de avena.",
+    "Agrega la manzana verde en trozos y la chía remojada.",
+    "Añade agua y licúalo bien.",
+    "Tómalo en la mañana."
+   ],
+   "note": "La chía siempre la remojo antes. Seca se pega en la garganta y no se siente igual."
+  },
+  {
+   "type": "h2",
+   "text": "¿Por qué estos tres?"
+  },
+  {
+   "type": "list",
+   "items": [
+    "La avena: tiene fibra soluble, la que se pone como gel con el agua. Es la que se conoce por apoyar el colesterol malo, y por eso en mi casa no falta.",
+    "La manzana verde: aporta su propia fibra y un sabor ácido que despierta, sin necesidad de azúcar.",
+    "La chía remojada: me deja satisfecho por más tiempo y no ando buscando pan a media mañana."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Lo que yo noto con este licuado es que la energía me dura más pareja. No tengo ese bajón de las once, ni el hambre loca antes del almuerzo. Me siento más ligero, y eso para un señor de mi edad vale mucho. Cada cuerpo es distinto, pero a mí me sienta bien."
+  },
+  {
+   "type": "offer"
+  },
+  {
+   "type": "tip",
+   "text": "No hace falta que dejes tu vaso de agua con limón si te gusta. Yo a veces lo tomo primero y después el licuado. Lo importante es que el desayuno traiga fibra de verdad."
+  },
+  {
+   "type": "p",
+   "text": "No soy médico: esto es lo que hago en mi cocina. Si tienes problemas del corazón o del colesterol, tu médico es quien te tiene que revisar. Si tomas medicamentos, consulta a tu médico."
+  },
+  {
+   "type": "teaser",
+   "article": "garlic-vinegar-tonic",
+   "hook": "¿Y el ajo con vinagre que tomaba mi madre? Esto es lo que yo hago con él"
+  }
+ ],
+ "next": [
+  "guia-pressure",
+  "garlic-vinegar-tonic",
+  "blood-sugar-tea"
+ ]
+}
