@@ -19,7 +19,21 @@
   d.trail = (d.trail || []).concat(code).slice(-8);
   d.n = (d.n || 0) + 1;
   save(d);
+  // GoatCounter: понятные пути страниц, источник (метка s) вместо реферера, события «клик по офферу» и «заказ»
+  var gcPath = code === 'h' ? '/' : '/' + code.replace(':', '/');
+  w.goatcounter = {
+    path: function () { return gcPath; },
+    referrer: function () { return !internal ? 'src:' + s : (document.referrer || ''); }
+  };
+  function event(name) {
+    try { if (w.goatcounter && w.goatcounter.count) w.goatcounter.count({ path: name, title: (d.first && d.first.s) || '', event: true }); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="receta/"], a[href*="/go/"], a[href^="../go/"]');
+    if (a) { var m = a.getAttribute('href').match(/[?&](?:p|f)=([^&]+)/); event('offer-click/' + (m ? m[1] : '') + '/from' + gcPath); }
+  }, true);
   w.RamonTrack = {
+    event: event,
     first: function () { return (d.first && d.first.s) || s || ''; },
     last: function () { return d.last || s || ''; },
     pages: function () { return d.n || 1; },
