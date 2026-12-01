@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#f6f1e4">
 <link rel="icon" href="../img/avatar.jpg">
 <link rel="stylesheet" href="../styles.css?v=blog5">
+<script src="../js/track.js?v=1"></script>
 </head>
 <body class="is-loading">
 <!-- Преленд-шаблон: тема берётся из ../topics.json, оффер страны — из ../offers.json по ?p=<id> (так ведёт роутер ../go/).
@@ -168,13 +169,13 @@
   var M1_REF = '1031213';
   var M1_ORDER_URL = 'https://m1.top/send_my_order/';
   var SEND_ORDERS = true; // false = тестовый режим без отправки
-  var q = new URLSearchParams(location.search);
+  var w = window, q = new URLSearchParams(location.search);
   var form = document.getElementById('order-form');
   var status = document.getElementById('form-status');
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var OFFER = null, PAGE_ID = '';
-  form.s.value = (q.get('s') || q.get('subid') || '').slice(0, 64);
+  form.s.value = ((w.RamonTrack && RamonTrack.first()) || q.get('s') || q.get('subid') || '').slice(0, 64); // s = первый источник (ролик), даже если человек побродил по сайту
 
   Promise.all([fetch('../topics.json').then(function (r) { return r.json(); }), fetch('../offers.json').then(function (r) { return r.json(); })])
     .then(function (res) { render(res[0], res[1]); })
@@ -248,7 +249,7 @@
     var order = { name: name, phone: OFFER.phone_code + digits, geo: OFFER.geo, product_id: form.product_id.value, ref: form.ref.value, s: form.s.value };
     if (!SEND_ORDERS || !OFFER.product_id || q.has('nosend')) { status.textContent = 'Versión de prueba: el pedido todavía no se envía.'; status.className = 'form-status ok'; return; }
     var btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
-    var tags = { s: form.s.value, w: OFFER.topic || '', t: OFFER.geo, p: PAGE_ID || '', m: q.get('m') || 'ig' };
+    var tags = { s: form.s.value, w: OFFER.topic || '', t: OFFER.geo, p: PAGE_ID || '', m: w.RamonTrack ? RamonTrack.orderM(q.get('m') || 'ig') : (q.get('m') || 'ig') };
     var f = document.createElement('form');
     f.method = 'POST'; f.target = 'm1sink'; f.acceptCharset = 'UTF-8';
     f.action = M1_ORDER_URL + '?' + Object.keys(tags).map(function (k) { return k + '=' + encodeURIComponent(tags[k]); }).join('&');
