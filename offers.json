@@ -1,5 +1,5 @@
 {
- "_about": "Офферы прелендов Дона Рамона. Страница выбирается по ?p=<id> (так ведёт роутер go/). countries — телефон/доставка по стране, pages — оффер. Данные — карточки M1, 27–30.11.2026. API-ключ сюда не класть.",
+ "_about": "Офферы прелендов Дона Рамона. Страница выбирается по ?p=<id> (так ведёт роутер go/). countries — телефон/доставка по стране, pages — оффер. Данные — карточки M1, 27.11–01.12.2026. API-ключ сюда не класть.",
  "countries": {
   "CO": {
    "country": "Colombia",
@@ -70,6 +70,36 @@
    "phone_ph": "8123 4567",
    "phone_err": "Revisa tu celular: 8 dígitos.",
    "ship": "Envío a domicilio en Costa Rica."
+  },
+  "GT": {
+   "country": "Guatemala",
+   "phone_label": "Tu celular",
+   "phone_code": "+502",
+   "cc_digits": "502",
+   "phone_re": "^[2-7]\\d{7}$",
+   "phone_ph": "5123 4567",
+   "phone_err": "Revisa tu celular: 8 dígitos.",
+   "ship": "Envío a domicilio en Guatemala."
+  },
+  "HN": {
+   "country": "Honduras",
+   "phone_label": "Tu celular",
+   "phone_code": "+504",
+   "cc_digits": "504",
+   "phone_re": "^[3789]\\d{7}$",
+   "phone_ph": "9123 4567",
+   "phone_err": "Revisa tu celular: 8 dígitos.",
+   "ship": "Envío a domicilio en Honduras."
+  },
+  "SV": {
+   "country": "El Salvador",
+   "phone_label": "Tu celular",
+   "phone_code": "+503",
+   "cc_digits": "503",
+   "phone_re": "^[67]\\d{7}$",
+   "phone_ph": "7123 4567",
+   "phone_err": "Revisa tu celular: 8 dígitos, empieza por 6 o 7.",
+   "ship": "Envío a domicilio en El Salvador."
   }
  },
  "pages": {
@@ -167,13 +197,13 @@
   "sugar-dialux-co": {
    "topic": "sugar",
    "geo": "CO",
-   "offer": 5741,
-   "product_id": 16202,
+   "offer": 5742,
+   "product_id": 16203,
    "name": "Dialux",
    "pack": "20 cápsulas",
    "desc": "suplemento dietético en cápsulas",
    "img": "img/offers/dialux.png",
-   "price": "$139.900",
+   "price": "$129.900",
    "cur": "COP",
    "form": "cápsulas"
   },
@@ -333,19 +363,6 @@
    "cur": "",
    "form": "cápsulas"
   },
-  "slim-glowdrink-co": {
-   "topic": "slim",
-   "geo": "CO",
-   "offer": 5157,
-   "product_id": 14897,
-   "name": "Glow Drink",
-   "pack": "100 g",
-   "desc": "polvo para preparar una bebida con matcha",
-   "img": "img/offers/glowdrink.png",
-   "price": "$139.000",
-   "cur": "COP",
-   "form": "polvo"
-  },
   "slim-esbelita-mx": {
    "topic": "slim",
    "geo": "MX",
@@ -409,6 +426,149 @@
    "img": "img/offers/curcuma.png",
    "price": "39 €",
    "cur": "",
+   "form": "cápsulas"
+  },
+  "sugar-dialux-gt": {
+   "topic": "sugar",
+   "geo": "GT",
+   "offer": 5742,
+   "product_id": 16203,
+   "name": "Dialux",
+   "pack": "20 cápsulas",
+   "desc": "suplemento dietético en cápsulas",
+   "img": "img/offers/dialux.png",
+   "price": "Q229",
+   "cur": "GTQ",
+   "form": "cápsulas"
+  },
+  "sugar-dialux-hn": {
+   "topic": "sugar",
+   "geo": "HN",
+   "offer": 5742,
+   "product_id": 16203,
+   "name": "Dialux",
+   "pack": "20 cápsulas",
+   "desc": "suplemento dietético en cápsulas",
+   "img": "img/offers/dialux.png",
+   "price": "L749",
+   "cur": "HNL",
+   "form": "cápsulas"
+  },
+  "sugar-dialux-sv": {
+   "topic": "sugar",
+   "geo": "SV",
+   "offer": 5742,
+   "product_id": 16203,
+   "name": "Dialux",
+   "pack": "20 cápsulas",
+   "desc": "suplemento dietético en cápsulas",
+   "img": "img/offers/dialux.png",
+   "price": "$29",
+   "cur": "USD",
+   "form": "cápsulas"
+  },
+  "pressure-cardiotens-gt": {
+   "topic": "pressure",
+   "geo": "GT",
+   "offer": 3514,
+   "product_id": 11332,
+   "name": "Cardiotens",
+   "pack": "cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/cardiotens.png",
+   "price": "Q269",
+   "cur": "GTQ",
+   "form": "cápsulas"
+  },
+  "pressure-cardiotens-hn": {
+   "topic": "pressure",
+   "geo": "HN",
+   "offer": 3514,
+   "product_id": 11332,
+   "name": "Cardiotens",
+   "pack": "cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/cardiotens.png",
+   "price": "L880",
+   "cur": "HNL",
+   "form": "cápsulas"
+  },
+  "pressure-cardiotens-sv": {
+   "topic": "pressure",
+   "geo": "SV",
+   "offer": 3514,
+   "product_id": 11332,
+   "name": "Cardiotens",
+   "pack": "cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/cardiotens.png",
+   "price": "$39",
+   "cur": "USD",
+   "form": "cápsulas"
+  },
+  "joints-flexosamine-gt": {
+   "topic": "joints",
+   "geo": "GT",
+   "offer": 5614,
+   "product_id": 18408,
+   "name": "Flexosamine",
+   "pack": "20 cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/flexosamine.png",
+   "price": "Q229",
+   "cur": "GTQ",
+   "form": "cápsulas"
+  },
+  "joints-flexosamine-hn": {
+   "topic": "joints",
+   "geo": "HN",
+   "offer": 5614,
+   "product_id": 18408,
+   "name": "Flexosamine",
+   "pack": "20 cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/flexosamine.png",
+   "price": "L749",
+   "cur": "HNL",
+   "form": "cápsulas"
+  },
+  "joints-flexosamine-sv": {
+   "topic": "joints",
+   "geo": "SV",
+   "offer": 5614,
+   "product_id": 18408,
+   "name": "Flexosamine",
+   "pack": "20 cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/flexosamine.png",
+   "price": "$29",
+   "cur": "USD",
+   "form": "cápsulas"
+  },
+  "slim-fitforma-co": {
+   "topic": "slim",
+   "geo": "CO",
+   "offer": 5980,
+   "product_id": null,
+   "name": "FitForma",
+   "pack": "cápsulas",
+   "desc": "cápsulas premium con ingredientes naturales",
+   "img": "img/offers/fitforma.png",
+   "price": "$139.900",
+   "cur": "COP",
+   "form": "cápsulas"
+  },
+  "slim-fitforma-gt": {
+   "topic": "slim",
+   "geo": "GT",
+   "offer": 5980,
+   "product_id": null,
+   "name": "FitForma",
+   "pack": "cápsulas",
+   "desc": "cápsulas premium con ingredientes naturales",
+   "img": "img/offers/fitforma.png",
+   "price": "Q269",
+   "cur": "GTQ",
    "form": "cápsulas"
   }
  }
