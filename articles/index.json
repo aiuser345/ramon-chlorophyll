@@ -21,7 +21,12 @@
     "batidora",
     "esponjosa"
    ],
-   "cover": "img/articles/apple-marshmallow.jpg"
+   "cover": "img/articles/apple-marshmallow.jpg",
+   "images": [
+    "img/articles/apple-marshmallow-1.jpg",
+    "img/articles/apple-marshmallow-2.jpg",
+    "img/articles/apple-marshmallow-3.jpg"
+   ]
   },
   {
    "slug": "aquafaba-mousse",
@@ -45,7 +50,12 @@
     "cacao",
     "maple"
    ],
-   "cover": "img/articles/aquafaba-mousse.jpg"
+   "cover": "img/articles/aquafaba-mousse.jpg",
+   "images": [
+    "img/articles/aquafaba-mousse-1.jpg",
+    "img/articles/aquafaba-mousse-2.jpg",
+    "img/articles/aquafaba-mousse-3.jpg"
+   ]
   },
   {
    "slug": "broccoli-chips",
@@ -69,7 +79,12 @@
     "bocaditos",
     "horno"
    ],
-   "cover": "img/articles/broccoli-chips.jpg"
+   "cover": "img/articles/broccoli-chips.jpg",
+   "images": [
+    "img/articles/broccoli-chips-1.jpg",
+    "img/articles/broccoli-chips-2.jpg",
+    "img/articles/broccoli-chips-3.jpg"
+   ]
   },
   {
    "slug": "diet-soda-dose",
@@ -93,7 +108,12 @@
     "fenilalanina",
     "dosis"
    ],
-   "cover": "img/articles/diet-soda-dose.jpg"
+   "cover": "img/articles/diet-soda-dose.jpg",
+   "images": [
+    "img/articles/diet-soda-dose-1.jpg",
+    "img/articles/diet-soda-dose-2.jpg",
+    "img/articles/diet-soda-dose-3.jpg"
+   ]
   },
   {
    "slug": "egg-water-hair",
@@ -117,7 +137,12 @@
     "raíces",
     "atomizador"
    ],
-   "cover": "img/articles/egg-water-hair.jpg"
+   "cover": "img/articles/egg-water-hair.jpg",
+   "images": [
+    "img/articles/egg-water-hair-1.jpg",
+    "img/articles/egg-water-hair-2.jpg",
+    "img/articles/egg-water-hair-3.jpg"
+   ]
   },
   {
    "slug": "kitchen-tests",
@@ -139,7 +164,12 @@
     "bolsita de té",
     "agua fría"
    ],
-   "cover": "img/articles/kitchen-tests.jpg"
+   "cover": "img/articles/kitchen-tests.jpg",
+   "images": [
+    "img/articles/kitchen-tests-1.jpg",
+    "img/articles/kitchen-tests-2.jpg",
+    "img/articles/kitchen-tests-3.jpg"
+   ]
   },
   {
    "slug": "make-your-bed",
@@ -163,7 +193,12 @@
     "hábitos",
     "ricos"
    ],
-   "cover": "img/articles/make-your-bed.jpg"
+   "cover": "img/articles/make-your-bed.jpg",
+   "images": [
+    "img/articles/make-your-bed-1.jpg",
+    "img/articles/make-your-bed-2.jpg",
+    "img/articles/make-your-bed-3.jpg"
+   ]
   },
   {
    "slug": "market-food-tricks",
@@ -185,7 +220,12 @@
     "agua fría",
     "mercado"
    ],
-   "cover": "img/articles/market-food-tricks.jpg"
+   "cover": "img/articles/market-food-tricks.jpg",
+   "images": [
+    "img/articles/market-food-tricks-1.jpg",
+    "img/articles/market-food-tricks-2.jpg",
+    "img/articles/market-food-tricks-3.jpg"
+   ]
   },
   {
    "slug": "market-veg-pick",
@@ -213,7 +253,12 @@
     "jengibre",
     "mercado"
    ],
-   "cover": "img/articles/market-veg-pick.jpg"
+   "cover": "img/articles/market-veg-pick.jpg",
+   "images": [
+    "img/articles/market-veg-pick-1.jpg",
+    "img/articles/market-veg-pick-2.jpg",
+    "img/articles/market-veg-pick-3.jpg"
+   ]
   },
   {
    "slug": "mattress-salt",
@@ -237,7 +282,12 @@
     "ácaros",
     "comezón"
    ],
-   "cover": "img/articles/mattress-salt.jpg"
+   "cover": "img/articles/mattress-salt.jpg",
+   "images": [
+    "img/articles/mattress-salt-1.jpg",
+    "img/articles/mattress-salt-2.jpg",
+    "img/articles/mattress-salt-3.jpg"
+   ]
   },
   {
    "slug": "oil-down-drain",
@@ -259,7 +309,12 @@
     "tubos",
     "mal olor"
    ],
-   "cover": "img/articles/oil-down-drain.jpg"
+   "cover": "img/articles/oil-down-drain.jpg",
+   "images": [
+    "img/articles/oil-down-drain-1.jpg",
+    "img/articles/oil-down-drain-2.jpg",
+    "img/articles/oil-down-drain-3.jpg"
+   ]
   },
   {
    "slug": "supplement-timing",
@@ -283,7 +338,12 @@
     "omega",
     "magnesio"
    ],
-   "cover": "img/articles/supplement-timing.jpg"
+   "cover": "img/articles/supplement-timing.jpg",
+   "images": [
+    "img/articles/supplement-timing-1.jpg",
+    "img/articles/supplement-timing-2.jpg",
+    "img/articles/supplement-timing-3.jpg"
+   ]
   },
   {
    "slug": "teeth-whitening-paste",
@@ -307,7 +367,12 @@
     "manchas",
     "amarillo"
    ],
-   "cover": "img/articles/teeth-whitening-paste.jpg"
+   "cover": "img/articles/teeth-whitening-paste.jpg",
+   "images": [
+    "img/articles/teeth-whitening-paste-1.jpg",
+    "img/articles/teeth-whitening-paste-2.jpg",
+    "img/articles/teeth-whitening-paste-3.jpg"
+   ]
   },
   {
    "slug": "alcohol-truth",
@@ -331,7 +396,12 @@
     "cerebro",
     "tóxica"
    ],
-   "cover": "img/articles/alcohol-truth.jpg"
+   "cover": "img/articles/alcohol-truth.jpg",
+   "images": [
+    "img/articles/alcohol-truth-1.jpg",
+    "img/articles/alcohol-truth-2.jpg",
+    "img/articles/alcohol-truth-3.jpg"
+   ]
   },
   {
    "slug": "backed-up-gut",
@@ -356,7 +426,12 @@
     "cúrcuma",
     "limón"
    ],
-   "cover": "img/articles/backed-up-gut.jpg"
+   "cover": "img/articles/backed-up-gut.jpg",
+   "images": [
+    "img/articles/backed-up-gut-1.jpg",
+    "img/articles/backed-up-gut-2.jpg",
+    "img/articles/backed-up-gut-3.jpg"
+   ]
   },
   {
    "slug": "breathing-478",
@@ -380,7 +455,12 @@
     "respira",
     "calma"
    ],
-   "cover": "img/articles/breathing-478.jpg"
+   "cover": "img/articles/breathing-478.jpg",
+   "images": [
+    "img/articles/breathing-478-1.jpg",
+    "img/articles/breathing-478-2.jpg",
+    "img/articles/breathing-478-3.jpg"
+   ]
   },
   {
    "slug": "clove-lime-tea",
@@ -404,7 +484,12 @@
     "panza",
     "té"
    ],
-   "cover": "img/articles/clove-lime-tea.jpg"
+   "cover": "img/articles/clove-lime-tea.jpg",
+   "images": [
+    "img/articles/clove-lime-tea-1.jpg",
+    "img/articles/clove-lime-tea-2.jpg",
+    "img/articles/clove-lime-tea-3.jpg"
+   ]
   },
   {
    "slug": "garlic-vinegar-tonic",
@@ -429,7 +514,12 @@
     "venas",
     "ayunas"
    ],
-   "cover": "img/articles/garlic-vinegar-tonic.jpg"
+   "cover": "img/articles/garlic-vinegar-tonic.jpg",
+   "images": [
+    "img/articles/garlic-vinegar-tonic-1.jpg",
+    "img/articles/garlic-vinegar-tonic-2.jpg",
+    "img/articles/garlic-vinegar-tonic-3.jpg"
+   ]
   },
   {
    "slug": "healer-detox-drink",
@@ -453,7 +543,12 @@
     "hinchazón",
     "desinflamar"
    ],
-   "cover": "img/articles/healer-detox-drink.jpg"
+   "cover": "img/articles/healer-detox-drink.jpg",
+   "images": [
+    "img/articles/healer-detox-drink-1.jpg",
+    "img/articles/healer-detox-drink-2.jpg",
+    "img/articles/healer-detox-drink-3.jpg"
+   ]
   },
   {
    "slug": "iodine-foot-grid",
@@ -477,7 +572,12 @@
     "dormir",
     "abuela"
    ],
-   "cover": "img/articles/iodine-foot-grid.jpg"
+   "cover": "img/articles/iodine-foot-grid.jpg",
+   "images": [
+    "img/articles/iodine-foot-grid-1.jpg",
+    "img/articles/iodine-foot-grid-2.jpg",
+    "img/articles/iodine-foot-grid-3.jpg"
+   ]
   },
   {
    "slug": "kiwi-skin",
@@ -501,7 +601,12 @@
     "dormir",
     "digestión"
    ],
-   "cover": "img/articles/kiwi-skin.jpg"
+   "cover": "img/articles/kiwi-skin.jpg",
+   "images": [
+    "img/articles/kiwi-skin-1.jpg",
+    "img/articles/kiwi-skin-2.jpg",
+    "img/articles/kiwi-skin-3.jpg"
+   ]
   },
   {
    "slug": "leg-bounce",
@@ -525,7 +630,12 @@
     "arterias",
     "nervios"
    ],
-   "cover": "img/articles/leg-bounce.jpg"
+   "cover": "img/articles/leg-bounce.jpg",
+   "images": [
+    "img/articles/leg-bounce-1.jpg",
+    "img/articles/leg-bounce-2.jpg",
+    "img/articles/leg-bounce-3.jpg"
+   ]
   },
   {
    "slug": "liver-fruits",
@@ -551,7 +661,12 @@
     "granada",
     "aguacate"
    ],
-   "cover": "img/articles/liver-fruits.jpg"
+   "cover": "img/articles/liver-fruits.jpg",
+   "images": [
+    "img/articles/liver-fruits-1.jpg",
+    "img/articles/liver-fruits-2.jpg",
+    "img/articles/liver-fruits-3.jpg"
+   ]
   },
   {
    "slug": "magnesium-seed-powder",
@@ -575,7 +690,12 @@
     "cacao crudo",
     "polvo"
    ],
-   "cover": "img/articles/magnesium-seed-powder.jpg"
+   "cover": "img/articles/magnesium-seed-powder.jpg",
+   "images": [
+    "img/articles/magnesium-seed-powder-1.jpg",
+    "img/articles/magnesium-seed-powder-2.jpg",
+    "img/articles/magnesium-seed-powder-3.jpg"
+   ]
   },
   {
    "slug": "magnesium-yes-no",
@@ -599,7 +719,12 @@
     "sueño",
     "huesos"
    ],
-   "cover": "img/articles/magnesium-yes-no.jpg"
+   "cover": "img/articles/magnesium-yes-no.jpg",
+   "images": [
+    "img/articles/magnesium-yes-no-1.jpg",
+    "img/articles/magnesium-yes-no-2.jpg",
+    "img/articles/magnesium-yes-no-3.jpg"
+   ]
   },
   {
    "slug": "onion-phlegm",
@@ -623,7 +748,12 @@
     "garganta",
     "miel"
    ],
-   "cover": "img/articles/onion-phlegm.jpg"
+   "cover": "img/articles/onion-phlegm.jpg",
+   "images": [
+    "img/articles/onion-phlegm-1.jpg",
+    "img/articles/onion-phlegm-2.jpg",
+    "img/articles/onion-phlegm-3.jpg"
+   ]
   },
   {
    "slug": "pomegranate-peel",
@@ -647,7 +777,12 @@
     "mitocondrias",
     "té"
    ],
-   "cover": "img/articles/pomegranate-peel.jpg"
+   "cover": "img/articles/pomegranate-peel.jpg",
+   "images": [
+    "img/articles/pomegranate-peel-1.jpg",
+    "img/articles/pomegranate-peel-2.jpg",
+    "img/articles/pomegranate-peel-3.jpg"
+   ]
   },
   {
    "slug": "protein-brownie",
@@ -671,7 +806,12 @@
     "miel",
     "proteína"
    ],
-   "cover": "img/articles/protein-brownie.jpg"
+   "cover": "img/articles/protein-brownie.jpg",
+   "images": [
+    "img/articles/protein-brownie-1.jpg",
+    "img/articles/protein-brownie-2.jpg",
+    "img/articles/protein-brownie-3.jpg"
+   ]
   },
   {
    "slug": "sleep-socks",
@@ -695,7 +835,12 @@
     "lana",
     "sueño"
    ],
-   "cover": "img/articles/sleep-socks.jpg"
+   "cover": "img/articles/sleep-socks.jpg",
+   "images": [
+    "img/articles/sleep-socks-1.jpg",
+    "img/articles/sleep-socks-2.jpg",
+    "img/articles/sleep-socks-3.jpg"
+   ]
   },
   {
    "slug": "soda-gargle",
@@ -719,7 +864,12 @@
     "olor",
     "limón"
    ],
-   "cover": "img/articles/soda-gargle.jpg"
+   "cover": "img/articles/soda-gargle.jpg",
+   "images": [
+    "img/articles/soda-gargle-1.jpg",
+    "img/articles/soda-gargle-2.jpg",
+    "img/articles/soda-gargle-3.jpg"
+   ]
   },
   {
    "slug": "sugar-damage",
@@ -743,7 +893,12 @@
     "cayena",
     "ayunas"
    ],
-   "cover": "img/articles/sugar-damage.jpg"
+   "cover": "img/articles/sugar-damage.jpg",
+   "images": [
+    "img/articles/sugar-damage-1.jpg",
+    "img/articles/sugar-damage-2.jpg",
+    "img/articles/sugar-damage-3.jpg"
+   ]
   },
   {
    "slug": "turmeric-lung-drink",
@@ -767,7 +922,12 @@
     "limón",
     "miel"
    ],
-   "cover": "img/articles/turmeric-lung-drink.jpg"
+   "cover": "img/articles/turmeric-lung-drink.jpg",
+   "images": [
+    "img/articles/turmeric-lung-drink-1.jpg",
+    "img/articles/turmeric-lung-drink-2.jpg",
+    "img/articles/turmeric-lung-drink-3.jpg"
+   ]
   },
   {
    "slug": "guia-gut",
@@ -787,7 +947,12 @@
     "intestino",
     "hinchazón"
    ],
-   "cover": "img/topics/gut.jpg"
+   "cover": "img/topics/gut.jpg",
+   "images": [
+    "img/articles/backed-up-gut-2.jpg",
+    "img/articles/clove-lime-tea-2.jpg",
+    "img/articles/garlic-vinegar-tonic-2.jpg"
+   ]
   },
   {
    "slug": "guia-joints",
@@ -807,7 +972,12 @@
     "cúrcuma",
     "caminar"
    ],
-   "cover": "img/topics/joints.jpg"
+   "cover": "img/topics/joints.jpg",
+   "images": [
+    "img/articles/leg-bounce-2.jpg",
+    "img/articles/turmeric-lung-drink-2.jpg",
+    "img/articles/healer-detox-drink-2.jpg"
+   ]
   },
   {
    "slug": "guia-pressure",
@@ -827,7 +997,12 @@
     "magnesio",
     "calma"
    ],
-   "cover": "img/topics/pressure.jpg"
+   "cover": "img/topics/pressure.jpg",
+   "images": [
+    "img/articles/breathing-478-2.jpg",
+    "img/articles/magnesium-seed-powder-2.jpg",
+    "img/articles/sleep-socks-2.jpg"
+   ]
   },
   {
    "slug": "guia-slim",
@@ -847,7 +1022,12 @@
     "brócoli",
     "chía"
    ],
-   "cover": "img/topics/slim.jpg"
+   "cover": "img/topics/slim.jpg",
+   "images": [
+    "img/articles/healer-detox-drink-2.jpg",
+    "img/articles/broccoli-chips-2.jpg",
+    "img/articles/protein-brownie-2.jpg"
+   ]
   },
   {
    "slug": "guia-sugar",
@@ -866,7 +1046,12 @@
     "refresco",
     "postre"
    ],
-   "cover": "img/topics/sugar.jpg"
+   "cover": "img/topics/sugar.jpg",
+   "images": [
+    "img/articles/sugar-damage-2.jpg",
+    "img/articles/protein-brownie-2.jpg",
+    "img/articles/aquafaba-mousse-2.jpg"
+   ]
   }
  ]
 }

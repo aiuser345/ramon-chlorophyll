@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f6f1e4">
 <link rel="icon" href="../img/avatar.jpg">
-<link rel="stylesheet" href="../styles.css?v=blog4">
+<link rel="stylesheet" href="../styles.css?v=blog5">
 </head>
 <body class="is-loading art-page">
 <!-- Статья блога: ../articles/<slug>.json (схема — articles/SCHEMA.md). Оффер по теме и стране — ../go/routes.json + ../offers.json.
@@ -75,7 +75,10 @@
 
   // оффер страны читателя по теме статьи (с запасными темами, как роутер)
   var cc = await G.detectGeo();
-  var hit = A.topic ? G.pickPage(R, A.topic, cc) : null;
+  // владелец 02.12: оффер в каждой статье. Бытовые статьи и «горло» ведут на ближайшую продающую тему.
+  var SELL = ['gut', 'sugar', 'pressure', 'joints', 'slim'];
+  var offerTopic = SELL.indexOf(A.topic) >= 0 ? A.topic : (A.offer_topic || 'gut');
+  var hit = G.pickPage(R, offerTopic, cc) || G.pickPage(R, 'gut', cc) || G.pickPage(R, 'slim', cc);
   var page = hit ? O.pages[hit.page] : null;
   var preUrl = page ? '../receta/?p=' + hit.page + '&s=' + encodeURIComponent(sub || ('blog-' + A.slug)) + '&f=' + hit.funnel + '&m=' + encodeURIComponent('blog-' + A.slug) : null;
   var tTopic = hit ? T.topics[hit.funnel] : null;
@@ -93,7 +96,7 @@
   };
 
   // тело статьи
-  var html = (A.blocks || []).map(function (b) {
+  function render(b) {
     switch (b.type) {
       case 'p': return '<p>' + esc(b.text) + '</p>';
       case 'h2': return '<h2>' + esc(b.text) + '</h2>';
@@ -107,18 +110,40 @@
       case 'offer': return offerCard('inline');
       default: return '';
     }
-  }).join('');
-  $('art-body').innerHTML = html;
+  }
+  var parts = (A.blocks || []).map(function (b) { return b; });
+  var hasOffer = parts.some(function (b) { return b.type === 'offer'; });
+  var imgs = (me.images || []).slice();
+  var out = [], n = parts.length, mid = Math.max(2, Math.round(n * 0.45));
+  parts.forEach(function (b, i) {
+    out.push(render(b));
+    if ((i === 1 || i === Math.round(n * 0.6)) && imgs.length) out.push('<figure class="art-fig"><img src="../' + esc(imgs.shift()) + '" alt="Don Ramón" loading="lazy" width="600" height="1066"></figure>');
+    if (!hasOffer && i === mid) out.push(offerCard('inline'));
+  });
+  if (n >= 7) out.push(offerCard('inline end'));
+  if (imgs.length) out.splice(Math.min(out.length - 1, 5), 0, '<figure class="art-fig"><img src="../' + esc(imgs.shift()) + '" alt="Don Ramón" loading="lazy" width="600" height="1066"></figure>');
+  $('art-body').innerHTML = out.join('');
+  // видео вместо обложки (тест владельца): касание — играет/пауза, без перемотки и полноэкранного режима
+  if (A.video) {
+    var fig = document.querySelector('.art-cover');
+    fig.classList.add('art-video');
+    fig.innerHTML = '<video src="../' + esc(A.video) + '" poster="' + $('art-cover').src + '" playsinline webkit-playsinline preload="metadata" disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback" x-webkit-airplay="deny"></video><span class="play" aria-hidden="true"></span>';
+    var v = fig.querySelector('video');
+    fig.addEventListener('click', function () { if (v.paused) { v.play(); fig.classList.add('playing'); } else { v.pause(); fig.classList.remove('playing'); } });
+    v.addEventListener('ended', function () { fig.classList.remove('playing'); v.currentTime = 0; });
+    v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  }
 
   // сбоку на ПК: оффер + две статьи; у бытовых статей — мостики к темам
   var side = offerCard('side');
-  var sideList = (A.next || []).slice(0, 2);
-  if (!A.topic) sideList = ['guia-gut', 'guia-slim'].filter(function (s2) { return byslug[s2]; });
+  var guia = 'guia-' + (hit ? hit.funnel : offerTopic);
+  var sideList = [guia].concat(A.next || []).filter(function (s2, i, arr) { return s2 !== A.slug && byslug[s2] && arr.indexOf(s2) === i; }).slice(0, 2);
   side += sideList.map(function (s2) { return teaserCard(s2); }).join('');
   $('art-side').innerHTML = side;
 
   // «Sigue leyendo»
-  var nxt = (A.next || []).concat((IDX.articles || []).filter(function (a) { return a.topic === A.topic && a.slug !== A.slug; }).map(function (a) { return a.slug; }));
+  var hot = (IDX.articles || []).filter(function (a) { return a.fit === 'high' && a.topic === offerTopic; }).map(function (a) { return a.slug; });
+  var nxt = [guia].concat(hot, A.next || []).concat((IDX.articles || []).filter(function (a) { return a.topic === A.topic && a.slug !== A.slug; }).map(function (a) { return a.slug; }));
   nxt = nxt.filter(function (v, i) { return v !== A.slug && nxt.indexOf(v) === i && byslug[v]; }).slice(0, 4);
   $('sigue-grid').innerHTML = nxt.map(function (s2) { var t = byslug[s2]; return '<a class="art-card" href="' + link(s2) + '"><img src="../' + esc(t.cover) + '" alt="" loading="lazy" width="600" height="1066"><span><strong>' + esc(t.title) + '</strong><em>' + esc(t.dek) + '</em></span></a>'; }).join('');
 
