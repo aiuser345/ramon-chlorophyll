@@ -1,130 +1,311 @@
 {
-  "_about": "Тексты прелендов по темам (воронкам). Голос Дона Рамона, мужской род. Без «cura/remedio/medicamento», без обещаний результата, лекарства не отменять. {name} и {desc} подставляются из оффера.",
-  "use": {
-    "cápsulas": ["Fácil de tomar", "Las cápsulas se toman con agua, como dice la etiqueta. Ni más ni menos."],
-    "polvo": ["Se prepara en un vaso", "El polvo se mezcla con agua, como dice la etiqueta. Ni más ni menos."],
-    "crema": ["Un masaje suave", "La crema se aplica con un masaje suave, como dice la etiqueta."]
+ "_about": "Тексты прелендов по темам (воронкам). Голос Дона Рамона, мужской род. Без «cura/remedio/medicamento», без обещаний результата, лекарства не отменять. {name} и {desc} подставляются из оффера.",
+ "use": {
+  "cápsulas": [
+   "Fácil de tomar",
+   "Las cápsulas se toman con agua, como dice la etiqueta. Ni más ni menos."
+  ],
+  "polvo": [
+   "Se prepara en un vaso",
+   "El polvo se mezcla con agua, como dice la etiqueta. Ni más ni menos."
+  ],
+  "crema": [
+   "Un masaje suave",
+   "La crema se aplica con un masaje suave, como dice la etiqueta."
+  ]
+ },
+ "topics": {
+  "gut": {
+   "card": [
+    "Digestión",
+    "Cuando la barriga se siente pesada."
+   ],
+   "title": "La barriga pide lo verde — Don Ramón",
+   "img": "img/topics/gut.jpg",
+   "img_alt": "Don Ramón con un vaso de agua verde en su cocina",
+   "h1": "La barriga pide <em>lo&nbsp;verde.</em>",
+   "lead": "Cuando paso días sin verduras, lo noto enseguida: la barriga pesada, todo va lento. Lo verde trae fibra, y la fibra ayuda a la digestión. Te cuento mis recetas de casa y, si quieres algo más sencillo, lo que yo tomo.",
+   "why_title": "¿Por qué la barriga se pone pesada?",
+   "why_img": "img/greens-table.jpg",
+   "why": [
+    [
+     "Comemos con prisa",
+     "Desayuno rápido, comida en la calle. Lo verde es lo primero que se queda fuera del plato."
+    ],
+    [
+     "Nos falta fibra",
+     "La fibra está en las verduras, la fruta y las semillas. Sin ella, la digestión se vuelve lenta."
+    ],
+    [
+     "Nos acordamos tarde",
+     "Uno piensa «mañana como ensalada». Y mañana pasa igual. A mí me pasaba todos los días."
+    ]
+   ],
+   "recipes": [
+    [
+     "Agua tibia de la mañana",
+     "El jugo de un limón, una cucharadita de chía, una de cúrcuma y una pizca de pimienta negra. Diez minutos al fuego, se cuela y se toma tibio."
+    ],
+    [
+     "Té de clavo y limón",
+     "Clavo entero, limón en rodajas, canela, jengibre fresco y una pizca de cúrcuma. Diez minutos a fuego lento. Lo tomo cuando siento la panza pesada."
+    ],
+    [
+     "El frasco de ajo",
+     "Ajo, vinagre de manzana, medio limón y miel en agua tibia, como lo hacían en mi familia. Si tomas anticoagulantes, pregunta antes a tu médico."
+    ],
+    [
+     "Algo verde en cada plato",
+     "Espinaca, nopal, perejil, cilantro. Aunque sea un puñito. Es la costumbre más sencilla y la que más se nos olvida."
+    ]
+   ],
+   "bridge_title": "Cuando no me da tiempo de cocinar",
+   "bridge": "Hay días en que no hay tiempo para hervir nada. Para esos días tomo <strong>{name}</strong>: {desc}, como apoyo a la digestión.",
+   "step2": [
+    "Junto con lo verde",
+    "No reemplaza la comida. Las verduras siguen en el plato."
+   ],
+   "check": [
+    "Me siento pesado después de comer",
+    "La barriga se hincha por la tarde",
+    "Voy al baño menos de lo normal",
+    "Como pocas verduras durante la semana",
+    "Me cae mal la comida grasosa"
+   ]
   },
-  "topics": {
-    "gut": {
-      "card": ["Digestión", "Cuando la barriga se siente pesada."],
-      "title": "La barriga pide lo verde — Don Ramón",
-      "img": "img/topics/gut.jpg",
-      "img_alt": "Don Ramón con un vaso de agua verde en su cocina",
-      "h1": "La barriga pide <em>lo&nbsp;verde.</em>",
-      "lead": "Cuando paso días sin verduras, lo noto enseguida: la barriga pesada, todo va lento. Lo verde trae fibra, y la fibra ayuda a la digestión. Te cuento mis recetas de casa y, si quieres algo más sencillo, lo que yo tomo.",
-      "why_title": "¿Por qué la barriga se pone pesada?",
-      "why_img": "img/greens-table.jpg",
-      "why": [
-        ["Comemos con prisa", "Desayuno rápido, comida en la calle. Lo verde es lo primero que se queda fuera del plato."],
-        ["Nos falta fibra", "La fibra está en las verduras, la fruta y las semillas. Sin ella, la digestión se vuelve lenta."],
-        ["Nos acordamos tarde", "Uno piensa «mañana como ensalada». Y mañana pasa igual. A mí me pasaba todos los días."]
-      ],
-      "recipes": [
-        ["Agua tibia de la mañana", "El jugo de un limón, una cucharadita de chía, una de cúrcuma y una pizca de pimienta negra. Diez minutos al fuego, se cuela y se toma tibio."],
-        ["Té de clavo y limón", "Clavo entero, limón en rodajas, canela, jengibre fresco y una pizca de cúrcuma. Diez minutos a fuego lento. Lo tomo cuando siento la panza pesada."],
-        ["El frasco de ajo", "Ajo, vinagre de manzana, medio limón y miel en agua tibia, como lo hacían en mi familia. Si tomas anticoagulantes, pregunta antes a tu médico."],
-        ["Algo verde en cada plato", "Espinaca, nopal, perejil, cilantro. Aunque sea un puñito. Es la costumbre más sencilla y la que más se nos olvida."]
-      ],
-      "bridge_title": "Cuando no me da tiempo de cocinar",
-      "bridge": "Hay días en que no hay tiempo para hervir nada. Para esos días tomo <strong>{name}</strong>: {desc}, como apoyo a la digestión.",
-      "step2": ["Junto con lo verde", "No reemplaza la comida. Las verduras siguen en el plato."]
-    },
-    "sugar": {
-      "card": ["Azúcar", "El dulce que se esconde en la cocina."],
-      "title": "El azúcar se esconde — Don Ramón",
-      "img": "img/topics/sugar.jpg",
-      "img_alt": "Don Ramón en su cocina",
-      "h1": "El azúcar <em>se&nbsp;esconde.</em>",
-      "lead": "En mis videos te enseño dónde: en el refresco, en el pan blanco, en el jugo de caja. Yo no dejé el dulce de un día para otro. Fui cambiando cosas pequeñas en mi cocina. Aquí te cuento cuáles, y qué tomo además.",
-      "why_title": "¿Por qué se nos antoja tanto el dulce?",
-      "why_img": "img/greens-table.jpg",
-      "why": [
-        ["Comemos a deshoras", "Saltamos el desayuno y a media tarde el cuerpo pide algo dulce."],
-        ["Azúcar escondido", "Salsas, panes, jugos y refrescos traen más azúcar del que parece en la etiqueta."],
-        ["Nos movemos poco", "Después de comer nos quedamos sentados. Una caminata corta cambia la tarde."]
-      ],
-      "recipes": [
-        ["Agua en lugar de refresco", "Agua natural con rodajas de limón o pepino. Si extraño el refresco, la sirvo bien fría."],
-        ["Postres caseros", "Mi brownie de proteína y la mousse de aquafaba: dulces de casa, sin azúcar añadido."],
-        ["Primero la verdura", "Empiezo el plato por lo verde y dejo el pan y el arroz para el final."],
-        ["Caminar después de comer", "Diez minutos, sin prisa. Con eso la tarde se siente distinta."]
-      ],
-      "bridge_title": "Además de cuidar el plato",
-      "bridge": "La cocina es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento de mi alimentación.",
-      "step2": ["No reemplaza tu tratamiento", "Si tomas medicamentos para el azúcar, no los dejes. Sigue lo que te indica tu médico."]
-    },
-    "pressure": {
-      "card": ["Presión y calma", "Respirar, dormir y menos sal."],
-      "title": "Respira despacio — Don Ramón",
-      "img": "img/topics/pressure.jpg",
-      "img_alt": "Don Ramón sentado, tranquilo",
-      "h1": "Respira, <em>despacio.</em>",
-      "lead": "Cuando me siento tenso, hago la respiración 4-7-8 que te enseñé: inhalo en 4, aguanto 7, suelto en 8. Cuido la sal, el sueño y lo que como. Aquí te dejo lo que hago en casa, y lo que tomo además.",
-      "why_title": "¿Qué nos pone tensos?",
-      "why_img": "img/greens-table.jpg",
-      "why": [
-        ["Mucha sal sin darnos cuenta", "Embutidos, sopas de sobre y botanas traen más sal de la que pensamos."],
-        ["Dormimos mal", "Con poco sueño, uno amanece cansado y de mal humor."],
-        ["Vivimos con prisa", "Sin pausas, la tensión se va juntando durante el día."]
-      ],
-      "recipes": [
-        ["Respiración 4-7-8", "Inhala en 4, aguanta 7, suelta en 8. Cuatro veces, sentado y tranquilo."],
-        ["Polvo de semillas", "Almendras, semillas de calabaza y cacao, molidos. Una cucharada en el licuado de la mañana."],
-        ["Pies calientitos", "Unos calcetines para dormir. A mí me ayudan a descansar mejor."],
-        ["Menos sal en la mesa", "Sazono con limón, ajo y hierbas. El salero se queda en la alacena."]
-      ],
-      "bridge_title": "Además de la calma",
-      "bridge": "Respirar y comer mejor es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento para cuidarme cada día.",
-      "step2": ["No reemplaza tu tratamiento", "Si tomas medicamentos para la presión, no los dejes. Sigue lo que te indica tu médico."]
-    },
-    "joints": {
-      "card": ["Articulaciones", "Rodillas que se mueven todos los días."],
-      "title": "Rodillas que se mueven — Don Ramón",
-      "img": "img/topics/joints.jpg",
-      "img_alt": "Don Ramón sentado en su sillón",
-      "h1": "Rodillas que <em>se&nbsp;mueven.</em>",
-      "lead": "Lo que más me ayudó fue moverme un poco cada día: el rebote suave de piernas que viste en mi video, caminar, no quedarme sentado horas. Aquí te cuento mi rutina y lo que uso además.",
-      "why_title": "¿Por qué crujen las rodillas?",
-      "why_img": "img/greens-table.jpg",
-      "why": [
-        ["Pasamos horas sentados", "Trabajo, tele, celular. Las piernas casi no se mueven en todo el día."],
-        ["Poco movimiento suave", "No hace falta correr. Hace falta moverse un poco, pero todos los días."],
-        ["Los años se notan", "Con la edad, las articulaciones piden más cuidado y más calor."]
-      ],
-      "recipes": [
-        ["Rebote de piernas", "Sentado, sube y baja los talones despacio, dos o tres minutos. Lo hago viendo la tele."],
-        ["Bebida dorada", "Cúrcuma, jengibre y una pizca de pimienta negra en agua tibia, por la mañana."],
-        ["Caminar después de comer", "Diez minutos alrededor de la casa o la cuadra, sin prisa."],
-        ["Calor en la noche", "Una compresa tibia en la rodilla antes de dormir."]
-      ],
-      "bridge_title": "Además de moverme",
-      "bridge": "Moverme es lo primero. Además, uso <strong>{name}</strong>: {desc}, como apoyo para moverme con más comodidad.",
-      "step2": ["Junto con el movimiento", "No reemplaza la rutina. El rebote de piernas sigue cada día."]
-    },
-    "slim": {
-      "card": ["Sentirse ligero", "Recetas para desinflamarse en casa."],
-      "title": "Más ligero desde la cocina — Don Ramón",
-      "img": "img/topics/slim.jpg",
-      "img_alt": "Don Ramón cocinando su bebida de la mañana",
-      "h1": "Más ligero <em>desde la&nbsp;cocina.</em>",
-      "lead": "Mi bebida de la mañana lleva limón, chía, cúrcuma y pimienta negra. Diez minutos al fuego y listo. Con eso, comer más verde y moverme, me siento más ligero. Aquí te dejo mis recetas y lo que tomo además.",
-      "why_title": "¿Por qué nos sentimos hinchados?",
-      "why_img": "img/greens-table.jpg",
-      "why": [
-        ["Comida de paquete", "Lo que viene en bolsa o en caja suele traer sal, azúcar y harina."],
-        ["Poca agua", "Pasamos el día con café y refresco, y el agua se nos olvida."],
-        ["Cenamos tarde", "Cena pesada y a dormir: al otro día uno amanece lento."]
-      ],
-      "recipes": [
-        ["Bebida de la mañana", "El jugo de un limón, chía, cúrcuma y una pizca de pimienta negra. Diez minutos al fuego, se cuela y se toma tibia."],
-        ["Chips de brócoli", "Brócoli al horno con un poco de aceite y sal. Crujiente, sin freír."],
-        ["Postre de casa", "Mi brownie de proteína: dulce, pero sin azúcar añadido."],
-        ["Cenar temprano", "Algo ligero antes de las ocho. Al otro día se nota."]
-      ],
-      "bridge_title": "Cuando quiero algo más sencillo",
-      "bridge": "La cocina es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento de una alimentación ligera.",
-      "step2": ["Junto con la cocina", "No reemplaza la comida casera ni el movimiento."]
-    }
+  "sugar": {
+   "card": [
+    "Azúcar",
+    "El dulce que se esconde en la cocina."
+   ],
+   "title": "El azúcar se esconde — Don Ramón",
+   "img": "img/topics/sugar.jpg",
+   "img_alt": "Don Ramón en su cocina",
+   "h1": "El azúcar <em>se&nbsp;esconde.</em>",
+   "lead": "En mis videos te enseño dónde: en el refresco, en el pan blanco, en el jugo de caja. Yo no dejé el dulce de un día para otro. Fui cambiando cosas pequeñas en mi cocina. Aquí te cuento cuáles, y qué tomo además.",
+   "why_title": "¿Por qué se nos antoja tanto el dulce?",
+   "why_img": "img/greens-table.jpg",
+   "why": [
+    [
+     "Comemos a deshoras",
+     "Saltamos el desayuno y a media tarde el cuerpo pide algo dulce."
+    ],
+    [
+     "Azúcar escondido",
+     "Salsas, panes, jugos y refrescos traen más azúcar del que parece en la etiqueta."
+    ],
+    [
+     "Nos movemos poco",
+     "Después de comer nos quedamos sentados. Una caminata corta cambia la tarde."
+    ]
+   ],
+   "recipes": [
+    [
+     "Agua en lugar de refresco",
+     "Agua natural con rodajas de limón o pepino. Si extraño el refresco, la sirvo bien fría."
+    ],
+    [
+     "Postres caseros",
+     "Mi brownie de proteína y la mousse de aquafaba: dulces de casa, sin azúcar añadido."
+    ],
+    [
+     "Primero la verdura",
+     "Empiezo el plato por lo verde y dejo el pan y el arroz para el final."
+    ],
+    [
+     "Caminar después de comer",
+     "Diez minutos, sin prisa. Con eso la tarde se siente distinta."
+    ]
+   ],
+   "bridge_title": "Además de cuidar el plato",
+   "bridge": "La cocina es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento de mi alimentación.",
+   "step2": [
+    "No reemplaza tu tratamiento",
+    "Si tomas medicamentos para el azúcar, no los dejes. Sigue lo que te indica tu médico."
+   ],
+   "check": [
+    "Me dan antojos de dulce a media tarde",
+    "Tomo refresco o jugo de caja casi todos los días",
+    "Me da sueño después de comer",
+    "Tengo sed más seguido que antes",
+    "En mi familia hay diabetes"
+   ]
+  },
+  "pressure": {
+   "card": [
+    "Presión y calma",
+    "Respirar, dormir y menos sal."
+   ],
+   "title": "Respira despacio — Don Ramón",
+   "img": "img/topics/pressure.jpg",
+   "img_alt": "Don Ramón sentado, tranquilo",
+   "h1": "Respira, <em>despacio.</em>",
+   "lead": "Cuando me siento tenso, hago la respiración 4-7-8 que te enseñé: inhalo en 4, aguanto 7, suelto en 8. Cuido la sal, el sueño y lo que como. Aquí te dejo lo que hago en casa, y lo que tomo además.",
+   "why_title": "¿Qué nos pone tensos?",
+   "why_img": "img/greens-table.jpg",
+   "why": [
+    [
+     "Mucha sal sin darnos cuenta",
+     "Embutidos, sopas de sobre y botanas traen más sal de la que pensamos."
+    ],
+    [
+     "Dormimos mal",
+     "Con poco sueño, uno amanece cansado y de mal humor."
+    ],
+    [
+     "Vivimos con prisa",
+     "Sin pausas, la tensión se va juntando durante el día."
+    ]
+   ],
+   "recipes": [
+    [
+     "Respiración 4-7-8",
+     "Inhala en 4, aguanta 7, suelta en 8. Cuatro veces, sentado y tranquilo."
+    ],
+    [
+     "Polvo de semillas",
+     "Almendras, semillas de calabaza y cacao, molidos. Una cucharada en el licuado de la mañana."
+    ],
+    [
+     "Pies calientitos",
+     "Unos calcetines para dormir. A mí me ayudan a descansar mejor."
+    ],
+    [
+     "Menos sal en la mesa",
+     "Sazono con limón, ajo y hierbas. El salero se queda en la alacena."
+    ]
+   ],
+   "bridge_title": "Además de la calma",
+   "bridge": "Respirar y comer mejor es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento para cuidarme cada día.",
+   "step2": [
+    "No reemplaza tu tratamiento",
+    "Si tomas medicamentos para la presión, no los dejes. Sigue lo que te indica tu médico."
+   ],
+   "check": [
+    "Me despierto cansado",
+    "Me duele la cabeza por la tarde",
+    "Como embutidos o sopas de sobre seguido",
+    "Me cuesta relajarme por la noche",
+    "Ya me han dicho que cuide la presión"
+   ]
+  },
+  "joints": {
+   "card": [
+    "Articulaciones",
+    "Rodillas que se mueven todos los días."
+   ],
+   "title": "Rodillas que se mueven — Don Ramón",
+   "img": "img/topics/joints.jpg",
+   "img_alt": "Don Ramón sentado en su sillón",
+   "h1": "Rodillas que <em>se&nbsp;mueven.</em>",
+   "lead": "Lo que más me ayudó fue moverme un poco cada día: el rebote suave de piernas que viste en mi video, caminar, no quedarme sentado horas. Aquí te cuento mi rutina y lo que uso además.",
+   "why_title": "¿Por qué crujen las rodillas?",
+   "why_img": "img/greens-table.jpg",
+   "why": [
+    [
+     "Pasamos horas sentados",
+     "Trabajo, tele, celular. Las piernas casi no se mueven en todo el día."
+    ],
+    [
+     "Poco movimiento suave",
+     "No hace falta correr. Hace falta moverse un poco, pero todos los días."
+    ],
+    [
+     "Los años se notan",
+     "Con la edad, las articulaciones piden más cuidado y más calor."
+    ]
+   ],
+   "recipes": [
+    [
+     "Rebote de piernas",
+     "Sentado, sube y baja los talones despacio, dos o tres minutos. Lo hago viendo la tele."
+    ],
+    [
+     "Bebida dorada",
+     "Cúrcuma, jengibre y una pizca de pimienta negra en agua tibia, por la mañana."
+    ],
+    [
+     "Caminar después de comer",
+     "Diez minutos alrededor de la casa o la cuadra, sin prisa."
+    ],
+    [
+     "Calor en la noche",
+     "Una compresa tibia en la rodilla antes de dormir."
+    ]
+   ],
+   "bridge_title": "Además de moverme",
+   "bridge": "Moverme es lo primero. Además, uso <strong>{name}</strong>: {desc}, como apoyo para moverme con más comodidad.",
+   "step2": [
+    "Junto con el movimiento",
+    "No reemplaza la rutina. El rebote de piernas sigue cada día."
+   ],
+   "check": [
+    "Me cruje la rodilla al subir escaleras",
+    "Por la mañana me cuesta arrancar",
+    "Paso muchas horas sentado",
+    "Me molestan las rodillas cuando cambia el clima",
+    "Ya no camino como antes"
+   ]
+  },
+  "slim": {
+   "card": [
+    "Sentirse ligero",
+    "Recetas para desinflamarse en casa."
+   ],
+   "title": "Más ligero desde la cocina — Don Ramón",
+   "img": "img/topics/slim.jpg",
+   "img_alt": "Don Ramón cocinando su bebida de la mañana",
+   "h1": "Más ligero <em>desde la&nbsp;cocina.</em>",
+   "lead": "Mi bebida de la mañana lleva limón, chía, cúrcuma y pimienta negra. Diez minutos al fuego y listo. Con eso, comer más verde y moverme, me siento más ligero. Aquí te dejo mis recetas y lo que tomo además.",
+   "why_title": "¿Por qué nos sentimos hinchados?",
+   "why_img": "img/greens-table.jpg",
+   "why": [
+    [
+     "Comida de paquete",
+     "Lo que viene en bolsa o en caja suele traer sal, azúcar y harina."
+    ],
+    [
+     "Poca agua",
+     "Pasamos el día con café y refresco, y el agua se nos olvida."
+    ],
+    [
+     "Cenamos tarde",
+     "Cena pesada y a dormir: al otro día uno amanece lento."
+    ]
+   ],
+   "recipes": [
+    [
+     "Bebida de la mañana",
+     "El jugo de un limón, chía, cúrcuma y una pizca de pimienta negra. Diez minutos al fuego, se cuela y se toma tibia."
+    ],
+    [
+     "Chips de brócoli",
+     "Brócoli al horno con un poco de aceite y sal. Crujiente, sin freír."
+    ],
+    [
+     "Postre de casa",
+     "Mi brownie de proteína: dulce, pero sin azúcar añadido."
+    ],
+    [
+     "Cenar temprano",
+     "Algo ligero antes de las ocho. Al otro día se nota."
+    ]
+   ],
+   "bridge_title": "Cuando quiero algo más sencillo",
+   "bridge": "La cocina es lo primero. Además, tomo <strong>{name}</strong>: {desc}, como complemento de una alimentación ligera.",
+   "step2": [
+    "Junto con la cocina",
+    "No reemplaza la comida casera ni el movimiento."
+   ],
+   "check": [
+    "Me siento hinchado al final del día",
+    "La ropa me aprieta más que antes",
+    "Ceno tarde y pesado",
+    "Tomo poca agua",
+    "Como mucho pan y comida de paquete"
+   ]
   }
+ },
+ "check_title": "¿Te pasa esto?",
+ "check_hint": "Toca lo que te pasa. No es un diagnóstico: es para que pienses en tu día a día."
 }

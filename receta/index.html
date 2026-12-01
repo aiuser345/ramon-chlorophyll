@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f6f1e4">
 <link rel="icon" href="../img/avatar.jpg">
-<link rel="stylesheet" href="../styles.css?v=blog3">
+<link rel="stylesheet" href="../styles.css?v=m1a">
 </head>
 <body class="is-loading">
 <!-- Преленд-шаблон: тема берётся из ../topics.json, оффер страны — из ../offers.json по ?p=<id> (так ведёт роутер ../go/).
@@ -33,6 +33,28 @@
         <a class="link" href="#recetas">Mis recetas de casa</a>
       </div>
     </div>
+  </section>
+
+  <!-- Как у лендингов M1: товар, цена и заказ видны сразу после первого экрана -->
+  <section class="offer-strip" id="offer-strip" hidden>
+    <img data-img src="" alt="" width="300" height="300">
+    <div class="os-text">
+      <p class="os-name"><span data-k="name"></span> · <span data-k="pack"></span></p>
+      <p class="os-price"><span data-k="price"></span> <small data-k="cur"></small></p>
+      <p class="os-note">Pagas al recibir</p>
+    </div>
+    <a class="btn os-btn" href="#pedir">Pedir</a>
+  </section>
+
+  <!-- Самопроверка (у M1 — «симптомы»; у нас без диагнозов) -->
+  <section class="block check" id="check">
+    <div class="block-head">
+      <p class="eyebrow">Antes de seguir</p>
+      <h2 id="check-title">¿Te pasa esto?</h2>
+      <p class="check-hint" id="check-hint"></p>
+    </div>
+    <ul class="check-list" id="check-list"></ul>
+    <p class="check-result" id="check-result" aria-live="polite"></p>
   </section>
 
   <section class="block why">
@@ -63,6 +85,11 @@
     <div class="how-grid">
       <div>
         <p class="product-lead" id="bridge"></p>
+        <div class="ingredients" id="ingredients" hidden>
+          <h3>Lo que lleva</h3>
+          <ul id="ingredients-list"></ul>
+          <p id="how-use"></p>
+        </div>
         <ol class="steps">
           <li><span class="num">1</span><div><h3 id="use-h"></h3><p id="use-p"></p></div></li>
           <li><span class="num">2</span><div><h3 id="step2-h"></h3><p id="step2-p"></p></div></li>
@@ -88,6 +115,7 @@
           <p class="offer-name"><span data-k="name"></span> · <span data-k="pack"></span></p>
           <p class="offer-price"><span data-k="price"></span> <small data-k="cur"></small></p>
           <p class="offer-note">Pagas al recibir. <span data-k="ship"></span> Te llamamos para confirmar.</p>
+          <p class="offer-note ship-note" data-k="ship_note" hidden></p>
         </div>
       </div>
       <!-- TODO: offer — форма пока никуда не отправляет. Поля под M1 send_order: name, phone, product_id, ref, s (subid ролика), geo.
@@ -103,9 +131,17 @@
             <input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" required></span></label>
         <button class="btn btn-full" type="submit">Pedir</button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        <p class="form-fine">Solo usamos tu número para confirmar el pedido.</p>
+        <p class="form-fine">Solo usamos tu número para confirmar el pedido. <a href="../privacidad.html">Privacidad</a></p>
       </form>
     </div>
+    <div class="order-card thanks" id="thanks" hidden>
+      <p class="eyebrow">Pedido recibido</p>
+      <h2>¡Gracias, <span id="thanks-name"></span>!</h2>
+      <p>En breve te llama un asesor al <strong id="thanks-phone"></strong> para confirmar tu pedido y la dirección de entrega. Ten el teléfono a la mano: si no contestas, el pedido no se envía.</p>
+      <p>Pagas cuando lo recibes en casa.</p>
+      <a class="btn btn-full" id="thanks-channel" href="https://t.me/+r3ChAXDuEDUzMTE6">Mientras tanto, mis recetas en Telegram</a>
+    </div>
+    <iframe name="m1sink" id="m1sink" title="" hidden></iframe>
     <div class="order-card no-offer" hidden>
       <p class="eyebrow">Tu país</p>
       <h2>Todavía no enviamos a tu país</h2>
@@ -126,13 +162,18 @@
 
 <script>
 (function () {
-  var ORDER_ENDPOINT = ''; // TODO: offer — адрес серверного обработчика; пусто = заказ не уходит
+  // Заказ уходит в M1 официальным способом из их документации (п. 1.1): POST формы на m1.top/send_my_order/
+  // с ref (ID вебмастера), product_id и langCode. API-ключ не нужен и сюда не кладётся.
+  // Метки: s = ролик (subid), w = тема, t = страна, p = страница, m = источник.
+  var M1_REF = '1031213';
+  var M1_ORDER_URL = 'https://m1.top/send_my_order/';
+  var SEND_ORDERS = true; // false = тестовый режим без отправки
   var q = new URLSearchParams(location.search);
   var form = document.getElementById('order-form');
   var status = document.getElementById('form-status');
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
-  var OFFER = null;
+  var OFFER = null, PAGE_ID = '';
   form.s.value = (q.get('s') || q.get('subid') || '').slice(0, 64);
 
   Promise.all([fetch('../topics.json').then(function (r) { return r.json(); }), fetch('../offers.json').then(function (r) { return r.json(); })])
@@ -142,7 +183,8 @@
   function render(T, O) {
     var pid = q.get('p'), geo = (q.get('geo') || '').toUpperCase(), tid = q.get('t');
     var page = pid && O.pages[pid] ? O.pages[pid] : null;
-    if (!page && tid) for (var k in O.pages) if (O.pages[k].topic === tid && O.pages[k].geo === geo) { page = O.pages[k]; break; }
+    PAGE_ID = page ? pid : '';
+    if (!page && tid) for (var k in O.pages) if (O.pages[k].topic === tid && O.pages[k].geo === geo) { page = O.pages[k]; PAGE_ID = k; break; }
     var topicId = page ? page.topic : (T.topics[tid] ? tid : 'gut');
     var t = T.topics[topicId];
     document.title = t.title;
@@ -153,6 +195,15 @@
     $('recipes').innerHTML = t.recipes.map(function (w) { return '<li><h3>' + esc(w[0]) + '</h3><p>' + esc(w[1]) + '</p></li>'; }).join('');
     $('bridge-title').textContent = t.bridge_title;
     $('step2-h').textContent = t.step2[0]; $('step2-p').textContent = t.step2[1];
+    // самопроверка
+    $('check-title').textContent = T.check_title; $('check-hint').textContent = T.check_hint;
+    $('check-list').innerHTML = (t.check || []).map(function (c, i) { return '<li><button type="button" class="chk" aria-pressed="false"><span class="box"></span>' + esc(c) + '</button></li>'; }).join('');
+    var upd = function () {
+      var n = document.querySelectorAll('.chk[aria-pressed=true]').length;
+      $('check-result').innerHTML = n === 0 ? '' : (n >= 2 ? 'Marcaste ' + n + '. A mí me pasaba igual. <a href="#recetas">Mira lo que hago en casa</a>.' : 'Marcaste 1. <a href="#recetas">Mira mis recetas de casa</a>.');
+    };
+    document.querySelectorAll('.chk').forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); upd(); }); });
+    if (!(t.check || []).length) $('check').hidden = true;
 
     if (!page) { // в этой стране нет оффера по теме
       document.querySelector('#producto').hidden = true;
@@ -166,6 +217,14 @@
     }
     var c = O.countries[page.geo] || {};
     OFFER = Object.assign({}, c, page);
+    $('offer-strip').hidden = false;
+    if (page.ingredients && page.ingredients.length) {
+      $('ingredients-list').innerHTML = page.ingredients.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+      $('how-use').textContent = page.how || ''; $('ingredients').hidden = false;
+    }
+    if (page.ship_note) { var sn = document.querySelector('.ship-note'); sn.hidden = false; }
+    // визит в статистику M1 (их JS-счётчик, п. 1.1 документации) — без исполнения чужого кода
+    if (page.product_id && SEND_ORDERS && !q.has('nosend')) { new Image().src = 'https://m1.top/send_order/?ref=' + M1_REF + '&product_id=' + page.product_id + '&s=' + encodeURIComponent(form.s.value) + '&w=' + encodeURIComponent(page.topic) + '&t=' + page.geo + '&out=1'; }
     var use = T.use[page.form] || T.use['cápsulas'];
     $('use-h').textContent = use[0]; $('use-p').textContent = use[1];
     $('bridge').innerHTML = t.bridge.replace('{name}', esc(page.name)).replace('{desc}', esc(page.desc));
@@ -187,10 +246,27 @@
     if (name.length < 2) { status.textContent = 'Escribe tu nombre, por favor.'; status.className = 'form-status err'; form.name.focus(); return; }
     if (!re.test(digits)) { status.textContent = OFFER.phone_err; status.className = 'form-status err'; form.phone.focus(); return; }
     var order = { name: name, phone: OFFER.phone_code + digits, geo: OFFER.geo, product_id: form.product_id.value, ref: form.ref.value, s: form.s.value };
-    if (!ORDER_ENDPOINT) { status.textContent = 'Versión de prueba: el pedido todavía no se envía.'; status.className = 'form-status ok'; return; }
-    fetch(ORDER_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(order) })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); status.textContent = '¡Listo! Te llamamos pronto para confirmar.'; status.className = 'form-status ok'; form.reset(); })
-      .catch(function () { status.textContent = 'No se pudo enviar. Inténtalo otra vez.'; status.className = 'form-status err'; });
+    if (!SEND_ORDERS || !OFFER.product_id || q.has('nosend')) { status.textContent = 'Versión de prueba: el pedido todavía no se envía.'; status.className = 'form-status ok'; return; }
+    var btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
+    var tags = { s: form.s.value, w: OFFER.topic || '', t: OFFER.geo, p: PAGE_ID || '', m: q.get('m') || 'ig' };
+    var f = document.createElement('form');
+    f.method = 'POST'; f.target = 'm1sink'; f.acceptCharset = 'UTF-8';
+    f.action = M1_ORDER_URL + '?' + Object.keys(tags).map(function (k) { return k + '=' + encodeURIComponent(tags[k]); }).join('&');
+    var fields = { name: name, phone: order.phone, product_id: String(OFFER.product_id), ref: M1_REF, langCode: OFFER.geo.toLowerCase() };
+    Object.keys(fields).forEach(function (k) { var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = fields[k]; f.appendChild(i); });
+    document.body.appendChild(f);
+    var done = false, sink = document.getElementById('m1sink');
+    var finish = function () {
+      if (done) return; done = true;
+      document.querySelector('.order-card').hidden = true;
+      $('thanks-name').textContent = name.split(' ')[0]; $('thanks-phone').textContent = order.phone;
+      $('thanks').hidden = false; $('thanks').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var st = document.querySelector('.sticky-cta'); if (st) st.remove();
+      try { localStorage.setItem('ramon-order', JSON.stringify({ p: PAGE_ID, at: Date.now() })); } catch (e) {}
+    };
+    sink.addEventListener('load', finish, { once: true });
+    setTimeout(finish, 6000); // ответ M1 из чужого домена прочитать нельзя: показываем «Спасибо» после загрузки или через 6 с
+    f.submit();
   });
 
   var sticky = document.querySelector('.sticky-cta');

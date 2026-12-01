@@ -419,7 +419,7 @@
     },
     "slim-fitforma-co": {
       "url": "../receta/?p=slim-fitforma-co",
-      "ready": true,
+      "ready": false,
       "topic": "slim",
       "geo": "CO",
       "offer": 5980,
@@ -427,11 +427,12 @@
       "product": "FitForma",
       "price": "$139.900 COP",
       "pay": 21,
-      "status": "approved"
+      "status": "approved",
+      "warn": "Нет ID товара для API (в карточке M1 «?») — включить, когда менеджер даст product_id"
     },
     "slim-fitforma-gt": {
       "url": "../receta/?p=slim-fitforma-gt",
-      "ready": true,
+      "ready": false,
       "topic": "slim",
       "geo": "GT",
       "offer": 5980,
@@ -439,7 +440,20 @@
       "product": "FitForma",
       "price": "Q269 GTQ",
       "pay": 26,
-      "status": "approved"
+      "status": "approved",
+      "warn": "Нет ID товара для API (в карточке M1 «?») — включить, когда менеджер даст product_id"
+    },
+    "slim-glowdrink-co": {
+      "url": "../receta/?p=slim-glowdrink-co",
+      "ready": true,
+      "topic": "slim",
+      "geo": "CO",
+      "offer": 5157,
+      "product_id": 14897,
+      "product": "Glow Drink",
+      "price": "$139.000 COP",
+      "pay": 15,
+      "status": "catalog"
     }
   },
   "funnels": {
@@ -1004,6 +1018,9 @@
         "CO": [
           {
             "page": "slim-fitforma-co"
+          },
+          {
+            "page": "slim-glowdrink-co"
           },
           {
             "offer": 5157,

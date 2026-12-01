@@ -257,7 +257,8 @@
    "img": "img/offers/cardiotens.png",
    "price": "$139.900",
    "cur": "COP",
-   "form": "cápsulas"
+   "form": "cápsulas",
+   "ship_note": "No hacemos entregas en veredas, corregimientos ni zonas rurales."
   },
   "pressure-cardiox-cl": {
    "topic": "pressure",
@@ -426,7 +427,13 @@
    "img": "img/offers/curcuma.png",
    "price": "39 €",
    "cur": "",
-   "form": "cápsulas"
+   "form": "cápsulas",
+   "ingredients": [
+    "Cúrcuma",
+    "Espirulina",
+    "Pimienta negra (piperina)",
+    "Azafrán"
+   ]
   },
   "sugar-dialux-gt": {
    "topic": "sugar",
@@ -556,7 +563,12 @@
    "img": "img/offers/fitforma.png",
    "price": "$139.900",
    "cur": "COP",
-   "form": "cápsulas"
+   "form": "cápsulas",
+   "ingredients": [
+    "Piña",
+    "Vinagre de sidra de manzana"
+   ],
+   "how": "Por la mañana y por la noche, antes de comer, con un vaso grande de agua (300 ml)."
   },
   "slim-fitforma-gt": {
    "topic": "slim",
@@ -569,7 +581,30 @@
    "img": "img/offers/fitforma.png",
    "price": "Q269",
    "cur": "GTQ",
-   "form": "cápsulas"
+   "form": "cápsulas",
+   "ingredients": [
+    "Piña",
+    "Vinagre de sidra de manzana"
+   ],
+   "how": "Por la mañana y por la noche, antes de comer, con un vaso grande de agua (300 ml)."
+  },
+  "slim-glowdrink-co": {
+   "topic": "slim",
+   "geo": "CO",
+   "offer": 5157,
+   "product_id": 14897,
+   "name": "Glow Drink",
+   "pack": "100 g",
+   "desc": "polvo para preparar una bebida con matcha",
+   "img": "img/offers/glowdrink.png",
+   "price": "$139.000",
+   "cur": "COP",
+   "form": "polvo",
+   "ingredients": [
+    "Té matcha",
+    "5 extractos de plantas",
+    "Taurina"
+   ]
   }
  }
 }

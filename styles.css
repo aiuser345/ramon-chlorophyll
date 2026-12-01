@@ -294,3 +294,37 @@ body.is-loading main, body.is-loading .foot { opacity: 0; }
 .how-grid > *, .why-grid > * { min-width: 0; }
 .product-photo { overflow: hidden; }
 .product-photo img { width: auto; height: auto; max-width: 72%; max-height: 82%; }
+
+/* ===== Приёмы из лендингов M1 (01.12): полоса оффера, самопроверка, состав, «Спасибо» ===== */
+.offer-strip { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; margin: 0 16px; padding: 10px 12px; border-radius: 18px; background: linear-gradient(120deg, #fffdf6, var(--ochre-soft)); border: 1px solid var(--line); box-shadow: 0 16px 32px -24px rgba(60,50,20,.5); }
+.offer-strip img { width: 64px; height: 64px; object-fit: contain; }
+.os-text p { margin: 0; line-height: 1.25; }
+.os-name { font-weight: 600; font-size: 15px; }
+.os-price { font-family: var(--serif); font-size: 24px; color: var(--leaf-ink); }
+.os-price small { font-family: var(--sans); font-size: 12px; font-weight: 600; }
+.os-note { font-size: 12px; color: var(--muted); }
+.os-btn { padding: 12px 18px; min-height: 0; font-size: 16px; }
+
+.check-hint { color: var(--muted); font-size: 15px; margin-top: 8px; }
+.check-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.chk { width: 100%; display: flex; gap: 12px; align-items: center; text-align: left; padding: 14px 16px; border-radius: 16px; border: 1.5px solid var(--line); background: rgba(255,255,255,.65); font: 500 16px/1.35 var(--sans); color: var(--ink); cursor: pointer; }
+.chk .box { flex: none; width: 24px; height: 24px; border-radius: 8px; border: 2px solid var(--leaf-2); background: #fff; display: grid; place-items: center; }
+.chk[aria-pressed=true] { border-color: var(--leaf-2); background: #eef4e4; }
+.chk[aria-pressed=true] .box { background: var(--leaf-2); }
+.chk[aria-pressed=true] .box::after { content: ""; width: 10px; height: 6px; border-left: 2.5px solid #fff; border-bottom: 2.5px solid #fff; transform: rotate(-45deg) translate(1px, -1px); }
+.check-result { min-height: 1.5em; margin: 14px 2px 0; font-weight: 600; color: var(--leaf); }
+.check-result a { color: var(--leaf); }
+
+.ingredients { margin: 0 0 16px; padding: 16px 18px; border-radius: 18px; background: rgba(255,255,255,.6); border: 1px solid var(--line); }
+.ingredients h3 { margin-bottom: 6px; }
+.ingredients ul { margin: 0 0 8px; padding-left: 20px; }
+.ingredients p { margin: 0; color: var(--muted); font-size: 15px; }
+.ship-note { color: var(--bloom); }
+.thanks h2 { font-size: clamp(32px, 8vw, 46px); margin-bottom: 12px; }
+.form-fine a { color: var(--muted); }
+
+@media (min-width: 820px) {
+  .offer-strip { max-width: 1040px; margin: 0 auto; grid-template-columns: 80px 1fr auto; padding: 14px 22px; }
+  .offer-strip img { width: 80px; height: 80px; }
+  .check-list { grid-template-columns: 1fr 1fr; }
+}
