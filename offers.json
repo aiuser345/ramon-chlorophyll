@@ -246,6 +246,19 @@
    "cur": "",
    "form": "cápsulas"
   },
+  "sugar-diaten-mx": {
+   "topic": "sugar",
+   "geo": "MX",
+   "offer": 6210,
+   "product_id": 17164,
+   "name": "Diaten",
+   "pack": "cápsulas",
+   "desc": "cápsulas con ingredientes naturales",
+   "img": "img/offers/diaten.png",
+   "price": "$590",
+   "cur": "MXN",
+   "form": "cápsulas"
+  },
   "pressure-cardiotens-co": {
    "topic": "pressure",
    "geo": "CO",

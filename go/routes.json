@@ -139,6 +139,19 @@
       "pay": 40,
       "status": "catalog"
     },
+    "sugar-diaten-mx": {
+      "url": "../receta/?p=sugar-diaten-mx",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "MX",
+      "offer": 6210,
+      "product_id": 17164,
+      "product": "Diaten",
+      "price": "$590 MXN",
+      "pay": 22,
+      "status": "approved",
+      "note": "sales-38, 02.12: картинка из карточки M1 6210, product_id 17164 сверен; запасной Diamin jar 5245 = product_id 15034"
+    },
     "pressure-cardiotens-co": {
       "url": "../receta/?p=pressure-cardiotens-co",
       "ready": true,
@@ -666,6 +679,19 @@
           }
         ],
         "MX": [
+          {
+            "page": "sugar-diaten-mx"
+          },
+          {
+            "offer": 6210,
+            "product": "Diaten",
+            "pay": 22
+          },
+          {
+            "offer": 5245,
+            "product": "Diamin jar",
+            "pay": 18
+          },
           {
             "offer": 7480,
             "product": "Glucovital PLUS",

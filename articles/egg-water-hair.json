@@ -1,87 +1,89 @@
 {
-  "slug": "egg-water-hair",
-  "videos": [
-    "egg-water-hair-es"
-  ],
-  "codewords": [
-    "SÍ"
-  ],
-  "keywords": [
-    "huevos",
-    "agua de huevo",
-    "pelo",
-    "cabello",
-    "raíces",
-    "atomizador"
-  ],
-  "topic": null,
-  "stage": 1,
-  "fit": "low",
-  "title": "El agua de los huevos que tiras cada mañana (y lo que hago con ella)",
-  "dek": "Antes la echaba al fregadero. Ahora la guardo en un atomizador para las raíces del pelo.",
-  "read_min": 2,
-  "blocks": [
-    {
-      "type": "p",
-      "text": "Durante años hice lo mismo que tú: hervía los huevos del desayuno, los sacaba y tiraba el agua por el desagüe sin pensarlo dos veces. Hasta que una vecina me preguntó por qué desperdiciaba lo mejor de la olla."
-    },
-    {
-      "type": "p",
-      "text": "Esa agua no sale igual que entró. Mientras los huevos hierven, algo de la cáscara y de lo que lleva el huevo se queda en el agua. Por eso en muchas casas de antes no se tiraba: se usaba para las plantas o para el pelo."
-    },
-    {
-      "type": "h2",
-      "text": "Por qué la uso en el pelo"
-    },
-    {
-      "type": "p",
-      "text": "El cabello está hecho sobre todo de proteína, y el huevo es justo eso: proteína y minerales. A mí me gusta la idea de darle a la raíz algo parecido a lo que ya tiene. No es magia, es una costumbre sencilla y gratis que ya tienes en tu cocina."
-    },
-    {
-      "type": "recipe",
-      "title": "Agua de huevo para las raíces",
-      "ingredients": [
-        "El agua donde herviste los huevos",
-        "Un atomizador limpio"
-      ],
-      "steps": [
-        "Saca los huevos y deja que el agua se enfríe por completo.",
-        "Pásala al atomizador.",
-        "Cada noche, antes de dormir, rocíala directo en las raíces del pelo.",
-        "Repite así varias semanas y fíjate cómo se siente tu cabello."
-      ],
-      "note": "Úsala fría, nunca caliente. Si la piel de tu cabeza se irrita, deja de usarla."
-    },
-    {
-      "type": "tip",
-      "text": "Yo hago una tanda nueva cada vez que hiervo huevos. No la guardo muchos días: agua fresca, atomizador limpio."
-    },
-    {
-      "type": "teaser",
-      "article": "kitchen-tests",
-      "hook": "¿Sabes cómo pruebo el pollo y el té antes de dárselos a mi familia? Te lo cuento aquí"
-    },
-    {
-      "type": "h2",
-      "text": "Lo que puedes esperar"
-    },
-    {
-      "type": "p",
-      "text": "Esto es paciencia, no un truco de una noche. Yo le doy un par de meses antes de juzgar. Si tu pelo se cae mucho de golpe, eso merece una visita al médico; esto es solo un cuidado de casa."
-    },
-    {
-      "type": "teaser",
-      "article": "make-your-bed",
-      "hook": "Otra costumbre de mi casa que parece tonta y no lo es…"
-    },
-    {
-      "type": "p",
-      "text": "Y si te gustan estos trucos de cocina, comenta «SÍ» en el video y te mando más así."
-    }
-  ],
-  "next": [
-    "kitchen-tests",
-    "make-your-bed",
-    "oil-down-drain"
-  ]
+ "slug": "egg-water-hair",
+ "videos": [
+  "egg-water-hair-es",
+  "egg-water-m1-es",
+  "egg-water-m1"
+ ],
+ "codewords": [
+  "SÍ"
+ ],
+ "keywords": [
+  "huevos",
+  "agua de huevo",
+  "pelo",
+  "cabello",
+  "raíces",
+  "atomizador"
+ ],
+ "topic": null,
+ "stage": 1,
+ "fit": "low",
+ "title": "El agua de los huevos que tiras cada mañana (y lo que hago con ella)",
+ "dek": "Antes la echaba al fregadero. Ahora la guardo en un atomizador para las raíces del pelo.",
+ "read_min": 2,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Durante años hice lo mismo que tú: hervía los huevos del desayuno, los sacaba y tiraba el agua por el desagüe sin pensarlo dos veces. Hasta que una vecina me preguntó por qué desperdiciaba lo mejor de la olla."
+  },
+  {
+   "type": "p",
+   "text": "Esa agua no sale igual que entró. Mientras los huevos hierven, algo de la cáscara y de lo que lleva el huevo se queda en el agua. Por eso en muchas casas de antes no se tiraba: se usaba para las plantas o para el pelo."
+  },
+  {
+   "type": "h2",
+   "text": "Por qué la uso en el pelo"
+  },
+  {
+   "type": "p",
+   "text": "El cabello está hecho sobre todo de proteína, y el huevo es justo eso: proteína y minerales. A mí me gusta la idea de darle a la raíz algo parecido a lo que ya tiene. No es magia, es una costumbre sencilla y gratis que ya tienes en tu cocina."
+  },
+  {
+   "type": "recipe",
+   "title": "Agua de huevo para las raíces",
+   "ingredients": [
+    "El agua donde herviste los huevos",
+    "Un atomizador limpio"
+   ],
+   "steps": [
+    "Saca los huevos y deja que el agua se enfríe por completo.",
+    "Pásala al atomizador.",
+    "Cada noche, antes de dormir, rocíala directo en las raíces del pelo.",
+    "Repite así varias semanas y fíjate cómo se siente tu cabello."
+   ],
+   "note": "Úsala fría, nunca caliente. Si la piel de tu cabeza se irrita, deja de usarla."
+  },
+  {
+   "type": "tip",
+   "text": "Yo hago una tanda nueva cada vez que hiervo huevos. No la guardo muchos días: agua fresca, atomizador limpio."
+  },
+  {
+   "type": "teaser",
+   "article": "kitchen-tests",
+   "hook": "¿Sabes cómo pruebo el pollo y el té antes de dárselos a mi familia? Te lo cuento aquí"
+  },
+  {
+   "type": "h2",
+   "text": "Lo que puedes esperar"
+  },
+  {
+   "type": "p",
+   "text": "Esto es paciencia, no un truco de una noche. Yo le doy un par de meses antes de juzgar. Si tu pelo se cae mucho de golpe, eso merece una visita al médico; esto es solo un cuidado de casa."
+  },
+  {
+   "type": "teaser",
+   "article": "make-your-bed",
+   "hook": "Otra costumbre de mi casa que parece tonta y no lo es…"
+  },
+  {
+   "type": "p",
+   "text": "Y si te gustan estos trucos de cocina, comenta «SÍ» en el video y te mando más así."
+  }
+ ],
+ "next": [
+  "kitchen-tests",
+  "make-your-bed",
+  "oil-down-drain"
+ ]
 }

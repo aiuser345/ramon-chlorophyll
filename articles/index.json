@@ -124,7 +124,9 @@
    "fit": "low",
    "read_min": 2,
    "videos": [
-    "egg-water-hair-es"
+    "egg-water-hair-es",
+    "egg-water-m1-es",
+    "egg-water-m1"
    ],
    "codewords": [
     "SÍ"
