@@ -612,7 +612,8 @@
         "diet-soda-dose",
         "protein-brownie",
         "aquafaba-mousse",
-        "apple-marshmallow"
+        "apple-marshmallow",
+        "blood-sugar-tea"
       ],
       "fallback": [
         "slim",
@@ -747,7 +748,8 @@
         "supplement-timing",
         "breathing-478",
         "sleep-socks",
-        "leg-bounce"
+        "leg-bounce",
+        "artery-smoothie"
       ],
       "fallback": [
         "joints",
@@ -1007,7 +1009,8 @@
         "backed-up-gut",
         "broccoli-chips",
         "protein-brownie",
-        "diet-soda-dose"
+        "diet-soda-dose",
+        "cortisol-gut"
       ],
       "fallback": [
         "gut",
@@ -1135,6 +1138,32 @@
           }
         ]
       }
+    },
+    "fungus": {
+      "title": "Грибок ног / запах ног",
+      "videos": [
+        "foot-spray"
+      ],
+      "fallback": [],
+      "geo": {
+        "AR": [
+          {
+            "offer": 6938,
+            "product": "Strong Foot (spray)",
+            "pay": 14,
+            "status": "catalog"
+          }
+        ],
+        "PE": [
+          {
+            "offer": 6097,
+            "product": "Alvioten fungus (crema)",
+            "pay": 18,
+            "status": "catalog"
+          }
+        ]
+      },
+      "note": "03.12: офферы только в AR/PE и ещё не согласованы с менеджером, страниц нет → все страны идут в default (канал/статья). Запросить у M1 грибок для CO/MX."
     }
   }
 }
