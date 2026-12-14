@@ -467,6 +467,30 @@
       "price": "$139.000 COP",
       "pay": 15,
       "status": "catalog"
+    },
+    "pressure-tensinorm-cr": {
+      "url": "../receta/?p=pressure-tensinorm-cr",
+      "ready": false,
+      "topic": "pressure",
+      "geo": "CR",
+      "offer": 5981,
+      "product_id": 16634,
+      "product": "Tensinorm",
+      "price": "₡24.990 CRC",
+      "pay": 13,
+      "status": "catalog"
+    },
+    "sugar-dialux-cr": {
+      "url": "../receta/?p=sugar-dialux-cr",
+      "ready": true,
+      "topic": "sugar",
+      "geo": "CR",
+      "offer": 5742,
+      "product_id": 16203,
+      "product": "Dialux",
+      "price": "₡16.990 CRC",
+      "pay": 21,
+      "status": "approved"
     }
   },
   "funnels": {
@@ -645,6 +669,9 @@
         ],
         "CR": [
           {
+            "page": "sugar-dialux-cr"
+          },
+          {
             "offer": 5741,
             "product": "Dialux",
             "pay": 18,
@@ -774,6 +801,9 @@
           }
         ],
         "CR": [
+          {
+            "page": "pressure-tensinorm-cr"
+          },
           {
             "offer": 5981,
             "product": "Tensinorm",
