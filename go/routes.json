@@ -470,7 +470,7 @@
     },
     "pressure-tensinorm-cr": {
       "url": "../receta/?p=pressure-tensinorm-cr",
-      "ready": false,
+      "ready": true,
       "topic": "pressure",
       "geo": "CR",
       "offer": 5981,
@@ -491,6 +491,18 @@
       "price": "₡16.990 CRC",
       "pay": 21,
       "status": "approved"
+    },
+    "pressure-tensinorm-mx": {
+      "url": "../receta/?p=pressure-tensinorm-mx",
+      "ready": true,
+      "topic": "pressure",
+      "geo": "MX",
+      "offer": 6792,
+      "product_id": 18384,
+      "product": "Tensinorm",
+      "price": "$590 MXN",
+      "pay": 21,
+      "status": "catalog"
     }
   },
   "funnels": {
@@ -867,6 +879,9 @@
           }
         ],
         "MX": [
+          {
+            "page": "pressure-tensinorm-mx"
+          },
           {
             "page": "pressure-cordinox-mx"
           },
